@@ -3,14 +3,27 @@ import ArchivePanel from "@components/ArchivePanel.svelte";
 import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { getMonthKey, toArchivePost } from "../utils/archive-utils";
 import { getSortedPostsList, getTagList } from "../utils/content-utils";
 
 const sortedPostsList = await getSortedPostsList();
+const initialPosts = sortedPostsList.slice(0, 24).map(toArchivePost);
+const availableMonths = [
+	...new Set(sortedPostsList.map((post) => getMonthKey(post.data.published))),
+]
+	.sort()
+	.reverse();
 const tagOptions = await getTagList();
 ---
 
 <MainGridLayout title={i18n(I18nKey.archive)}>
-    <ArchivePanel sortedPosts={sortedPostsList} tagOptions={tagOptions} client:only="svelte"></ArchivePanel>
-    <noscript><p class="card-base p-6">归档筛选需要 JavaScript。你也可以<a class="link" href="../">浏览首页文章列表</a>或订阅 RSS。</p></noscript>
+    <ArchivePanel
+        initialPosts={initialPosts}
+        totalCount={sortedPostsList.length}
+        availableMonths={availableMonths}
+        tagOptions={tagOptions}
+        client:load
+    ></ArchivePanel>
+    <noscript><p class="card-base p-6">归档筛选与分页需要 JavaScript，当前展示最新 24 篇报告。你也可以<a class="link" href="../">浏览首页文章列表</a>或订阅 RSS。</p></noscript>
 </MainGridLayout>
 

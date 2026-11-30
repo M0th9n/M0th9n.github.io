@@ -15,9 +15,12 @@ import {
 	canonicalTag,
 	getTagId,
 } from "../utils/tag-utils";
-import { getPostUrlBySlug } from "../utils/url-utils";
+import { getPostUrlBySlug, url } from "../utils/url-utils";
 
 export let sortedPosts: ArchivePost[] = [];
+export let initialPosts: ArchivePost[] = [];
+export let totalCount: number | undefined = undefined;
+export let availableMonths: string[] = [];
 export let tagOptions: TagOption[] = [];
 
 const PAGE_SIZE = 24;
@@ -31,10 +34,11 @@ const emptyFilters = (): ArchiveFilters => ({
 	page: 1,
 });
 
+let allPosts: ArchivePost[] = sortedPosts.length > 0 ? sortedPosts : initialPosts;
+let indexLoaded = sortedPosts.length > 0;
 let filters = emptyFilters();
 let queryInput = "";
 let tagSearch = "";
-let initialized = false;
 
 function clampPage(page: number, maxPage: number): number {
 	return Number.isFinite(page)
@@ -45,7 +49,7 @@ function clampPage(page: number, maxPage: number): number {
 function normalizePage(next: ArchiveFilters): ArchiveFilters {
 	const maxPage = Math.max(
 		1,
-		Math.ceil(filterArchivePosts(sortedPosts, next).length / PAGE_SIZE),
+		Math.ceil(filterArchivePosts(allPosts, next).length / PAGE_SIZE),
 	);
 	return { ...next, page: clampPage(next.page, maxPage) };
 }
@@ -70,12 +74,13 @@ function syncUrl(next: ArchiveFilters, replace = false) {
 	syncSwupLocation(url);
 }
 
-function restoreFromUrl() {
+function restoreFromUrl(syncIfClamped = true) {
 	const incoming = readArchiveFilters(new URLSearchParams(window.location.search));
 	filters = normalizePage(incoming);
 	queryInput = filters.query;
-	if (filters.page !== incoming.page) syncUrl(filters, true);
-	initialized = true;
+	if (syncIfClamped && indexLoaded && filters.page !== incoming.page) {
+		syncUrl(filters, true);
+	}
 }
 
 function updateFilters(patch: Partial<ArchiveFilters>, resetPage = true) {
@@ -140,15 +145,22 @@ function groupByMonth(posts: ArchivePost[]) {
 	return groups;
 }
 
-$: availableMonths = [...new Set(sortedPosts.map((post) => getMonthKey(post.data.published)))].sort().reverse();
+$: monthOptions =
+	availableMonths.length > 0 && !indexLoaded
+		? availableMonths
+		: [...new Set(allPosts.map((post) => getMonthKey(post.data.published)))].sort().reverse();
+$: totalPostsCount = totalCount !== undefined && !indexLoaded ? totalCount : allPosts.length;
 $: visibleTagGroups = tagKinds.map((kind) => ({
 	kind,
 	label: kind === "family" ? "家族/研究对象" : TAG_KIND_LABELS[kind],
 	options: tagOptions.filter((option) => option.kind === kind && matchesTag(option, tagSearch)),
 }));
 $: selectedTagIds = new Set(filters.tags.map(getTagId));
-$: filteredPosts = filterArchivePosts(sortedPosts, filters);
-$: totalPages = Math.max(1, Math.ceil(filteredPosts.length / PAGE_SIZE));
+$: filteredPosts = filterArchivePosts(allPosts, filters);
+$: totalPages = Math.max(
+	1,
+	Math.ceil((hasFilters || indexLoaded ? filteredPosts.length : totalPostsCount) / PAGE_SIZE),
+);
 $: currentPage = clampPage(filters.page, totalPages);
 $: pagePosts = filteredPosts.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
 $: groups = groupByMonth(pagePosts);
@@ -156,15 +168,35 @@ $: hasFilters = filters.tags.length > 0 || filters.categories.length > 0 || filt
 
 onMount(() => {
 	const archivePath = window.location.pathname;
-	restoreFromUrl();
+	restoreFromUrl(false);
+	const controller = new AbortController();
+	if (!indexLoaded) {
+		fetch(url("/archive-index.json"), { signal: controller.signal })
+			.then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+			.then((payload: { posts?: ArchivePost[] }) => {
+				if (Array.isArray(payload.posts)) {
+					allPosts = payload.posts;
+				}
+				indexLoaded = true;
+				restoreFromUrl(true);
+			})
+			.catch((error) => {
+				if (error?.name !== "AbortError") {
+					indexLoaded = true;
+				}
+			});
+	}
 	const restoreArchive = () => {
 		if (window.location.pathname !== archivePath) return;
-		restoreFromUrl();
+		restoreFromUrl(true);
 		syncSwupLocation(new URL(window.location.href));
 	};
 	// Restore same-page filters before Swup's bubbling popstate listener.
 	window.addEventListener("popstate", restoreArchive, true);
-	return () => window.removeEventListener("popstate", restoreArchive, true);
+	return () => {
+		controller.abort();
+		window.removeEventListener("popstate", restoreArchive, true);
+	};
 });
 </script>
 
@@ -172,10 +204,10 @@ onMount(() => {
 	<header class="mb-6 flex flex-wrap items-baseline justify-between gap-3">
 		<h1 id="archive-heading" class="text-2xl font-bold text-90">研究归档</h1>
 		<p class="text-sm text-50" aria-live="polite" aria-atomic="true">
-			{#if initialized}
-				共 {sortedPosts.length} 篇报告 · 找到 {filteredPosts.length} 篇
+			{#if hasFilters && !indexLoaded}
+				共 {totalPostsCount} 篇报告 · 正在筛选完整归档…
 			{:else}
-				正在读取归档…
+				共 {totalPostsCount} 篇报告 · 找到 {hasFilters || indexLoaded ? filteredPosts.length : totalPostsCount} 篇
 			{/if}
 		</p>
 	</header>
@@ -198,10 +230,10 @@ onMount(() => {
 					<label for="archive-month" class="mb-2 block text-sm text-50">按 UTC 月份筛选</label>
 					<select id="archive-month" class="archive-control w-full min-w-0" value={filters.month} on:change={(event) => updateFilters({ month: event.currentTarget.value })}>
 						<option value="">全部月份</option>
-						{#if filters.month && !availableMonths.includes(filters.month)}
+						{#if filters.month && !monthOptions.includes(filters.month)}
 							<option value={filters.month}>{formatMonth(filters.month)}</option>
 						{/if}
-						{#each availableMonths as month}
+						{#each monthOptions as month}
 							<option value={month}>{formatMonth(month)}</option>
 						{/each}
 					</select>
@@ -216,7 +248,7 @@ onMount(() => {
 		<p class="text-sm text-50">同一标签维度内多选满足任一项（OR），不同维度及关键词、月份之间需同时满足（AND）。</p>
 		<div class="grid min-w-0 gap-3 lg:grid-cols-3">
 			{#each visibleTagGroups as group}
-				<details class="min-w-0 rounded-lg border border-[var(--primary)]/20 p-3" open={Boolean(tagSearch.trim())}>
+				<details class="min-w-0 rounded-lg border border-[var(--primary)]/20 p-3" open={Boolean(tagSearch.trim()) || group.options.some((option) => selectedTagIds.has(option.id))}>
 					<summary class="cursor-pointer font-bold text-75">
 						{group.label} <span class="text-sm font-normal text-50">（{group.options.length}）</span>
 					</summary>
@@ -248,53 +280,55 @@ onMount(() => {
 				<button type="button" class="archive-chip" aria-label={`移除月份：${formatMonth(filters.month)}`} on:click={() => updateFilters({ month: "" })}>月份：{formatMonth(filters.month)} <span aria-hidden="true">×</span></button>
 			{/if}
 			{#each filters.categories as category}
-				<button type="button" class="archive-chip" aria-label={`移除旧分类：${category}`} on:click={() => updateFilters({ categories: filters.categories.filter((value) => value !== category) })}>旧分类：{category} <span aria-hidden="true">×</span></button>
+				<button type="button" class="archive-chip" aria-label={`移除分类：${category}`} on:click={() => updateFilters({ categories: filters.categories.filter((value) => value !== category) })}>分类：{category} <span aria-hidden="true">×</span></button>
 			{/each}
 			{#if filters.uncategorized}
-				<button type="button" class="archive-chip" aria-label="移除旧分类：未分类" on:click={() => updateFilters({ uncategorized: false })}>旧分类：未分类 <span aria-hidden="true">×</span></button>
+				<button type="button" class="archive-chip" aria-label="移除分类：未分类" on:click={() => updateFilters({ uncategorized: false })}>分类：未分类 <span aria-hidden="true">×</span></button>
 			{/if}
 			<button type="button" class="archive-button" on:click={clearFilters}>清除全部筛选</button>
 		</div>
 	{/if}
 
-	{#if initialized}
-		{#each groups as group (group.month)}
-			<section class="mb-6 min-w-0" aria-label={formatMonth(group.month)}>
-				<h2 class="mb-2 flex flex-wrap items-baseline gap-3 border-b border-[var(--primary)]/20 py-3 text-xl font-bold text-75">
-					{formatMonth(group.month)}
-					<span class="text-sm font-normal text-50">本页 {group.posts.length} 篇</span>
-				</h2>
-				<ul class="min-w-0 space-y-1">
-					{#each group.posts as post (post.slug)}
-						<li class="min-w-0">
-							<a href={getPostUrlBySlug(post.slug)} aria-label={post.data.title} class="group flex min-w-0 flex-col gap-2 rounded-lg px-3 py-4 transition hover:bg-[var(--btn-plain-bg-hover)] sm:flex-row sm:gap-5">
-								<time datetime={new Date(post.data.published).toISOString()} class="shrink-0 text-sm tabular-nums text-50 sm:pt-1">{formatDate(post.data.published)}</time>
-								<div class="min-w-0 flex-1">
-									<div class="break-words font-bold leading-relaxed text-75 transition group-hover:text-[var(--primary)]">{getListTitle(post.data)}</div>
-									{#if post.data.description}
-										<p class="mt-1 break-words text-sm leading-relaxed text-50">{post.data.description}</p>
-									{/if}
-								</div>
-							</a>
-						</li>
-					{/each}
-				</ul>
-			</section>
-		{:else}
-			<div class="rounded-xl bg-[var(--btn-plain-bg-hover)] px-4 py-12 text-center">
+	{#each groups as group (group.month)}
+		<section class="mb-6 min-w-0" aria-label={formatMonth(group.month)}>
+			<h2 class="mb-2 flex flex-wrap items-baseline gap-3 border-b border-[var(--primary)]/20 py-3 text-xl font-bold text-75">
+				{formatMonth(group.month)}
+				<span class="text-sm font-normal text-50">本页 {group.posts.length} 篇</span>
+			</h2>
+			<ul class="min-w-0 space-y-1">
+				{#each group.posts as post (post.slug)}
+					<li class="min-w-0">
+						<a href={getPostUrlBySlug(post.slug)} aria-label={post.data.title} class="group flex min-w-0 flex-col gap-2 rounded-lg px-3 py-4 transition hover:bg-[var(--btn-plain-bg-hover)] sm:flex-row sm:gap-5">
+							<time datetime={new Date(post.data.published).toISOString()} class="shrink-0 text-sm tabular-nums text-50 sm:pt-1">{formatDate(post.data.published)}</time>
+							<div class="min-w-0 flex-1">
+								<div class="break-words font-bold leading-relaxed text-75 transition group-hover:text-[var(--primary)]">{getListTitle(post.data)}</div>
+								{#if post.data.description}
+									<p class="mt-1 break-words text-sm leading-relaxed text-50">{post.data.description}</p>
+								{/if}
+							</div>
+						</a>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{:else}
+		<div class="rounded-xl bg-[var(--btn-plain-bg-hover)] px-4 py-12 text-center">
+			{#if hasFilters && !indexLoaded}
+				<h2 class="text-lg font-bold text-75">正在加载完整归档索引…</h2>
+			{:else}
 				<h2 class="text-lg font-bold text-75">没有找到符合条件的报告</h2>
 				<p class="mt-2 text-sm text-50">试试减少标签、调整关键词或切换月份。</p>
 				{#if hasFilters}<button type="button" class="archive-button mt-4" on:click={clearFilters}>清除全部筛选</button>{/if}
-			</div>
-		{/each}
+			{/if}
+		</div>
+	{/each}
 
-		{#if filteredPosts.length > 0}
-			<nav class="mt-6 flex flex-wrap items-center justify-center gap-3 border-t border-[var(--primary)]/20 pt-5" aria-label="归档分页">
-				<button type="button" class="archive-button" disabled={currentPage <= 1} on:click={() => updateFilters({ page: currentPage - 1 }, false)}>上一页</button>
-				<span class="text-sm text-50" aria-live="polite" aria-atomic="true">第 {currentPage} / {totalPages} 页 · 每页 {PAGE_SIZE} 篇</span>
-				<button type="button" class="archive-button" disabled={currentPage >= totalPages} on:click={() => updateFilters({ page: currentPage + 1 }, false)}>下一页</button>
-			</nav>
-		{/if}
+	{#if (hasFilters || indexLoaded ? filteredPosts.length : totalPostsCount) > 0}
+		<nav class="mt-6 flex flex-wrap items-center justify-center gap-3 border-t border-[var(--primary)]/20 pt-5" aria-label="归档分页">
+			<button type="button" class="archive-button" disabled={currentPage <= 1} on:click={() => updateFilters({ page: currentPage - 1 }, false)}>上一页</button>
+			<span class="text-sm text-50" aria-live="polite" aria-atomic="true">第 {currentPage} / {totalPages} 页 · 每页 {PAGE_SIZE} 篇</span>
+			<button type="button" class="archive-button" disabled={currentPage >= totalPages} on:click={() => updateFilters({ page: currentPage + 1 }, false)}>下一页</button>
+		</nav>
 	{/if}
 </section>
 

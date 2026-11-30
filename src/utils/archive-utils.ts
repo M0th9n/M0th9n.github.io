@@ -118,6 +118,23 @@ export function getListTitle(data: ArchivePost["data"]): string {
 	);
 }
 
+export function toArchivePost(post: ArchivePost): ArchivePost {
+	return {
+		slug: post.slug,
+		data: {
+			title: post.data.title,
+			...(post.data.listTitle ? { listTitle: post.data.listTitle } : {}),
+			tags: post.data.tags,
+			...(post.data.category ? { category: post.data.category } : {}),
+			published: post.data.published,
+			...(post.data.description ? { description: post.data.description } : {}),
+			...(post.data.family ? { family: post.data.family } : {}),
+			...(post.data.behaviors?.length ? { behaviors: post.data.behaviors } : {}),
+			...(post.data.formats?.length ? { formats: post.data.formats } : {}),
+		},
+	};
+}
+
 export function getTagLabel(
 	id: string,
 	options: readonly { id: string; name: string }[],

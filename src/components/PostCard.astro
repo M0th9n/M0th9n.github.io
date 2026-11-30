@@ -63,7 +63,7 @@ const { remarkPluginFrontmatter } = await entry.render();
         </div>
 
         <!-- word count and read time  -->
-        <div class="text-sm text-neutral-500 dark:text-neutral-400 flex gap-4 transition">
+        <div class="text-sm text-neutral-600 dark:text-neutral-300 flex gap-4 transition">
             <div>
                 {remarkPluginFrontmatter.words} {" " + i18n(remarkPluginFrontmatter.words === 1 ? I18nKey.wordCount : I18nKey.wordsCount)}
             </div>

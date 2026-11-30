@@ -23,7 +23,10 @@
 /* Research UI: shrink grid children before clipping long metadata. */
 #main-grid { grid-template-columns: 17.5rem minmax(0, 1fr); }
 #swup-container, #content-wrapper, #post-container { min-width: 0; }
-#main-grid:has(#post-container) #sidebar-sticky { display: none; }
+@media (min-width: 1536px) {
+    #main-grid:has(#post-container) #sidebar-sticky { display: none; }
+}
+#main-grid:has(#post-container) #sidebar-sticky:empty { display: none; }
 .report-prose { max-width: 76ch !important; margin-inline: auto; overflow-wrap: anywhere; }
 :where(a, button, input, select, summary):focus-visible {
     outline: 2px solid var(--primary);

@@ -13,6 +13,7 @@ import { licenseConfig } from "src/config";
 import ImageWrapper from "../../components/misc/ImageWrapper.astro";
 import PostMetadata from "../../components/PostMeta.astro";
 import { profileConfig, siteConfig } from "../../config";
+import { getCategoryList } from "../../utils/content-utils";
 import { formatDateToYYYYMMDD } from "../../utils/date-utils";
 import ReadingTOC from "../../components/ReadingTOC.astro";
 
@@ -69,9 +70,8 @@ function languageInfo(lang: string | undefined) {
 const counterpartLanguage = counterpart
 	? languageInfo(counterpart.data.lang)
 	: undefined;
-const { Content, headings } = await entry.render();
-
-const { remarkPluginFrontmatter } = await entry.render();
+const { Content, headings, remarkPluginFrontmatter } = await entry.render();
+const showCategory = (await getCategoryList()).length > 1;
 
 const jsonLd = {
 	"@context": "https://schema.org",
@@ -98,16 +98,16 @@ const jsonLd = {
             {}
         ]}>
             <!-- word count, reading time, and the language switch when a translation exists -->
-            <div class="flex flex-wrap justify-between items-center text-neutral-500 dark:text-neutral-400 gap-3 mb-3 transition onload-animation">
+            <div class="flex flex-wrap justify-between items-center text-neutral-600 dark:text-neutral-300 gap-3 mb-3 transition onload-animation">
                 <div class="flex flex-row gap-5">
                     <div class="flex flex-row items-center">
-                        <div class="transition h-6 w-6 rounded-md bg-black/5 dark:bg-white/10 text-black/50 dark:text-white/50 flex items-center justify-center mr-2">
+                        <div class="transition h-6 w-6 rounded-md bg-black/5 dark:bg-white/10 text-black/65 dark:text-white/65 flex items-center justify-center mr-2">
                             <Icon name="material-symbols:notes-rounded"></Icon>
                         </div>
                         <div class="text-sm">{remarkPluginFrontmatter.words} {" " + i18n(I18nKey.wordsCount)}</div>
                     </div>
                     <div class="flex flex-row items-center">
-                        <div class="transition h-6 w-6 rounded-md bg-black/5 dark:bg-white/10 text-black/50 dark:text-white/50 flex items-center justify-center mr-2">
+                        <div class="transition h-6 w-6 rounded-md bg-black/5 dark:bg-white/10 text-black/65 dark:text-white/65 flex items-center justify-center mr-2">
                             <Icon name="material-symbols:schedule-outline-rounded"></Icon>
                         </div>
                         <div class="text-sm">
@@ -147,7 +147,7 @@ const jsonLd = {
                         published={entry.data.published}
                         updated={entry.data.updated}
                         tags={entry.data.tags}
-                        category={entry.data.category}
+                        category={showCategory ? entry.data.category : null}
                 ></PostMetadata>
                 {!entry.data.image && <div class="border-[var(--line-divider)] border-dashed border-b-[1px] mb-5"></div>}
             </div>
