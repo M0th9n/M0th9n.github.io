@@ -1,4 +1,5 @@
 import { defineCollection, z } from "astro:content";
+import { BEHAVIORS, FORMATS, normalizeTags } from "../utils/tag-utils";
 
 const postsCollection = defineCollection({
 	schema: z.object({
@@ -8,7 +9,15 @@ const postsCollection = defineCollection({
 		draft: z.boolean().optional().default(false),
 		description: z.string().optional().default(""),
 		image: z.string().optional().default(""),
-		tags: z.array(z.string()).optional().default([]),
+		tags: z.array(z.string()).optional().default([]).transform(normalizeTags),
+		// Optional structured metadata for new reports; legacy tags remain valid.
+		family: z.string().trim().optional(),
+		behaviors: z.array(z.enum(BEHAVIORS)).optional().default([]),
+		formats: z.array(z.enum(FORMATS)).optional().default([]),
+		listTitle: z.string().trim().optional(),
+		verdict: z.enum(["恶意", "灰色/PUA", "良性", "未定"]).optional(),
+		confidence: z.enum(["高", "中", "低"]).optional(),
+		analysisMethod: z.string().trim().optional(),
 		category: z.string().optional().nullable().default(""),
 		lang: z.string().optional().default(""),
 		/**

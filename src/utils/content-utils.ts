@@ -2,6 +2,7 @@ import { type CollectionEntry, getCollection } from "astro:content";
 import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import { getCategoryUrl } from "@utils/url-utils.ts";
+import { collectTagOptions, getPostTags, type TagOption } from "./tag-utils";
 
 /**
  * A post carrying `translationOf` is an alternate language version of another post.
@@ -45,6 +46,7 @@ async function getRawSortedPosts(includeTranslations = false) {
 			return dateA > dateB ? -1 : 1;
 		},
 	);
+	for (const post of sorted) post.data.tags = getPostTags(post.data);
 	return sorted;
 }
 
@@ -82,31 +84,13 @@ export async function getSortedPostsList(): Promise<PostForList[]> {
 
 	return sortedPostsList;
 }
-export type Tag = {
-	name: string;
-	count: number;
-};
+export type Tag = TagOption;
 
 export async function getTagList(): Promise<Tag[]> {
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data }) => {
 		return import.meta.env.PROD ? data.draft !== true : true;
 	});
-	const listedPosts = allBlogPosts.filter((entry) => !isTranslation(entry));
-
-	const countMap: { [key: string]: number } = {};
-	listedPosts.forEach((post: { data: { tags: string[] } }) => {
-		post.data.tags.forEach((tag: string) => {
-			if (!countMap[tag]) countMap[tag] = 0;
-			countMap[tag]++;
-		});
-	});
-
-	// sort tags
-	const keys: string[] = Object.keys(countMap).sort((a, b) => {
-		return a.toLowerCase().localeCompare(b.toLowerCase());
-	});
-
-	return keys.map((key) => ({ name: key, count: countMap[key] }));
+	return collectTagOptions(allBlogPosts, !import.meta.env.PROD);
 }
 
 export type Category = {

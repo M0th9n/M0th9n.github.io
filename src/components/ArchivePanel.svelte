@@ -1,154 +1,346 @@
 <script lang="ts">
 import { onMount } from "svelte";
-
-import I18nKey from "../i18n/i18nKey";
-import { i18n } from "../i18n/translation";
+import {
+	type ArchiveFilters,
+	type ArchivePost,
+	filterArchivePosts,
+	getListTitle,
+	getMonthKey,
+	readArchiveFilters,
+	writeArchiveFilters,
+} from "../utils/archive-utils";
+import {
+	TAG_KIND_LABELS,
+	type TagOption,
+	canonicalTag,
+	getTagId,
+} from "../utils/tag-utils";
 import { getPostUrlBySlug } from "../utils/url-utils";
 
-// All three are seeded from the URL query string below, so none of them is a
-// required prop — `archive.astro` only passes `sortedPosts`.
-export let tags: string[] = [];
-export let categories: string[] = [];
-export let sortedPosts: Post[] = [];
+export let sortedPosts: ArchivePost[] = [];
+export let tagOptions: TagOption[] = [];
 
-const params = new URLSearchParams(window.location.search);
-tags = params.has("tag") ? params.getAll("tag") : [];
-categories = params.has("category") ? params.getAll("category") : [];
-const uncategorized = params.get("uncategorized");
+const PAGE_SIZE = 24;
+const tagKinds = ["family", "behavior", "format"] as const;
+const emptyFilters = (): ArchiveFilters => ({
+	tags: [],
+	categories: [],
+	uncategorized: false,
+	query: "",
+	month: "",
+	page: 1,
+});
 
-interface Post {
-	slug: string;
-	data: {
-		title: string;
-		tags: string[];
-		// The posts schema allows an explicit `null` category, not just `undefined`.
-		category?: string | null;
-		published: Date;
-	};
+let filters = emptyFilters();
+let queryInput = "";
+let tagSearch = "";
+let initialized = false;
+
+function clampPage(page: number, maxPage: number): number {
+	return Number.isFinite(page)
+		? Math.min(Math.max(1, Math.floor(page)), maxPage)
+		: 1;
 }
 
-interface Group {
-	year: number;
-	posts: Post[];
-}
-
-let groups: Group[] = [];
-
-function formatDate(date: Date) {
-	const month = (date.getMonth() + 1).toString().padStart(2, "0");
-	const day = date.getDate().toString().padStart(2, "0");
-	return `${month}-${day}`;
-}
-
-function formatTag(tagList: string[]) {
-	return tagList.map((t) => `#${t}`).join(" ");
-}
-
-onMount(async () => {
-	let filteredPosts: Post[] = sortedPosts;
-
-	if (tags.length > 0) {
-		filteredPosts = filteredPosts.filter(
-			(post) =>
-				Array.isArray(post.data.tags) &&
-				post.data.tags.some((tag) => tags.includes(tag)),
-		);
-	}
-
-	if (categories.length > 0) {
-		filteredPosts = filteredPosts.filter(
-			(post) => post.data.category && categories.includes(post.data.category),
-		);
-	}
-
-	if (uncategorized) {
-		filteredPosts = filteredPosts.filter((post) => !post.data.category);
-	}
-
-	const grouped = filteredPosts.reduce(
-		(acc, post) => {
-			const year = post.data.published.getFullYear();
-			if (!acc[year]) {
-				acc[year] = [];
-			}
-			acc[year].push(post);
-			return acc;
-		},
-		{} as Record<number, Post[]>,
+function normalizePage(next: ArchiveFilters): ArchiveFilters {
+	const maxPage = Math.max(
+		1,
+		Math.ceil(filterArchivePosts(sortedPosts, next).length / PAGE_SIZE),
 	);
+	return { ...next, page: clampPage(next.page, maxPage) };
+}
 
-	const groupedPostsArray = Object.keys(grouped).map((yearStr) => ({
-		year: Number.parseInt(yearStr, 10),
-		posts: grouped[Number.parseInt(yearStr, 10)],
-	}));
+function syncSwupLocation(url: URL) {
+	// Swup's Location extends URL; preserve its getters by updating href.
+	const swup = window.swup as unknown as { location?: URL } | undefined;
+	if (swup?.location) swup.location.href = url.href;
+}
 
-	groupedPostsArray.sort((a, b) => b.year - a.year);
+// Called only from onMount or user events; no browser globals during rendering.
+function syncUrl(next: ArchiveFilters, replace = false) {
+	const url = new URL(window.location.href);
+	url.search = writeArchiveFilters(next).toString();
+	if (url.href === window.location.href) return;
+	const state = { ...window.history.state, url: url.pathname + url.search + url.hash };
+	if (replace) {
+		window.history.replaceState(state, "", url);
+	} else {
+		window.history.pushState(state, "", url);
+	}
+	syncSwupLocation(url);
+}
 
-	groups = groupedPostsArray;
+function restoreFromUrl() {
+	const incoming = readArchiveFilters(new URLSearchParams(window.location.search));
+	filters = normalizePage(incoming);
+	queryInput = filters.query;
+	if (filters.page !== incoming.page) syncUrl(filters, true);
+	initialized = true;
+}
+
+function updateFilters(patch: Partial<ArchiveFilters>, resetPage = true) {
+	filters = normalizePage({
+		...filters,
+		...patch,
+		page: resetPage ? 1 : (patch.page ?? filters.page),
+	});
+	queryInput = filters.query;
+	syncUrl(filters);
+}
+
+function toggleTag(tag: TagOption, checked: boolean) {
+	const remaining = filters.tags.filter((value) => getTagId(value) !== tag.id);
+	updateFilters({ tags: checked ? [...remaining, tag.name] : remaining });
+}
+
+function tagLabel(tag: string): string {
+	return tagOptions.find((option) => option.id === getTagId(tag))?.name ?? canonicalTag(tag);
+}
+
+function removeTag(tag: string) {
+	updateFilters({ tags: filters.tags.filter((value) => getTagId(value) !== getTagId(tag)) });
+}
+
+function clearFilters() {
+	tagSearch = "";
+	updateFilters(emptyFilters());
+}
+
+function matchesTag(option: TagOption, search: string): boolean {
+	const needle = search.trim().toLocaleLowerCase();
+	if (!needle) return true;
+	const canonical = canonicalTag(search.trim()).toLocaleLowerCase();
+	return [option.name, option.id, canonicalTag(option.name)].some((value) => {
+		const text = value.toLocaleLowerCase();
+		return text.includes(needle) || text.includes(canonical);
+	});
+}
+
+function formatMonth(month: string): string {
+	const [year, number] = month.split("-");
+	return `${year} 年 ${Number(number)} 月`;
+}
+
+function formatDate(value: Date | string): string {
+	const date = new Date(value);
+	return `${String(date.getUTCMonth() + 1).padStart(2, "0")}-${String(date.getUTCDate()).padStart(2, "0")}`;
+}
+
+function groupByMonth(posts: ArchivePost[]) {
+	const groups: { month: string; posts: ArchivePost[] }[] = [];
+	for (const post of posts) {
+		const month = getMonthKey(post.data.published);
+		let group = groups.find((item) => item.month === month);
+		if (!group) {
+			group = { month, posts: [] };
+			groups.push(group);
+		}
+		group.posts.push(post);
+	}
+	return groups;
+}
+
+$: availableMonths = [...new Set(sortedPosts.map((post) => getMonthKey(post.data.published)))].sort().reverse();
+$: visibleTagGroups = tagKinds.map((kind) => ({
+	kind,
+	label: kind === "family" ? "家族/研究对象" : TAG_KIND_LABELS[kind],
+	options: tagOptions.filter((option) => option.kind === kind && matchesTag(option, tagSearch)),
+}));
+$: selectedTagIds = new Set(filters.tags.map(getTagId));
+$: filteredPosts = filterArchivePosts(sortedPosts, filters);
+$: totalPages = Math.max(1, Math.ceil(filteredPosts.length / PAGE_SIZE));
+$: currentPage = clampPage(filters.page, totalPages);
+$: pagePosts = filteredPosts.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+$: groups = groupByMonth(pagePosts);
+$: hasFilters = filters.tags.length > 0 || filters.categories.length > 0 || filters.uncategorized || Boolean(filters.query || filters.month);
+
+onMount(() => {
+	const archivePath = window.location.pathname;
+	restoreFromUrl();
+	const restoreArchive = () => {
+		if (window.location.pathname !== archivePath) return;
+		restoreFromUrl();
+		syncSwupLocation(new URL(window.location.href));
+	};
+	// Restore same-page filters before Swup's bubbling popstate listener.
+	window.addEventListener("popstate", restoreArchive, true);
+	return () => window.removeEventListener("popstate", restoreArchive, true);
 });
 </script>
 
-<div class="card-base px-8 py-6">
-    {#each groups as group}
-        <div>
-            <div class="flex flex-row w-full items-center h-[3.75rem]">
-                <div class="w-[15%] md:w-[10%] transition text-2xl font-bold text-right text-75">
-                    {group.year}
-                </div>
-                <div class="w-[15%] md:w-[10%]">
-                    <div
-                            class="h-3 w-3 bg-none rounded-full outline outline-[var(--primary)] mx-auto
-                  -outline-offset-[2px] z-50 outline-3"
-                    ></div>
-                </div>
-                <div class="w-[70%] md:w-[80%] transition text-left text-50">
-                    {group.posts.length} {i18n(group.posts.length === 1 ? I18nKey.postCount : I18nKey.postsCount)}
-                </div>
-            </div>
+<section class="card-base min-w-0 px-4 py-6 sm:px-8" aria-labelledby="archive-heading">
+	<header class="mb-6 flex flex-wrap items-baseline justify-between gap-3">
+		<h1 id="archive-heading" class="text-2xl font-bold text-90">研究归档</h1>
+		<p class="text-sm text-50" aria-live="polite" aria-atomic="true">
+			{#if initialized}
+				共 {sortedPosts.length} 篇报告 · 找到 {filteredPosts.length} 篇
+			{:else}
+				正在读取归档…
+			{/if}
+		</p>
+	</header>
 
-            {#each group.posts as post}
-                <a
-                        href={getPostUrlBySlug(post.slug)}
-                        aria-label={post.data.title}
-                        class="group btn-plain !block h-10 w-full rounded-lg hover:text-[initial]"
-                >
-                    <div class="flex flex-row justify-start items-center h-full">
-                        <!-- date -->
-                        <div class="w-[15%] md:w-[10%] transition text-sm text-right text-50">
-                            {formatDate(post.data.published)}
-                        </div>
+	<div class="mb-6 space-y-4 rounded-xl border border-[var(--primary)]/20 bg-[var(--btn-plain-bg-hover)] p-4">
+		<form class="grid min-w-0 gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,12rem)]" on:submit|preventDefault={() => updateFilters({ query: queryInput.trim() })}>
+			<details class="min-w-0" open>
+				<summary class="cursor-pointer font-bold text-75">报告关键词{filters.query ? `：${filters.query}` : ""}</summary>
+				<div class="mt-3">
+					<label for="archive-query" class="mb-2 block text-sm text-50">搜索报告标题、描述或关键词</label>
+					<div class="flex min-w-0 flex-wrap gap-2">
+						<input id="archive-query" type="search" class="archive-control min-w-0 flex-1" placeholder="输入研究关键词" bind:value={queryInput} on:change={() => updateFilters({ query: queryInput.trim() })} />
+						<button type="submit" class="archive-button">搜索</button>
+					</div>
+				</div>
+			</details>
+			<details class="min-w-0" open>
+				<summary class="cursor-pointer font-bold text-75">发布月份{filters.month ? `：${formatMonth(filters.month)}` : ""}</summary>
+				<div class="mt-3">
+					<label for="archive-month" class="mb-2 block text-sm text-50">按 UTC 月份筛选</label>
+					<select id="archive-month" class="archive-control w-full min-w-0" value={filters.month} on:change={(event) => updateFilters({ month: event.currentTarget.value })}>
+						<option value="">全部月份</option>
+						{#if filters.month && !availableMonths.includes(filters.month)}
+							<option value={filters.month}>{formatMonth(filters.month)}</option>
+						{/if}
+						{#each availableMonths as month}
+							<option value={month}>{formatMonth(month)}</option>
+						{/each}
+					</select>
+				</div>
+			</details>
+		</form>
 
-                        <!-- dot and line -->
-                        <div class="w-[15%] md:w-[10%] relative dash-line h-full flex items-center">
-                            <div
-                                    class="transition-all mx-auto w-1 h-1 rounded group-hover:h-5
-                       bg-[oklch(0.5_0.05_var(--hue))] group-hover:bg-[var(--primary)]
-                       outline outline-4 z-50
-                       outline-[var(--card-bg)]
-                       group-hover:outline-[var(--btn-plain-bg-hover)]
-                       group-active:outline-[var(--btn-plain-bg-active)]"
-                            ></div>
-                        </div>
+		<div id="tag-browser">
+			<label for="archive-tag-search" class="mb-2 block text-sm font-bold text-75">查找标签（完整词表，含单篇标签）</label>
+			<input id="archive-tag-search" type="search" class="archive-control w-full min-w-0" placeholder="搜索规范名或旧别名" bind:value={tagSearch} />
+		</div>
+		<p class="text-sm text-50">同一标签维度内多选满足任一项（OR），不同维度及关键词、月份之间需同时满足（AND）。</p>
+		<div class="grid min-w-0 gap-3 lg:grid-cols-3">
+			{#each visibleTagGroups as group}
+				<details class="min-w-0 rounded-lg border border-[var(--primary)]/20 p-3" open={Boolean(tagSearch.trim())}>
+					<summary class="cursor-pointer font-bold text-75">
+						{group.label} <span class="text-sm font-normal text-50">（{group.options.length}）</span>
+					</summary>
+					<div class="mt-3 max-h-64 space-y-1 overflow-y-auto overscroll-contain">
+						{#each group.options as option (option.id)}
+							<label for={`archive-tag-${encodeURIComponent(option.id)}`} class="flex min-w-0 cursor-pointer items-start gap-2 rounded p-2 text-sm text-75 hover:bg-[var(--card-bg)]">
+								<input id={`archive-tag-${encodeURIComponent(option.id)}`} type="checkbox" class="mt-1 shrink-0 accent-[var(--primary)]" checked={selectedTagIds.has(option.id)} on:change={(event) => toggleTag(option, event.currentTarget.checked)} />
+								<span class="min-w-0 flex-1 break-words">{option.name}</span>
+								<span class="shrink-0 text-50">{option.count} 篇</span>
+							</label>
+						{:else}
+							<p class="py-2 text-sm text-50">没有匹配的标签</p>
+						{/each}
+					</div>
+				</details>
+			{/each}
+		</div>
+	</div>
 
-                        <!-- post title -->
-                        <div
-                                class="w-[70%] md:max-w-[65%] md:w-[65%] text-left font-bold
-                     group-hover:translate-x-1 transition-all group-hover:text-[var(--primary)]
-                     text-75 pr-8 whitespace-nowrap overflow-ellipsis overflow-hidden"
-                        >
-                            {post.data.title}
-                        </div>
+	{#if hasFilters}
+		<div class="mb-6 flex min-w-0 flex-wrap items-center gap-2" aria-label="已选筛选条件">
+			{#each filters.tags as tag}
+				<button type="button" class="archive-chip" aria-label={`移除标签：${tagLabel(tag)}`} on:click={() => removeTag(tag)}>标签：{tagLabel(tag)} <span aria-hidden="true">×</span></button>
+			{/each}
+			{#if filters.query}
+				<button type="button" class="archive-chip" aria-label={`移除关键词：${filters.query}`} on:click={() => updateFilters({ query: "" })}>关键词：{filters.query} <span aria-hidden="true">×</span></button>
+			{/if}
+			{#if filters.month}
+				<button type="button" class="archive-chip" aria-label={`移除月份：${formatMonth(filters.month)}`} on:click={() => updateFilters({ month: "" })}>月份：{formatMonth(filters.month)} <span aria-hidden="true">×</span></button>
+			{/if}
+			{#each filters.categories as category}
+				<button type="button" class="archive-chip" aria-label={`移除旧分类：${category}`} on:click={() => updateFilters({ categories: filters.categories.filter((value) => value !== category) })}>旧分类：{category} <span aria-hidden="true">×</span></button>
+			{/each}
+			{#if filters.uncategorized}
+				<button type="button" class="archive-chip" aria-label="移除旧分类：未分类" on:click={() => updateFilters({ uncategorized: false })}>旧分类：未分类 <span aria-hidden="true">×</span></button>
+			{/if}
+			<button type="button" class="archive-button" on:click={clearFilters}>清除全部筛选</button>
+		</div>
+	{/if}
 
-                        <!-- tag list -->
-                        <div
-                                class="hidden md:block md:w-[15%] text-left text-sm transition
-                     whitespace-nowrap overflow-ellipsis overflow-hidden text-30"
-                        >
-                            {formatTag(post.data.tags)}
-                        </div>
-                    </div>
-                </a>
-            {/each}
-        </div>
-    {/each}
-</div>
+	{#if initialized}
+		{#each groups as group (group.month)}
+			<section class="mb-6 min-w-0" aria-label={formatMonth(group.month)}>
+				<h2 class="mb-2 flex flex-wrap items-baseline gap-3 border-b border-[var(--primary)]/20 py-3 text-xl font-bold text-75">
+					{formatMonth(group.month)}
+					<span class="text-sm font-normal text-50">本页 {group.posts.length} 篇</span>
+				</h2>
+				<ul class="min-w-0 space-y-1">
+					{#each group.posts as post (post.slug)}
+						<li class="min-w-0">
+							<a href={getPostUrlBySlug(post.slug)} aria-label={post.data.title} class="group flex min-w-0 flex-col gap-2 rounded-lg px-3 py-4 transition hover:bg-[var(--btn-plain-bg-hover)] sm:flex-row sm:gap-5">
+								<time datetime={new Date(post.data.published).toISOString()} class="shrink-0 text-sm tabular-nums text-50 sm:pt-1">{formatDate(post.data.published)}</time>
+								<div class="min-w-0 flex-1">
+									<div class="break-words font-bold leading-relaxed text-75 transition group-hover:text-[var(--primary)]">{getListTitle(post.data)}</div>
+									{#if post.data.description}
+										<p class="mt-1 break-words text-sm leading-relaxed text-50">{post.data.description}</p>
+									{/if}
+								</div>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			</section>
+		{:else}
+			<div class="rounded-xl bg-[var(--btn-plain-bg-hover)] px-4 py-12 text-center">
+				<h2 class="text-lg font-bold text-75">没有找到符合条件的报告</h2>
+				<p class="mt-2 text-sm text-50">试试减少标签、调整关键词或切换月份。</p>
+				{#if hasFilters}<button type="button" class="archive-button mt-4" on:click={clearFilters}>清除全部筛选</button>{/if}
+			</div>
+		{/each}
+
+		{#if filteredPosts.length > 0}
+			<nav class="mt-6 flex flex-wrap items-center justify-center gap-3 border-t border-[var(--primary)]/20 pt-5" aria-label="归档分页">
+				<button type="button" class="archive-button" disabled={currentPage <= 1} on:click={() => updateFilters({ page: currentPage - 1 }, false)}>上一页</button>
+				<span class="text-sm text-50" aria-live="polite" aria-atomic="true">第 {currentPage} / {totalPages} 页 · 每页 {PAGE_SIZE} 篇</span>
+				<button type="button" class="archive-button" disabled={currentPage >= totalPages} on:click={() => updateFilters({ page: currentPage + 1 }, false)}>下一页</button>
+			</nav>
+		{/if}
+	{/if}
+</section>
+
+<style>
+	.archive-control {
+		border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+		border-radius: 0.5rem;
+		background: var(--card-bg);
+		color: var(--tw-prose-body, inherit);
+		padding: 0.6rem 0.75rem;
+	}
+
+	.archive-button,
+	.archive-chip {
+		max-width: 100%;
+		border-radius: 0.5rem;
+		background: var(--btn-plain-bg-hover);
+		color: var(--btn-content);
+		padding: 0.5rem 0.75rem;
+		overflow-wrap: anywhere;
+		text-align: left;
+		transition: background-color 150ms;
+	}
+
+	.archive-chip {
+		border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+		font-size: 0.875rem;
+	}
+
+	.archive-button:hover:not(:disabled),
+	.archive-chip:hover {
+		background: var(--btn-plain-bg-active);
+	}
+
+	.archive-button:disabled {
+		cursor: not-allowed;
+		opacity: 0.4;
+	}
+
+	:where(input, select, button, summary, a):focus-visible {
+		outline: 2px solid var(--primary);
+		outline-offset: 3px;
+	}
+
+	summary,
+	a {
+		overflow-wrap: anywhere;
+	}
+</style>
