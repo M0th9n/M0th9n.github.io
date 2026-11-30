@@ -1,0 +1,17 @@
+---
+import type { MarkdownHeading } from "astro";
+interface Props { headings: MarkdownHeading[]; }
+const { headings } = Astro.props;
+const minDepth = Math.min(...headings.map((heading) => heading.depth));
+const entries = headings.filter((heading) => heading.depth <= minDepth + 1);
+---
+{entries.length > 0 && <details class="reading-toc 2xl:hidden rounded-lg border border-black/10 dark:border-white/15 mb-6" data-pagefind-ignore>
+    <summary class="cursor-pointer px-4 py-3 font-medium text-75">本篇目录 · {entries.length} 个章节</summary>
+    <nav aria-label="本篇目录" class="px-4 pb-4 max-h-80 overflow-auto">
+        <ul class="space-y-1">
+            {entries.map((heading) => <li class:list={[{ "pl-4": heading.depth > minDepth }]}>
+                <a class="link block py-1.5 text-sm break-words" href={`#${heading.slug}`}>{heading.text.replace(/#$/, "")}</a>
+            </li>)}
+        </ul>
+    </nav>
+</details>}

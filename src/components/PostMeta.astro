@@ -3,7 +3,8 @@ import { Icon } from "astro-icon/components";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
 import { formatDateToYYYYMMDD } from "../utils/date-utils";
-import { getCategoryUrl, getTagUrl } from "../utils/url-utils";
+import { normalizeTags } from "../utils/tag-utils";
+import { getCategoryUrl, getTagUrl, url } from "../utils/url-utils";
 
 interface Props {
 	class: string;
@@ -13,70 +14,29 @@ interface Props {
 	category: string | null;
 	hideTagsForMobile?: boolean;
 	hideUpdateDate?: boolean;
+	maxTags?: number;
 }
-const {
-	published,
-	updated,
-	tags,
-	category,
-	hideTagsForMobile = false,
-	hideUpdateDate = false,
-} = Astro.props;
-const className = Astro.props.class;
+const { published, updated, tags, category, hideTagsForMobile = false,
+	hideUpdateDate = false, maxTags = Number.POSITIVE_INFINITY } = Astro.props;
+const normalized = normalizeTags(tags);
+const visible = normalized.slice(0, maxTags);
+const remaining = normalized.length - visible.length;
 ---
-
-<div class:list={["flex flex-wrap text-neutral-500 dark:text-neutral-400 items-center gap-4 gap-x-4 gap-y-2", className]}>
-    <!-- publish date -->
-    <div class="flex items-center">
-        <div class="meta-icon"
-        >
-            <Icon name="material-symbols:calendar-today-outline-rounded" class="text-xl"></Icon>
-        </div>
-        <span class="text-50 text-sm font-medium">{formatDateToYYYYMMDD(published)}</span>
+<div class:list={["flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-neutral-600 dark:text-neutral-300", Astro.props.class]}>
+    <div class="flex items-center gap-2">
+        <Icon name="material-symbols:calendar-today-outline-rounded" class="text-lg" />
+        <time datetime={formatDateToYYYYMMDD(published)}>{formatDateToYYYYMMDD(published)}</time>
     </div>
-
-    <!-- update date -->
     {!hideUpdateDate && updated && updated.getTime() !== published.getTime() && (
-        <div class="flex items-center">
-            <div class="meta-icon"
-            >
-                <Icon name="material-symbols:edit-calendar-outline-rounded" class="text-xl"></Icon>
-            </div>
-            <span class="text-50 text-sm font-medium">{formatDateToYYYYMMDD(updated)}</span>
+        <div class="flex items-center gap-2">
+            <Icon name="material-symbols:edit-calendar-outline-rounded" class="text-lg" />
+            <time datetime={formatDateToYYYYMMDD(updated)}>{formatDateToYYYYMMDD(updated)}</time>
         </div>
     )}
-
-    <!-- categories -->
-    <div class="flex items-center">
-        <div class="meta-icon"
-        >
-            <Icon name="material-symbols:book-2-outline-rounded" class="text-xl"></Icon>
-        </div>
-        <div class="flex flex-row flex-nowrap items-center">
-            <a href={getCategoryUrl(category)} aria-label={`View all posts in the ${category} category`}
-               class="link-lg transition text-50 text-sm font-medium
-                            hover:text-[var(--primary)] dark:hover:text-[var(--primary)] whitespace-nowrap">
-                {category || i18n(I18nKey.uncategorized)}
-            </a>
-        </div>
-    </div>
-
-    <!-- tags -->
-    <div class:list={["items-center", {"flex": !hideTagsForMobile, "hidden md:flex": hideTagsForMobile}]}>
-        <div class="meta-icon"
-        >
-            <Icon name="material-symbols:tag-rounded" class="text-xl"></Icon>
-        </div>
-        <div class="flex flex-row flex-nowrap items-center">
-            {(tags && tags.length > 0) && tags.map((tag, i) => (
-                <div class:list={[{"hidden": i == 0}, "mx-1.5 text-[var(--meta-divider)] text-sm"]}>/</div>
-                <a href={getTagUrl(tag)} aria-label={`View all posts with the ${tag.trim()} tag`}
-                   class="link-lg transition text-50 text-sm font-medium
-                                hover:text-[var(--primary)] dark:hover:text-[var(--primary)] whitespace-nowrap">
-                    {tag.trim()}
-                </a>
-            ))}
-            {!(tags && tags.length > 0) && <div class="transition text-50 text-sm font-medium">{i18n(I18nKey.noTags)}</div>}
-        </div>
+    {category && <a href={getCategoryUrl(category)} class="link break-words max-w-full" aria-label={`分类：${category}`}>{category}</a>}
+    <div class:list={["min-w-0 max-w-full flex-wrap items-center gap-x-3 gap-y-2", { "flex": !hideTagsForMobile, "hidden md:flex": hideTagsForMobile }]}>
+        {visible.map((tag) => <a href={getTagUrl(tag)} class="link max-w-full break-words" aria-label={`标签：${tag}`}>#{tag}</a>)}
+        {remaining > 0 && <a href={url("/archive/")} class="link" aria-label={`还有 ${remaining} 个标签，查看完整归档`}>+{remaining}</a>}
+        {!normalized.length && <span>{i18n(I18nKey.noTags)}</span>}
     </div>
 </div>

@@ -10,7 +10,7 @@ import { LinkPreset } from "./types/config";
 export const siteConfig: SiteConfig = {
 	title: "M0th9n",
 	subtitle: "二进制安全研究",
-	lang: "en", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
+	lang: "zh_CN", // Primary interface language; report translations keep their own lang.
 	themeColor: {
 		// 200 = 冷青。与图里表示「动态观测」的玫红（#e11d48）区分开，
 		// 又比默认的 250 蓝紫更接近终端/安全研究的视觉习惯。

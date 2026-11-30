@@ -1,35 +1,30 @@
 ---
-
-import I18nKey from "../../i18n/i18nKey";
-import { i18n } from "../../i18n/translation";
 import { getTagList } from "../../utils/content-utils";
-import { getTagUrl } from "../../utils/url-utils";
-import ButtonTag from "../control/ButtonTag.astro";
+import { getPopularTags } from "../../utils/tag-utils";
+import { getTagUrl, url } from "../../utils/url-utils";
 import WidgetLayout from "./WidgetLayout.astro";
 
-const allTags = await getTagList();
-// 家族名是自由文本，每出现一个新家族就多一个标签。只出现一次的标签（大多是
-// 一次性家族名）不进侧边栏，否则标签云会随日报无限膨胀；文章页仍会显示该标签，
-// 按它筛选归档也照常可用。
-const tags = allTags.filter((t) => t.count >= 2);
-
-const COLLAPSED_HEIGHT = "7.5rem";
-
-const isCollapsed = tags.length >= 20;
-
-interface Props {
-	class?: string;
-	style?: string;
-}
-const className = Astro.props.class;
-const style = Astro.props.style;
+const tags = getPopularTags(await getTagList());
+const groups = [
+	{ label: "行为与格式", tags: tags.filter((tag) => tag.kind !== "family") },
+	{ label: "热门家族 / 研究对象", tags: tags.filter((tag) => tag.kind === "family") },
+];
+interface Props { class?: string; style?: string; }
+const { class: className, style } = Astro.props;
 ---
-<WidgetLayout name={i18n(I18nKey.tags)} id="tags" isCollapsed={isCollapsed} collapsedHeight={COLLAPSED_HEIGHT} class={className} style={style}>
-    <div class="flex gap-2 flex-wrap">
-        {tags.map(t => (
-            <ButtonTag href={getTagUrl(t.name)} label={`View all posts with the ${t.name.trim()} tag`}>
-                {t.name.trim()}
-            </ButtonTag>
-        ))}
-    </div>
+<WidgetLayout name="快速筛选" id="tags" class={className} style={style}>
+    {groups.filter((group) => group.tags.length).map((group) => (
+        <section class="mb-4">
+            <h2 class="text-xs font-medium text-50 mb-2 px-1">{group.label}</h2>
+            <div class="flex flex-wrap gap-2">
+                {group.tags.map((tag) => (
+                    <a href={getTagUrl(tag.name)} class="tag-shortcut btn-regular rounded-lg px-2.5 py-1.5 text-sm max-w-full break-words"
+                       aria-label={`${tag.name}，${tag.count} 篇报告`}>
+                        {tag.name}<span class="ml-2 text-75 tabular-nums">{tag.count}</span>
+                    </a>
+                ))}
+            </div>
+        </section>
+    ))}
+    <a href={url("/archive/#tag-browser")} class="link block text-sm font-medium px-1">搜索全部标签 →</a>
 </WidgetLayout>
