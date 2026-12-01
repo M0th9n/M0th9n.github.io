@@ -168,7 +168,14 @@ $: hasFilters = filters.tags.length > 0 || filters.categories.length > 0 || filt
 
 onMount(() => {
 	const archivePath = window.location.pathname;
+	const focusTagBrowserIfTargeted = () => {
+		if (window.location.hash !== "#tag-browser") return;
+		requestAnimationFrame(() => {
+			document.getElementById("archive-tag-search")?.focus({ preventScroll: false });
+		});
+	};
 	restoreFromUrl(false);
+	focusTagBrowserIfTargeted();
 	const controller = new AbortController();
 	if (!indexLoaded) {
 		fetch(url("/archive-index.json"), { signal: controller.signal })
@@ -193,9 +200,11 @@ onMount(() => {
 	};
 	// Restore same-page filters before Swup's bubbling popstate listener.
 	window.addEventListener("popstate", restoreArchive, true);
+	window.addEventListener("hashchange", focusTagBrowserIfTargeted);
 	return () => {
 		controller.abort();
 		window.removeEventListener("popstate", restoreArchive, true);
+		window.removeEventListener("hashchange", focusTagBrowserIfTargeted);
 	};
 });
 </script>
@@ -212,33 +221,27 @@ onMount(() => {
 		</p>
 	</header>
 
-	<div class="mb-6 space-y-4 rounded-xl border border-[var(--primary)]/20 bg-[var(--btn-plain-bg-hover)] p-4">
+	<div id="archive-filters" class="mb-6 space-y-4 rounded-xl border border-[var(--primary)]/20 bg-[var(--btn-plain-bg-hover)] p-4">
 		<form class="grid min-w-0 gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,12rem)]" on:submit|preventDefault={() => updateFilters({ query: queryInput.trim() })}>
-			<details class="min-w-0" open>
-				<summary class="cursor-pointer font-bold text-75">报告关键词{filters.query ? `：${filters.query}` : ""}</summary>
-				<div class="mt-3">
-					<label for="archive-query" class="mb-2 block text-sm text-50">搜索报告标题、描述或关键词</label>
-					<div class="flex min-w-0 flex-wrap gap-2">
-						<input id="archive-query" type="search" class="archive-control min-w-0 flex-1" placeholder="输入研究关键词" bind:value={queryInput} on:change={() => updateFilters({ query: queryInput.trim() })} />
-						<button type="submit" class="archive-button">搜索</button>
-					</div>
+			<div class="min-w-0">
+				<label for="archive-query" class="mb-2 block text-sm font-bold text-75">报告关键词（标题 / 描述 / 标签）</label>
+				<div class="flex min-w-0 flex-wrap gap-2">
+					<input id="archive-query" type="search" class="archive-control min-w-0 flex-1" placeholder="输入关键词（正文全文请用顶部搜索框）" bind:value={queryInput} on:change={() => updateFilters({ query: queryInput.trim() })} />
+					<button type="submit" class="archive-button">筛选</button>
 				</div>
-			</details>
-			<details class="min-w-0" open>
-				<summary class="cursor-pointer font-bold text-75">发布月份{filters.month ? `：${formatMonth(filters.month)}` : ""}</summary>
-				<div class="mt-3">
-					<label for="archive-month" class="mb-2 block text-sm text-50">按 UTC 月份筛选</label>
-					<select id="archive-month" class="archive-control w-full min-w-0" value={filters.month} on:change={(event) => updateFilters({ month: event.currentTarget.value })}>
-						<option value="">全部月份</option>
-						{#if filters.month && !monthOptions.includes(filters.month)}
-							<option value={filters.month}>{formatMonth(filters.month)}</option>
-						{/if}
-						{#each monthOptions as month}
-							<option value={month}>{formatMonth(month)}</option>
-						{/each}
-					</select>
-				</div>
-			</details>
+			</div>
+			<div class="min-w-0">
+				<label for="archive-month" class="mb-2 block text-sm font-bold text-75">发布月份（UTC）</label>
+				<select id="archive-month" class="archive-control w-full min-w-0" value={filters.month} on:change={(event) => updateFilters({ month: event.currentTarget.value })}>
+					<option value="">全部月份</option>
+					{#if filters.month && !monthOptions.includes(filters.month)}
+						<option value={filters.month}>{formatMonth(filters.month)}</option>
+					{/if}
+					{#each monthOptions as month}
+						<option value={month}>{formatMonth(month)}</option>
+					{/each}
+				</select>
+			</div>
 		</form>
 
 		<div id="tag-browser">
@@ -337,8 +340,25 @@ onMount(() => {
 		border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
 		border-radius: 0.5rem;
 		background: var(--card-bg);
-		color: var(--tw-prose-body, inherit);
+		color: rgb(0 0 0 / 0.9);
 		padding: 0.6rem 0.75rem;
+	}
+
+	:global(.dark) .archive-control {
+		color: rgb(255 255 255 / 0.9);
+	}
+
+	.archive-control::placeholder {
+		color: rgb(0 0 0 / 0.45);
+	}
+
+	:global(.dark) .archive-control::placeholder {
+		color: rgb(255 255 255 / 0.5);
+	}
+
+	.archive-control option {
+		background: var(--card-bg);
+		color: inherit;
 	}
 
 	.archive-button,
