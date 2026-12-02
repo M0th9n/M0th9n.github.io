@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: WSF PowerShell Downloader (other · wsf · 6ecae7ba)"
+title: "Malware Sample Analysis: WSF PowerShell Downloader (other · wsf · 6ecae7ba)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): WSF PowerShell Downloader · downloader/dropper · difficulty easy · pure static analysis"

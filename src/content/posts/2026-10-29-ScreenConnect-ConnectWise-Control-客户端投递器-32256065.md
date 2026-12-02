@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：ScreenConnect (ConnectWise Control) 客户端投递器（PE · exe · 32256065）"
+title: "恶意样本分析：ScreenConnect（ConnectWise Control） 客户端投递器（PE · exe · 32256065）"
 published: 2026-10-29
 draft: false
 description: "恶意（置信度中）：ScreenConnect (ConnectWise Control) 客户端投递器 · loader/downloader/rat · 难度 medium · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: DeviceSync Stealer (internal tag nblx-v2) (PE · exe · 494610ff)"
+title: "Malware Sample Analysis: DeviceSync Stealer (internal tag nblx-v2) (PE · exe · 494610ff)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: low): DeviceSync Stealer (internal tag nblx-v2) · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"

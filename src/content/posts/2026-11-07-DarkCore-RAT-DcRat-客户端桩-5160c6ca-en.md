@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: DarkCore RAT (DcRat client stub) (PE · exe · 5160c6ca)"
+title: "Malware Sample Analysis: DarkCore RAT (DcRat client stub) (PE · exe · 5160c6ca)"
 published: 2026-11-07
 draft: false
 description: "Malicious (medium confidence): DarkCore RAT (DcRat client stub) · rat/backdoor/injector · difficulty hard · Dynamic sandbox analysis + static decompilation"

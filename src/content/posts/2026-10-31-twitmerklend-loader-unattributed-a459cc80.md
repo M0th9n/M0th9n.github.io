@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：twitmerklend-loader (unattributed)（PE · exe · a459cc80）"
+title: "恶意样本分析：twitmerklend-loader — 未归因（PE · exe · a459cc80）"
 published: 2026-10-31
 draft: false
 description: "恶意（置信度低）：twitmerklend-loader (unattributed) · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"

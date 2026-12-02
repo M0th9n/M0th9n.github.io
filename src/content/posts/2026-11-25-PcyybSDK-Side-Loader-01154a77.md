@@ -3,7 +3,7 @@ title: "恶意样本分析：PcyybSDK Side-Loader（other · iso · 01154a77）"
 published: 2026-11-25
 draft: false
 description: "恶意（置信度中）：PcyybSDK Side-Loader · loader · 难度 hard · 纯静态分析"
-tags: ["PcyybSDK Side", "loader"]
+tags: ["PcyybSDK Side-Loader", "loader", "ISO"]
 category: "恶意样本日报"
 lang: "zh"
 ---

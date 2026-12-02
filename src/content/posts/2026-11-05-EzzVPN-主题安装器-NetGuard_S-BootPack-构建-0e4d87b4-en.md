@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: EzzVPN-themed installer (NetGuard_S / BootPack build) (PE · exe · 0e4d87b4)"
+title: "Malware Sample Analysis: EzzVPN-themed installer (NetGuard_S / BootPack build) (PE · exe · 0e4d87b4)"
 published: 2026-11-05
 draft: false
 description: "Malicious (low confidence): EzzVPN-themed installer (NetGuard_S / BootPack build) · dropper/pua_bundler · difficulty hard · dynamic sandbox + static decompilation"

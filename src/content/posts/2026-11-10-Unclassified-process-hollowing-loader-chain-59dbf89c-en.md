@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unclassified process-hollowing loader chain (other · vbe · 59dbf89c)"
+title: "Malware Sample Analysis: Unclassified process-hollowing loader chain (other · vbe · 59dbf89c)"
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): Unclassified process-hollowing loader chain · dropper/loader · difficulty medium · Static analysis only"

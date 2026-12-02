@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: HTA PowerShell downloader (unattributed) (other · hta · 76d4367b)"
+title: "Malware Sample Analysis: HTA PowerShell downloader (unattributed) (other · hta · 76d4367b)"
 published: 2026-11-18
 draft: false
 description: "Malicious (low confidence): HTA PowerShell downloader (unattributed) · downloader/loader · difficulty medium · pure static analysis"

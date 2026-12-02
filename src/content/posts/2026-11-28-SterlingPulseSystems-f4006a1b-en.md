@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: SterlingPulseSystems (PE · exe · f4006a1b)"
+title: "Malware Sample Analysis: SterlingPulseSystems (PE · exe · f4006a1b)"
 published: 2026-11-28
 draft: false
 description: "Malicious (medium confidence): SterlingPulseSystems · loader/backdoor · difficulty hard · dynamic sandbox + static decompilation"

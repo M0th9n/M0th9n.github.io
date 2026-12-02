@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Vietnam852 Loader (PE · exe · ab6d56fb)"
+title: "Malware Sample Analysis: Vietnam852 Loader (PE · exe · ab6d56fb)"
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Vietnam852 Loader · loader/downloader/botnet · difficulty medium · dynamic sandbox + static decompilation"

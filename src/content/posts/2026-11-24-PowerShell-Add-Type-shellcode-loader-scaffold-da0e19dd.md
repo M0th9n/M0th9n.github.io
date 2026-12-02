@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：PowerShell Add-Type shellcode loader (scaffold)（PE · dll · da0e19dd）"
+title: "恶意样本分析：PowerShell Add-Type shellcode loader — scaffold（PE · dll · da0e19dd）"
 published: 2026-11-24
 draft: false
 description: "恶意（置信度低）：PowerShell Add-Type shellcode loader (scaffold) · loader/injector · 难度 easy · 动态沙箱 + 静态反编译"

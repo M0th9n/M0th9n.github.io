@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: WSF PowerShell Loader (other · wsf · 27957fd6)"
+title: "Malware Sample Analysis: WSF PowerShell Loader (other · wsf · 27957fd6)"
 published: 2026-11-23
 draft: false
 description: "Malicious (confidence: medium): WSF PowerShell Loader · downloader/loader · difficulty easy · pure static analysis"

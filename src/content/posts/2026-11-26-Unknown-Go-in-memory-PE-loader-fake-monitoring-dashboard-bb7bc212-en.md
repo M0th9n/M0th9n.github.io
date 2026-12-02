@@ -1,5 +1,5 @@
 ---
-title: "Malware analysis: Unknown Go in-memory PE loader (fake monitoring dashboard) (PE · exe · bb7bc212)"
+title: "Malware Sample Analysis: Unknown Go in-memory PE loader (fake monitoring dashboard) (PE · exe · bb7bc212)"
 published: 2026-11-26
 draft: false
 description: "Malicious (low confidence): Unknown Go in-memory PE loader (fake monitoring dashboard) · loader · difficulty hard · dynamic sandbox + static decompilation"

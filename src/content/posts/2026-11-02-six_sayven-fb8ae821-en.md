@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: six_sayven (ELF · elf · fb8ae821)"
+title: "Malware Sample Analysis: six_sayven (ELF · elf · fb8ae821)"
 published: 2026-11-02
 draft: false
 description: "Malicious (low confidence): six_sayven · botnet/backdoor · difficulty hard · dynamic sandbox + static decompilation"

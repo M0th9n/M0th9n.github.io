@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: ScreenConnect (other · msi · ded99954)"
+title: "Malware Sample Analysis: ScreenConnect (other · msi · ded99954)"
 published: 2026-11-22
 draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/backdoor · medium difficulty · static analysis only"

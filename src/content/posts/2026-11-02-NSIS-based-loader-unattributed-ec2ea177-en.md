@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: NSIS-based loader (unattributed) (PE · exe · ec2ea177)"
+title: "Malware Sample Analysis: NSIS-based loader (unattributed) (PE · exe · ec2ea177)"
 published: 2026-11-02
 draft: false
 description: "Malicious (low confidence): NSIS-based loader (unattributed) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

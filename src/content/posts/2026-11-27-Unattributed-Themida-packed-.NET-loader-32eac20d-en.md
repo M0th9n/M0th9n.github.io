@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Unattributed Themida-packed .NET loader (PE · exe · 32eac20d)"
+title: "Malware Sample Analysis: Unattributed Themida-packed .NET loader (PE · exe · 32eac20d)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: low): Unattributed Themida-packed .NET loader · loader/implant · difficulty hard · dynamic sandbox + static decompilation"

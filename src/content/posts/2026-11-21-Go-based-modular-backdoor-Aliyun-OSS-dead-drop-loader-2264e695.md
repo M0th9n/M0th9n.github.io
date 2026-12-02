@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Go-based modular backdoor (Aliyun OSS dead-drop loader)（PE · exe · 2264e695）"
+title: "恶意样本分析：Go-based modular backdoor — Aliyun OSS dead-drop loader（PE · exe · 2264e695）"
 published: 2026-11-21
 draft: false
 description: "恶意（置信度低）：Go-based modular backdoor (Aliyun OSS dead-drop loader) · backdoor/loader/implant · 难度 hard · 动态沙箱 + 静态反编译"

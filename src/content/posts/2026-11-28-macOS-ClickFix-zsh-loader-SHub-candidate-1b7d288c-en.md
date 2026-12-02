@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: macOS ClickFix zsh loader (SHub candidate) (other · zsh · 1b7d288c)"
+title: "Malware Sample Analysis: macOS ClickFix zsh loader (SHub candidate) (other · zsh · 1b7d288c)"
 published: 2026-11-28
 draft: false
 description: "Malicious (low confidence): macOS ClickFix zsh loader (SHub candidate) · loader/dropper · difficulty medium · static-only analysis"

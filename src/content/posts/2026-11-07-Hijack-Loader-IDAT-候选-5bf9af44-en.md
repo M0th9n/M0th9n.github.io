@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Hijack Loader (IDAT) candidate (PE · exe · 5bf9af44)"
+title: "Malware Sample Analysis: Hijack Loader (IDAT) candidate (PE · exe · 5bf9af44)"
 published: 2026-11-07
 draft: false
 description: "Malicious (low confidence): Hijack Loader (IDAT) candidate · loader/downloader · difficulty medium · Dynamic sandbox analysis + static decompilation"

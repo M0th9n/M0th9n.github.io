@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: JLI launcher DLL loader (PE · exe · 8cd439c7)"
+title: "Malware Sample Analysis: JLI launcher DLL loader (PE · exe · 8cd439c7)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): JLI launcher DLL loader · loader · difficulty hard · dynamic sandbox + static decompilation"

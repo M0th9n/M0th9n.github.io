@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Panchan (ELF · elf · 84fac1d9)"
+title: "Malware Sample Analysis: Panchan (ELF · elf · 84fac1d9)"
 published: 2026-11-02
 draft: false
 description: "Malicious (medium confidence): Panchan · backdoor/miner/botnet · difficulty medium · static analysis only"

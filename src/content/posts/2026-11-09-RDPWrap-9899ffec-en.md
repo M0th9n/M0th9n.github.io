@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: RDPWrap (other · msi · 9899ffec)"
+title: "Malware Sample Analysis: RDPWrap (other · msi · 9899ffec)"
 published: 2026-11-09
 draft: false
 description: "Gray/PUA (high confidence): RDPWrap · backdoor · difficulty medium · Pure static analysis"

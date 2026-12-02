@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: HVNC_SOCKS5 (SanaHeiSayonara) (PE · exe · 6d68d0a9)"
+title: "Malware Sample Analysis: HVNC_SOCKS5 (SanaHeiSayonara) (PE · exe · 6d68d0a9)"
 published: 2026-11-01
 draft: false
 description: "Malicious (medium confidence): HVNC_SOCKS5 (SanaHeiSayonara) · stealer/rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"

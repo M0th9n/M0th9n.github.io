@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed MSI reflective loader (other · msi · 9666fe7e)"
+title: "Malware Sample Analysis: Unattributed MSI reflective loader (other · msi · 9666fe7e)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): Unattributed MSI reflective loader · loader/dropper · difficulty medium · dynamic sandbox + static decompilation"

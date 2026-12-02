@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Linux/ARM DoH-Tunnel Backdoor (unattributed) (ELF · elf · ffa6a217)"
+title: "Malware Sample Analysis: Linux/ARM DoH-Tunnel Backdoor (unattributed) (ELF · elf · ffa6a217)"
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): Linux/ARM DoH-Tunnel Backdoor (unattributed) · backdoor/implant · difficulty medium · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: customdvr (ELF · elf · 5cfda71d)"
+title: "Malware Sample Analysis: customdvr (ELF · elf · 5cfda71d)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: medium): customdvr · loader/dropper/botnet · difficulty hard · dynamic sandbox + static decompilation"

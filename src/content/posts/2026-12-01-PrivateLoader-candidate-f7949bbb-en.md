@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: PrivateLoader (candidate) (PE · exe · f7949bbb)"
+title: "Malware Sample Analysis: PrivateLoader (candidate) (PE · exe · f7949bbb)"
 published: 2026-12-01
 draft: false
 description: "Malicious (low confidence): PrivateLoader (candidate) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

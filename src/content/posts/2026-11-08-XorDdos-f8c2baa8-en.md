@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: XorDdos (ELF · elf · f8c2baa8)"
+title: "Malware Sample Analysis: XorDdos (ELF · elf · f8c2baa8)"
 published: 2026-11-08
 draft: false
 description: "Malicious (medium confidence): XorDdos · downloader/loader/backdoor · difficulty medium · Dynamic sandbox analysis + static decompilation"

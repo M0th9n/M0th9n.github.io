@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Astronexx Installer (PE · exe · 1453f354)"
+title: "Malware Sample Analysis: Astronexx Installer (PE · exe · 1453f354)"
 published: 2026-11-22
 draft: false
 description: "Gray/PUA (medium confidence): Astronexx Installer · pua_bundler/loader · medium difficulty · dynamic sandbox + static decompilation"

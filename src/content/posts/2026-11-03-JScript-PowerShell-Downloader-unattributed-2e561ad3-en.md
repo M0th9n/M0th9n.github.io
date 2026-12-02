@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: JScript/PowerShell Downloader (unattributed) (other · jse · 2e561ad3)"
+title: "Malware Sample Analysis: JScript/PowerShell Downloader (unattributed) (other · jse · 2e561ad3)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): JScript/PowerShell Downloader (unattributed) · downloader/dropper · difficulty easy · static analysis only"

@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Fake-Virus Winlocker (candidate)（PE · exe · 4de1967a）"
+title: "恶意样本分析：Fake-Virus Winlocker — 候选（PE · exe · 4de1967a）"
 published: 2026-11-07
 draft: false
 description: "恶意（置信度低）：Fake-Virus Winlocker (candidate) · ransomware · 难度 hard · 动态沙箱 + 静态反编译"

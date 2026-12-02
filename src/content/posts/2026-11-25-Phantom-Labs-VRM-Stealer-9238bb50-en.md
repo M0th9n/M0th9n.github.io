@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Phantom-Labs VRM Stealer (PE · exe · 9238bb50)"
+title: "Malware Sample Analysis: Phantom-Labs VRM Stealer (PE · exe · 9238bb50)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): Phantom-Labs VRM Stealer · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"

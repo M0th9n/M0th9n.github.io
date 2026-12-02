@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: VoidLink (ELF · elf · 6dcfe9f6)"
+title: "Malware Sample Analysis: VoidLink (ELF · elf · 6dcfe9f6)"
 published: 2026-10-31
 draft: false
 description: "Malicious (medium confidence): VoidLink · backdoor/stealer/rat · difficulty hard · pure static analysis"

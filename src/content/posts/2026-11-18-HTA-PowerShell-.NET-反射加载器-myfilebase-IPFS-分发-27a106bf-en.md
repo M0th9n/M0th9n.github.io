@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: HTA/PowerShell .NET reflective loader (myfilebase/IPFS distribution) (other · hta · 27a106bf)"
+title: "Malware Sample Analysis: HTA/PowerShell .NET reflective loader (myfilebase/IPFS distribution) (other · hta · 27a106bf)"
 published: 2026-11-18
 draft: false
 description: "Malicious (low confidence): HTA/PowerShell .NET reflective loader (myfilebase/IPFS distribution) · loader/downloader · difficulty easy · pure static analysis"

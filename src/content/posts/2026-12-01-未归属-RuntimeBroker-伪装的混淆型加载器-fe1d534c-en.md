@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unattributed (RuntimeBroker-masquerading obfuscated loader) (PE · exe · fe1d534c)"
+title: "Malware Sample Analysis: Unattributed (RuntimeBroker-masquerading obfuscated loader) (PE · exe · fe1d534c)"
 published: 2026-12-01
 draft: false
 description: "Malicious (low confidence): Unattributed (RuntimeBroker-masquerading obfuscated loader) · loader/downloader · difficulty hard · dynamic sandbox + static decompilation"

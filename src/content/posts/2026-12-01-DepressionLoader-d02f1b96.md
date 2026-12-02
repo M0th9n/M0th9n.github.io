@@ -3,7 +3,7 @@ title: "恶意样本分析：DepressionLoader（PE · exe · d02f1b96）"
 published: 2026-12-01
 draft: false
 description: "恶意（置信度中）：DepressionLoader · stealer/loader/implant · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Depression", "stealer", "loader", "implant", "PE"]
+tags: ["DepressionLoader", "stealer", "loader", "implant", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---

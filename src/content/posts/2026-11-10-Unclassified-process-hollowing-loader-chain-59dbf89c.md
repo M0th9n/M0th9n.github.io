@@ -1,9 +1,9 @@
 ---
-title: "恶意样本分析：Unclassified process-hollowing loader chain（other · vbe · 59dbf89c）"
+title: "恶意样本分析：Unattributed process-hollowing loader chain（other · vbe · 59dbf89c）"
 published: 2026-11-10
 draft: false
 description: "恶意（置信度低）：Unclassified process-hollowing loader chain · dropper/loader · 难度 medium · 纯静态分析"
-tags: ["dropper", "loader"]
+tags: ["dropper", "loader", "Script"]
 category: "恶意样本日报"
 lang: "zh"
 ---

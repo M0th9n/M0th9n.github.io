@@ -1,9 +1,9 @@
 ---
-title: "恶意样本分析：WSF PowerShell Downloader (commodity)（other · wsf · 382e2bd0）"
+title: "恶意样本分析：WSF PowerShell Downloader — commodity（other · wsf · 382e2bd0）"
 published: 2026-10-28
 draft: false
 description: "恶意（置信度低）：WSF PowerShell Downloader (commodity) · downloader/loader/dropper · 难度 easy · 纯静态分析"
-tags: ["downloader", "loader", "dropper", "Script"]
+tags: ["downloader", "loader", "dropper", "Script", "WSF"]
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：macOS two-stage shell loader (unattributed)（other · zsh · ef1c40e8）"
+title: "恶意样本分析：macOS two-stage shell loader — 未归因（other · zsh · ef1c40e8）"
 published: 2026-11-09
 draft: false
 description: "恶意（置信度低）：macOS two-stage shell loader (unattributed) · loader/downloader/dropper · 难度 medium · 纯静态分析"

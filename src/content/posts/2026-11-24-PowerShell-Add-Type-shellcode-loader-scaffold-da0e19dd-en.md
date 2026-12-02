@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: PowerShell Add-Type shellcode loader (scaffold) (PE · dll · da0e19dd)"
+title: "Malware Sample Analysis: PowerShell Add-Type shellcode loader (scaffold) (PE · dll · da0e19dd)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): PowerShell Add-Type shellcode loader (scaffold) · loader/injector · difficulty easy · dynamic sandbox + static decompilation"

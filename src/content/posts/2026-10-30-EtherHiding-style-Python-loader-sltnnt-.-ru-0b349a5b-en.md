@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: EtherHiding-style Python loader (sltnnt[.]ru) (PE · exe · 0b349a5b)"
+title: "Malware Sample Analysis: EtherHiding-style Python loader (sltnnt[.]ru) (PE · exe · 0b349a5b)"
 published: 2026-10-30
 draft: false
 description: "Malicious (low confidence): EtherHiding-style Python loader (sltnnt[.]ru) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

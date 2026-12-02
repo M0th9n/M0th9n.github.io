@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Mirai (SwaG variant)（ELF · elf · 76de7419）"
+title: "恶意样本分析：Mirai — SwaG variant（ELF · elf · 76de7419）"
 published: 2026-11-27
 draft: false
 description: "恶意（置信度中）：Mirai (SwaG variant) · botnet/downloader/backdoor · 难度 hard · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：AnyDesk RAT (tech support scam deployment)（PE · exe · 20b0dfbd）"
+title: "恶意样本分析：AnyDesk RAT — tech support scam deployment（PE · exe · 20b0dfbd）"
 published: 2026-11-25
 draft: false
 description: "恶意（置信度中）：AnyDesk RAT (tech support scam deployment) · rat/dropper · 难度 easy · 动态沙箱 + 静态反编译"

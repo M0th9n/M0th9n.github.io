@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unclassified Go-based Linux tunnel/backdoor (custom bridge implant)（ELF · elf · 17485b17）"
+title: "恶意样本分析：Unattributed Go-based Linux tunnel/backdoor — custom bridge implant（ELF · elf · 17485b17）"
 published: 2026-11-01
 draft: false
 description: "恶意（置信度低）：Unclassified Go-based Linux tunnel/backdoor (custom bridge implant) · backdoor/implant · 难度 medium · 动态沙箱 + 静态反编译"

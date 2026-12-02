@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: BulletSteal (PE · exe · 925a9d35)"
+title: "Malware Sample Analysis: BulletSteal (PE · exe · 925a9d35)"
 published: 2026-11-03
 draft: false
 description: "Malicious (medium confidence): BulletSteal · stealer/rat · difficulty hard · dynamic sandbox + static decompilation"

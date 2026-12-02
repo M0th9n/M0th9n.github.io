@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Remcos RAT (PE · exe · ed91e797)"
+title: "Malware Sample Analysis: Remcos RAT (PE · exe · ed91e797)"
 published: 2026-11-10
 draft: false
 description: "Malicious (high confidence): Remcos RAT · rat/stealer · difficulty medium · Dynamic sandbox + static decompilation"

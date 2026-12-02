@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Kworker memfd reverse shell loader (ELF · elf · 35d2a8f9)"
+title: "Malware Sample Analysis: Kworker memfd reverse shell loader (ELF · elf · 35d2a8f9)"
 published: 2026-11-17
 draft: false
 description: "Malicious (confidence low): Kworker memfd reverse shell loader · backdoor/downloader/loader · difficulty easy · dynamic sandbox + static decompilation"

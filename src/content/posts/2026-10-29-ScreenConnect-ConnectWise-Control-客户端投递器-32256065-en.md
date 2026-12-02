@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: ScreenConnect (ConnectWise Control) client dropper (PE · exe · 32256065)"
+title: "Malware Sample Analysis: ScreenConnect (ConnectWise Control) client dropper (PE · exe · 32256065)"
 published: 2026-10-29
 draft: false
 description: "Malicious (medium confidence): ScreenConnect (ConnectWise Control) client dropper · loader/downloader/rat · difficulty medium · dynamic sandbox + static decompilation"

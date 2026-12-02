@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: KiraServices (ELF · elf · 5fbab60d)"
+title: "Malware Sample Analysis: KiraServices (ELF · elf · 5fbab60d)"
 published: 2026-11-26
 draft: false
 description: "Malicious (confidence: medium): KiraServices · botnet/backdoor · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"

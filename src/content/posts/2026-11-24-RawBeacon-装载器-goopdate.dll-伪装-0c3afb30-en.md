@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: RawBeacon loader (goopdate.dll disguise) (PE · dll · 0c3afb30)"
+title: "Malware Sample Analysis: RawBeacon loader (goopdate.dll disguise) (PE · dll · 0c3afb30)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): RawBeacon loader (goopdate.dll disguise) · loader/dropper · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"

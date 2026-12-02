@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Rust LoadPE Dropper (pe_stub)（PE · exe · 219c4881）"
+title: "恶意样本分析：Rust LoadPE Dropper — pe_stub（PE · exe · 219c4881）"
 published: 2026-11-25
 draft: false
 description: "恶意（置信度低）：Rust LoadPE Dropper (pe_stub) · loader/dropper/injector · 难度 medium · 动态沙箱 + 静态反编译"

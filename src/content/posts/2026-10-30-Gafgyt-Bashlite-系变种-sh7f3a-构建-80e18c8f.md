@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Gafgyt/Bashlite 系变种（sh7f3a 构建）（ELF · elf · 80e18c8f）"
+title: "恶意样本分析：Gafgyt/Bashlite 系变种 — sh7f3a 构建（ELF · elf · 80e18c8f）"
 published: 2026-10-30
 draft: false
 description: "恶意（置信度中）：Gafgyt/Bashlite 系变种（sh7f3a 构建） · botnet/backdoor/miner · 难度 hard · 动态沙箱 + 静态反编译"

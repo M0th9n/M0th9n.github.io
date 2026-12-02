@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unknown (Inno Setup-based loader)（PE · exe · 8a7e85ac）"
+title: "恶意样本分析：Unattributed — Inno Setup-based loader（PE · exe · 8a7e85ac）"
 published: 2026-11-27
 draft: false
 description: "恶意（置信度低）：Unknown (Inno Setup-based loader) · dropper/loader · 难度 hard · 动态沙箱 + 静态反编译"

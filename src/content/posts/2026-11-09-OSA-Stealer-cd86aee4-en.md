@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: OSA Stealer (other · zsh · cd86aee4)"
+title: "Malware Sample Analysis: OSA Stealer (other · zsh · cd86aee4)"
 published: 2026-11-09
 draft: false
 description: "Malicious (medium confidence): OSA Stealer · stealer/downloader/implant · difficulty easy · Pure static analysis"

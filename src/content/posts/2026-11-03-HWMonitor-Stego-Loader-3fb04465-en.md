@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: HWMonitor Stego Loader (PE · exe · 3fb04465)"
+title: "Malware Sample Analysis: HWMonitor Stego Loader (PE · exe · 3fb04465)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): HWMonitor Stego Loader · loader/dropper · difficulty hard · dynamic sandbox + static decompilation"

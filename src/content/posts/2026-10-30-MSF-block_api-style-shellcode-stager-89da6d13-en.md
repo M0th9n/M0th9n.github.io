@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: MSF block_api-style shellcode stager (PE · exe · 89da6d13)"
+title: "Malware Sample Analysis: MSF block_api-style shellcode stager (PE · exe · 89da6d13)"
 published: 2026-10-30
 draft: false
 description: "Malicious (low confidence): MSF block_api-style shellcode stager · downloader/loader · difficulty easy · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: HijackLoader (PE · exe · c7fd3f91)"
+title: "Malware Sample Analysis: HijackLoader (PE · exe · c7fd3f91)"
 published: 2026-11-07
 draft: false
 description: "Malicious (low confidence): HijackLoader · loader · difficulty hard · Dynamic sandbox analysis + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Microsoft Windows Biometric Enrollment Host (PE · exe · c9ca5797)"
+title: "Malware Sample Analysis: Microsoft Windows Biometric Enrollment Host (PE · exe · c9ca5797)"
 published: 2026-11-07
 draft: false
 description: "Benign (high confidence): Microsoft Windows Biometric Enrollment Host · benign · difficulty easy · Dynamic sandbox analysis + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed commodity loader (Wilow/Salor campaign) (PE · exe · da5e896d)"
+title: "Malware Sample Analysis: Unattributed commodity loader (Wilow/Salor campaign) (PE · exe · da5e896d)"
 published: 2026-11-01
 draft: false
 description: "Malicious (low confidence): Unattributed commodity loader (Wilow/Salor campaign) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

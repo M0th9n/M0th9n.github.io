@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Gretuz Loader (PE · exe · c266833d)"
+title: "Malware Sample Analysis: Gretuz Loader (PE · exe · c266833d)"
 published: 2026-11-14
 draft: false
 description: "Malicious (medium confidence): Gretuz Loader · loader · difficulty hard · static decompilation (no runtime behavior obtained)"

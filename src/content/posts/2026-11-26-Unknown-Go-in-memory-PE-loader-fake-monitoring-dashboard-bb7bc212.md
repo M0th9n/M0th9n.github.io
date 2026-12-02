@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unknown Go in-memory PE loader (fake monitoring dashboard)（PE · exe · bb7bc212）"
+title: "恶意样本分析：Unattributed Go in-memory PE loader — fake monitoring dashboard（PE · exe · bb7bc212）"
 published: 2026-11-26
 draft: false
 description: "恶意（置信度低）：Unknown Go in-memory PE loader (fake monitoring dashboard) · loader · 难度 hard · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Remcos RAT (other · vbe · bd2201ac)"
+title: "Malware Sample Analysis: Remcos RAT (other · vbe · bd2201ac)"
 published: 2026-11-22
 draft: false
 description: "Malicious (high confidence): Remcos RAT · rat/backdoor/stealer · medium difficulty · static analysis only"

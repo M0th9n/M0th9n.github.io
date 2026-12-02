@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: SolidMetricCollective (PE · exe · 7c500ab9)"
+title: "Malware Sample Analysis: SolidMetricCollective (PE · exe · 7c500ab9)"
 published: 2026-11-17
 draft: false
 description: "Malicious (low confidence): SolidMetricCollective · loader/rat · difficulty hard · dynamic sandbox + static decompilation"

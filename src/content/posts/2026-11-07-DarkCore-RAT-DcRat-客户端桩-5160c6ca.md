@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：DarkCore RAT (DcRat 客户端桩)（PE · exe · 5160c6ca）"
+title: "恶意样本分析：DarkCore RAT — DcRat 客户端桩（PE · exe · 5160c6ca）"
 published: 2026-11-07
 draft: false
 description: "恶意（置信度中）：DarkCore RAT (DcRat 客户端桩) · rat/backdoor/injector · 难度 hard · 动态沙箱 + 静态反编译"

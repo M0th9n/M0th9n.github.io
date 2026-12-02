@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：macOS ClickFix zsh loader（SHub 候选）（other · zsh · a9ee0d03）"
+title: "恶意样本分析：macOS ClickFix zsh loader — SHub 候选（other · zsh · a9ee0d03）"
 published: 2026-11-25
 draft: false
 description: "恶意（置信度低）：macOS ClickFix zsh loader（SHub 候选） · downloader/dropper · 难度 easy · 纯静态分析"

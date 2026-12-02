@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：未归属的商品化 Loader（Wilow/Salor 活动）（PE · exe · da5e896d）"
+title: "恶意样本分析：未归属的商品化 Loader — Wilow/Salor 活动（PE · exe · da5e896d）"
 published: 2026-11-01
 draft: false
 description: "恶意（置信度低）：未归属的商品化 Loader（Wilow/Salor 活动） · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"

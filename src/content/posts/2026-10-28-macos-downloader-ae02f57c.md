@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unknown macOS downloader (paste-and-run / ClickFix delivery)（other · zsh · ae02f57c）"
+title: "恶意样本分析：Unattributed macOS downloader — paste-and-run / ClickFix delivery（other · zsh · ae02f57c）"
 published: 2026-10-28
 draft: false
 description: "恶意（置信度低）：Unknown macOS downloader (paste-and-run / ClickFix delivery) · loader/downloader · 难度 medium · 纯静态分析"

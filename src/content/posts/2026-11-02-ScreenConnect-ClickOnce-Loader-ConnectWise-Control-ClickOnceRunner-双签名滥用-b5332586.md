@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：ScreenConnect ClickOnce Loader（ConnectWise Control ClickOnceRunner 双签名滥用）（PE · exe · b5332586）"
+title: "恶意样本分析：ScreenConnect ClickOnce Loader — ConnectWise Control ClickOnceRunner 双签名滥用（PE · exe · b5332586）"
 published: 2026-11-02
 draft: false
 description: "恶意（置信度中）：ScreenConnect ClickOnce Loader（ConnectWise Control ClickOnceRunner 双签名滥用） · loader/downloader/rat · 难度 medium · 动态沙箱 + 静态反编译"

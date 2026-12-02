@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Lumma Stealer (candidate)（PE · exe · 875f4f70）"
+title: "恶意样本分析：Lumma Stealer — 候选（PE · exe · 875f4f70）"
 published: 2026-11-19
 draft: false
 description: "恶意（置信度低）：Lumma Stealer (candidate) · stealer/loader · 难度 hard · 动态沙箱 + 静态反编译"

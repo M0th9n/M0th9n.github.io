@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: WSF PowerShell Downloader (commodity) (other · wsf · 382e2bd0)"
+title: "Malware Sample Analysis: WSF PowerShell Downloader (commodity) (other · wsf · 382e2bd0)"
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): WSF PowerShell Downloader (commodity) · downloader/loader/dropper · difficulty easy · pure static analysis"

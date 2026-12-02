@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: AutoIt IExpress Loader (PE · exe · 33655b25)"
+title: "Malware Sample Analysis: AutoIt IExpress Loader (PE · exe · 33655b25)"
 published: 2026-11-22
 draft: false
 description: "Malicious (low confidence): AutoIt IExpress Loader · loader/dropper · medium difficulty · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: PylangGhost (candidate) (PE · exe · 9aa37877)"
+title: "Malware Sample Analysis: PylangGhost (candidate) (PE · exe · 9aa37877)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): PylangGhost (candidate) · loader/downloader/implant · difficulty medium · dynamic sandbox + static decompilation"

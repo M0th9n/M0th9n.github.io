@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: ValleyRAT (PE · exe · 9e3ed84b)"
+title: "Malware Sample Analysis: ValleyRAT (PE · exe · 9e3ed84b)"
 published: 2026-11-20
 draft: true
 description: "Malicious (medium confidence): ValleyRAT · dropper/loader/rat · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"

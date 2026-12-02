@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: libbase XMRig coinminer (ELF · elf · 7620e6a9)"
+title: "Malware Sample Analysis: libbase XMRig coinminer (ELF · elf · 7620e6a9)"
 published: 2026-11-05
 draft: false
 description: "Malicious (medium confidence): libbase XMRig coinminer · miner/backdoor · difficulty medium · static analysis only"

@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Memu Helper (PE · exe · e522b4df)"
+title: "Malware Sample Analysis: Memu Helper (PE · exe · e522b4df)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): Memu Helper · spyware/injector · difficulty hard · dynamic sandbox + static decompilation"

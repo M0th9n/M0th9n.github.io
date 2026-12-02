@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: systemd-worker miner backdoor (ELF · elf · 111ba3f3)"
+title: "Malware Sample Analysis: systemd-worker miner backdoor (ELF · elf · 111ba3f3)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: medium): systemd-worker miner backdoor · miner/backdoor/downloader · difficulty medium · static analysis only"

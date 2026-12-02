@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: unknown (PE · exe · ec5b49f4)"
+title: "Malware Sample Analysis: unknown (PE · exe · ec5b49f4)"
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): unknown · loader · difficulty hard · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: PlikanLocker (PE · exe · 5bac59b3)"
+title: "Malware Sample Analysis: PlikanLocker (PE · exe · 5bac59b3)"
 published: 2026-11-11
 draft: false
 description: "Malicious (confidence medium): PlikanLocker · ransomware · difficulty medium · static decompilation (dynamic execution produced no runtime behavior)"

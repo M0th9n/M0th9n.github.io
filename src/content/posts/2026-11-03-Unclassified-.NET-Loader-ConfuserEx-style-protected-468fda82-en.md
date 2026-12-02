@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unclassified .NET Loader (ConfuserEx-style protected) (PE · exe · 468fda82)"
+title: "Malware Sample Analysis: Unclassified .NET Loader (ConfuserEx-style protected) (PE · exe · 468fda82)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): Unclassified .NET Loader (ConfuserEx-style protected) · loader/backdoor · difficulty hard · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Agent Tesla (other · vbe · f5dcf0ba)"
+title: "Malware Sample Analysis: Agent Tesla (other · vbe · f5dcf0ba)"
 published: 2026-11-18
 draft: false
 description: "Malicious (high confidence): Agent Tesla · stealer/loader/spyware · difficulty hard · pure static analysis"

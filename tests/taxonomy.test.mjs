@@ -58,7 +58,12 @@ test("reviewed aliases have stable IDs and deduplicate within a post", () => {
 	assert.notEqual(getTagId("Lumma"), getTagId("LummaC2"));
 	assert.equal(getTagId("__proto__"), "__proto__");
 	assert.equal(getTagId("constructor"), "constructor");
-	assert.notEqual(getTagId("FleetDeck"), getTagId("FleetDeck Agent"));
+	assert.equal(getTagId("FleetDeck"), getTagId("FleetDeck Agent"));
+	assert.equal(canonicalTag("Rev"), "RevStealer");
+	assert.equal(canonicalTag("Private"), "PrivateLoader");
+	assert.equal(canonicalTag("Zig"), "ZigStealer");
+	assert.equal(canonicalTag("XOR"), "XorDDoS");
+	assert.equal(canonicalTag("WannaCrypt"), "WannaCry");
 });
 
 test("published corpus counts merge spelling variants but exclude drafts and translations", () => {
@@ -166,7 +171,7 @@ test("URL state round-trips legacy category, month, search, tags and page", () =
 	);
 	assert.equal(
 		filterArchivePosts(posts, filters("q=Gu")).some(({ data }) =>
-			data.tags.includes("Gu"),
+			data.tags.includes("GuLoader"),
 		),
 		true,
 	);
@@ -180,6 +185,20 @@ test("dates are timezone independent and compact titles preserve attribution", (
 		published: "2026-11-01",
 	};
 	assert.equal(getListTitle(data), "Lumma (candidate)");
+	assert.equal(
+		getListTitle({
+			...data,
+			title: "Malware Analysis: Mirai (ELF · elf · 1909c5e5)",
+		}),
+		"Mirai",
+	);
+	assert.equal(
+		getListTitle({
+			...data,
+			title: "Malicious sample analysis: Test (PE · exe · 1234abcd)",
+		}),
+		"Test",
+	);
 	assert.equal(
 		getListTitle({ ...data, listTitle: "明确的核心发现" }),
 		"明确的核心发现",

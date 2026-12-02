@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Linux DHT-P2P botnet (B1txor20/Pink/Fodcha lineage candidate) (ELF · elf · 06bbe6f0)"
+title: "Malware Sample Analysis: Linux DHT-P2P botnet (B1txor20/Pink/Fodcha lineage candidate) (ELF · elf · 06bbe6f0)"
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): Linux DHT-P2P botnet (B1txor20/Pink/Fodcha lineage candidate) · botnet/backdoor · difficulty medium · emulation"

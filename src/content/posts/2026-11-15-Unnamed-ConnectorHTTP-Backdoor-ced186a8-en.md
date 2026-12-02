@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unnamed ConnectorHTTP Backdoor (PE · exe · ced186a8)"
+title: "Malware Sample Analysis: Unnamed ConnectorHTTP Backdoor (PE · exe · ced186a8)"
 published: 2026-11-15
 draft: false
 description: "Malicious (low confidence): Unnamed ConnectorHTTP Backdoor · backdoor/rat · difficulty medium · dynamic sandbox + static decompilation"

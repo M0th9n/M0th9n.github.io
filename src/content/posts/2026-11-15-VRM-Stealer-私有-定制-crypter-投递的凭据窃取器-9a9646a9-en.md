@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: VRM Stealer (Credential Stealer Delivered by Private/Custom Crypter) (PE · exe · 9a9646a9)"
+title: "Malware Sample Analysis: VRM Stealer (Credential Stealer Delivered by Private/Custom Crypter) (PE · exe · 9a9646a9)"
 published: 2026-11-15
 draft: false
 description: "Malicious (medium confidence): VRM Stealer (credential stealer delivered by a private/custom crypter) · stealer · difficulty hard · static decompilation (dynamic execution produced no runtime behavior)"

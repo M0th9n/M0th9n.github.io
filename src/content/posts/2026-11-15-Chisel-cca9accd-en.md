@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Chisel (ELF · elf · cca9accd)"
+title: "Malware Sample Analysis: Chisel (ELF · elf · cca9accd)"
 published: 2026-11-15
 draft: false
 description: "Gray/PUA (high confidence): Chisel · backdoor · difficulty easy · static decompilation (dynamic execution produced no runtime behavior)"

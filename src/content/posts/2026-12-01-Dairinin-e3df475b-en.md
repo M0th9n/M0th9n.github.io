@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Dairinin (PE · exe · e3df475b)"
+title: "Malware Sample Analysis: Dairinin (PE · exe · e3df475b)"
 published: 2026-12-01
 draft: false
 description: "Malicious (medium confidence): Dairinin · rat/stealer/loader · difficulty medium · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Vidar (PE · exe · fdaf6f90)"
+title: "Malware Sample Analysis: Vidar (PE · exe · fdaf6f90)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): Vidar · stealer · hard difficulty · dynamic sandbox + static decompilation"

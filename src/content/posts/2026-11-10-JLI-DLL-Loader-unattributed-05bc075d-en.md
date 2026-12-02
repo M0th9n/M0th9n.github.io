@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: JLI DLL Loader (unattributed) (PE · exe · 05bc075d)"
+title: "Malware Sample Analysis: JLI DLL Loader (unattributed) (PE · exe · 05bc075d)"
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): JLI DLL Loader (unattributed) · loader · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Meterpreter (ELF · elf · 726cae68)"
+title: "Malware Sample Analysis: Meterpreter (ELF · elf · 726cae68)"
 published: 2026-11-01
 draft: false
 description: "Malicious (medium confidence): Meterpreter · backdoor/loader/downloader · difficulty easy · dynamic sandbox + static decompilation"

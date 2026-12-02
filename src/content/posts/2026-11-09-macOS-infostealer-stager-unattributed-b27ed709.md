@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：macOS infostealer stager (unattributed)（other · zsh · b27ed709）"
+title: "恶意样本分析：macOS infostealer stager — 未归因（other · zsh · b27ed709）"
 published: 2026-11-09
 draft: false
 description: "恶意（置信度低）：macOS infostealer stager (unattributed) · loader/downloader · 难度 easy · 纯静态分析"

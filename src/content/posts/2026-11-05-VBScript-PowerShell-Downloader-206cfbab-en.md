@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: VBScript PowerShell Downloader (other · vbe · 206cfbab)"
+title: "Malware Sample Analysis: VBScript PowerShell Downloader (other · vbe · 206cfbab)"
 published: 2026-11-05
 draft: false
 description: "Malicious (medium confidence): VBScript PowerShell Downloader · downloader/loader · difficulty easy · static analysis only"

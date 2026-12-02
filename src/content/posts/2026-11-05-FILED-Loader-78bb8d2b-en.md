@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: FILED Loader (other · vbe · 78bb8d2b)"
+title: "Malware Sample Analysis: FILED Loader (other · vbe · 78bb8d2b)"
 published: 2026-11-05
 draft: false
 description: "Malicious (medium confidence): FILED Loader · loader/injector · difficulty hard · static analysis only"

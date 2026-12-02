@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: twitmerklend-loader (unattributed) (PE · exe · a459cc80)"
+title: "Malware Sample Analysis: twitmerklend-loader (unattributed) (PE · exe · a459cc80)"
 published: 2026-10-31
 draft: false
 description: "Malicious (low confidence): twitmerklend-loader (unattributed) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

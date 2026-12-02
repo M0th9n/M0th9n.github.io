@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：VRM Stealer（私有/定制 crypter 投递的凭据窃取器）（PE · exe · 9a9646a9）"
+title: "恶意样本分析：VRM Stealer — 私有/定制 crypter 投递的凭据窃取器（PE · exe · 9a9646a9）"
 published: 2026-11-15
 draft: false
 description: "恶意（置信度中）：VRM Stealer（私有/定制 crypter 投递的凭据窃取器） · stealer · 难度 hard · 静态反编译（动态执行未取得运行时行为）"

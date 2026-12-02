@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：ValleyRAT (Winos)（PE · exe · 850d135d）"
+title: "恶意样本分析：ValleyRAT — Winos（PE · exe · 850d135d）"
 published: 2026-10-30
 draft: false
 description: "恶意（置信度中）：ValleyRAT (Winos) · dropper/rat/backdoor · 难度 medium · 动态沙箱 + 静态反编译"

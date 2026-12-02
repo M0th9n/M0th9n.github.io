@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Remcos RAT (other · vbe · 0aa6ce48)"
+title: "Malware Sample Analysis: Remcos RAT (other · vbe · 0aa6ce48)"
 published: 2026-11-28
 draft: false
 description: "Malicious (confidence high): Remcos RAT · rat/stealer/backdoor · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"

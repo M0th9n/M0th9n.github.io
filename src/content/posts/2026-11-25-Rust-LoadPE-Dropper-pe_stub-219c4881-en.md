@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Rust LoadPE Dropper (pe_stub) (PE · exe · 219c4881)"
+title: "Malware Sample Analysis: Rust LoadPE Dropper (pe_stub) (PE · exe · 219c4881)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: low): Rust LoadPE Dropper (pe_stub) · loader/dropper/injector · difficulty medium · dynamic sandbox + static decompilation"

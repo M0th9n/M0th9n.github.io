@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：SteamProfile-gated obfuscated implant (未命名变体)（PE · exe · 216f8ae1）"
+title: "恶意样本分析：SteamProfile-gated obfuscated implant — 未命名变体（PE · exe · 216f8ae1）"
 published: 2026-11-23
 draft: false
 description: "恶意（置信度低）：SteamProfile-gated obfuscated implant (未命名变体) · backdoor · 难度 medium · 动态沙箱 + 静态反编译"

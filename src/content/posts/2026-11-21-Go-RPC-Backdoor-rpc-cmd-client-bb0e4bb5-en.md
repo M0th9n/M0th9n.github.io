@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Go RPC Backdoor (rpc/cmd/client) (PE · exe · bb0e4bb5)"
+title: "Malware Sample Analysis: Go RPC Backdoor (rpc/cmd/client) (PE · exe · bb0e4bb5)"
 published: 2026-11-21
 draft: false
 description: "Malicious (medium confidence): Go RPC Backdoor (rpc/cmd/client) · backdoor/rat · difficulty hard · dynamic sandbox + static decompilation"

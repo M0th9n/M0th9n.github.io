@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed Go-based stealer/RAT (v0.28.2) (PE · exe · ba5f005a)"
+title: "Malware Sample Analysis: Unattributed Go-based stealer/RAT (v0.28.2) (PE · exe · ba5f005a)"
 published: 2026-10-31
 draft: false
 description: "Malicious (low confidence): Unattributed Go-based stealer/RAT (v0.28.2) · stealer/rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"

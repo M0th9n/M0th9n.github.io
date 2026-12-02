@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: RdViewer (PE · exe · cb1a78b9)"
+title: "Malware Sample Analysis: RdViewer (PE · exe · cb1a78b9)"
 published: 2026-11-05
 draft: false
 description: "Malicious (high confidence): RdViewer · rat/dropper · difficulty medium · dynamic sandbox + static decompilation"

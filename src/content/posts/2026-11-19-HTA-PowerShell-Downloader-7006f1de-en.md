@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: HTA PowerShell Downloader (other · hta · 7006f1de)"
+title: "Malware Sample Analysis: HTA PowerShell Downloader (other · hta · 7006f1de)"
 published: 2026-11-19
 draft: false
 description: "Malicious (low confidence): HTA PowerShell Downloader · downloader/dropper · difficulty easy · pure static analysis"

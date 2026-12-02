@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unattributed JLI-masquerading loader (loader.dll)（PE · exe · 6897cd75）"
+title: "恶意样本分析：Unattributed JLI-masquerading loader — loader.dll（PE · exe · 6897cd75）"
 published: 2026-11-17
 draft: false
 description: "恶意（置信度低）：Unattributed JLI-masquerading loader (loader.dll) · loader/implant · 难度 hard · 静态反编译（动态执行未取得运行时行为）"

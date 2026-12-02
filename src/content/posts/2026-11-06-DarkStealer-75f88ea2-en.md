@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: DarkStealer (PE · exe · 75f88ea2)"
+title: "Malware Sample Analysis: DarkStealer (PE · exe · 75f88ea2)"
 published: 2026-11-06
 draft: false
 description: "Malicious (medium confidence): DarkStealer · stealer/loader/injector · difficulty medium · dynamic sandbox + static decompilation"

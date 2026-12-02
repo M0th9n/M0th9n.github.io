@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：EtherHiding-style Python loader (sltnnt[.]ru)（PE · exe · 0b349a5b）"
+title: "恶意样本分析：EtherHiding-style Python loader — sltnnt[.]ru（PE · exe · 0b349a5b）"
 published: 2026-10-30
 draft: false
 description: "恶意（置信度低）：EtherHiding-style Python loader (sltnnt[.]ru) · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"

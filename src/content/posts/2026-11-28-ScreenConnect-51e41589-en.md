@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: ScreenConnect (PE · exe · 51e41589)"
+title: "Malware Sample Analysis: ScreenConnect (PE · exe · 51e41589)"
 published: 2026-11-28
 draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"

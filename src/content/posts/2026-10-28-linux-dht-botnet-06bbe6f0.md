@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Linux DHT-P2P botnet (B1txor20/Pink/Fodcha 谱系候选)（ELF · elf · 06bbe6f0）"
+title: "恶意样本分析：Linux DHT-P2P botnet — B1txor20/Pink/Fodcha 谱系候选（ELF · elf · 06bbe6f0）"
 published: 2026-10-28
 draft: false
 description: "恶意（置信度低）：Linux DHT-P2P botnet (B1txor20/Pink/Fodcha 谱系候选) · botnet/backdoor · 难度 medium · emulation"

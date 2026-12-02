@@ -3,7 +3,7 @@ title: "恶意样本分析：Agent Tesla（other · vbe · f5dcf0ba）"
 published: 2026-11-18
 draft: false
 description: "恶意（置信度高）：Agent Tesla · stealer/loader/spyware · 难度 hard · 纯静态分析"
-tags: ["Agent Tesla", "stealer", "loader", "spyware"]
+tags: ["Agent Tesla", "stealer", "loader", "spyware", "Script"]
 category: "恶意样本日报"
 lang: "zh"
 ---

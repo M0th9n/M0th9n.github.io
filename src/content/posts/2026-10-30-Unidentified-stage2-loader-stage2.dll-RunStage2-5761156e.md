@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unidentified stage2 loader (stage2.dll/RunStage2)（PE · exe · 5761156e）"
+title: "恶意样本分析：Unattributed stage2 loader — stage2.dll/RunStage2（PE · exe · 5761156e）"
 published: 2026-10-30
 draft: false
 description: "恶意（置信度低）：Unidentified stage2 loader (stage2.dll/RunStage2) · loader/dropper/injector · 难度 medium · 动态沙箱 + 静态反编译"

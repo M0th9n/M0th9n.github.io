@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: macOS infostealer stager (unattributed) (other · zsh · b27ed709)"
+title: "Malware Sample Analysis: macOS infostealer stager (unattributed) (other · zsh · b27ed709)"
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): macOS infostealer stager (unattributed) · loader/downloader · difficulty easy · Pure static analysis"

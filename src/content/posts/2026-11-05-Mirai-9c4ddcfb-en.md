@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Mirai (ELF · elf · 9c4ddcfb)"
+title: "Malware Sample Analysis: Mirai (ELF · elf · 9c4ddcfb)"
 published: 2026-11-05
 draft: false
 description: "Malicious (high confidence): Mirai · botnet/backdoor · difficulty medium · dynamic sandbox + static decompilation"

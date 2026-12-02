@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Salat Stealer (PE · exe · 2c496e41)"
+title: "Malware Sample Analysis: Salat Stealer (PE · exe · 2c496e41)"
 published: 2026-10-30
 draft: false
 description: "Malicious (medium confidence): Salat Stealer · stealer/rat/downloader · difficulty medium · dynamic sandbox + static decompilation"

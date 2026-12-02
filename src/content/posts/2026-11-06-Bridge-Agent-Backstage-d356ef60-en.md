@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Bridge Agent / Backstage (PE · exe · d356ef60)"
+title: "Malware Sample Analysis: Bridge Agent / Backstage (PE · exe · d356ef60)"
 published: 2026-11-06
 draft: false
 description: "Malicious (medium confidence): Bridge Agent / Backstage · stealer/rat · difficulty hard · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: PcyybSDK Side-Loader (other · iso · 01154a77)"
+title: "Malware Sample Analysis: PcyybSDK Side-Loader (other · iso · 01154a77)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): PcyybSDK Side-Loader · loader · difficulty hard · pure static analysis"

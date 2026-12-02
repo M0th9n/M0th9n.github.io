@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Lumma Stealer (candidate) (PE · exe · 875f4f70)"
+title: "Malware Sample Analysis: Lumma Stealer (candidate) (PE · exe · 875f4f70)"
 published: 2026-11-19
 draft: false
 description: "Malicious (low confidence): Lumma Stealer (candidate) · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"

@@ -3,7 +3,7 @@ title: "恶意样本分析：XorDdos（ELF · elf · f8c2baa8）"
 published: 2026-11-08
 draft: false
 description: "恶意（置信度中）：XorDdos · downloader/loader/backdoor · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["XorDdos", "downloader", "loader", "backdoor", "ELF"]
+tags: ["XorDDoS", "downloader", "loader", "backdoor", "ELF"]
 category: "恶意样本日报"
 lang: "zh"
 ---

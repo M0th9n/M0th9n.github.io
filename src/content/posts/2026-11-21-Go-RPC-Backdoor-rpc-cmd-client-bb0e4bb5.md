@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Go RPC Backdoor (rpc/cmd/client)（PE · exe · bb0e4bb5）"
+title: "恶意样本分析：Go RPC Backdoor — rpc/cmd/client（PE · exe · bb0e4bb5）"
 published: 2026-11-21
 draft: false
 description: "恶意（置信度中）：Go RPC Backdoor (rpc/cmd/client) · backdoor/rat · 难度 hard · 动态沙箱 + 静态反编译"

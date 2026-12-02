@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: EtherHiding blockchain payload loader (Zig/Python) (PE · exe · ceeb921f)"
+title: "Malware Sample Analysis: EtherHiding blockchain payload loader (Zig/Python) (PE · exe · ceeb921f)"
 published: 2026-11-29
 draft: false
 description: "Malicious (medium confidence): EtherHiding blockchain payload loader (Zig/Python) · loader/downloader · difficulty hard · dynamic sandbox + static decompilation"

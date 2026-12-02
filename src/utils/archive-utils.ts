@@ -109,9 +109,12 @@ export function getListTitle(data: ArchivePost["data"]): string {
 	if (data.listTitle?.trim()) return data.listTitle.trim();
 	return (
 		data.title
-			.replace(/^(?:恶意样本分析|Malware Sample Analysis)\s*[:：]\s*/i, "")
 			.replace(
-				/\s*[（(](?:PE|ELF|other|Script|MSI|HTA|WSF|JSE)\s*·[^（）()]+·\s*[a-f\d]{8}[）)]\s*$/i,
+				/^(?:恶意样本分析|Malware(?:\s+Sample)?\s+Analysis|Malicious\s+Sample\s+Analysis)\s*[:：]\s*/i,
+				"",
+			)
+			.replace(
+				/\s*[（(](?:PE|ELF|other|Script|MSI|HTA|WSF|JSE|ISO|XLAM)\s*·[^（）()]+·\s*[a-f\d]{8}[）)]\s*$/i,
 				"",
 			)
 			.trim() || data.title

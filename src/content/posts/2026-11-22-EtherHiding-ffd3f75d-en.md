@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: EtherHiding (other · msi · ffd3f75d)"
+title: "Malware Sample Analysis: EtherHiding (other · msi · ffd3f75d)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): EtherHiding · loader/backdoor/implant · medium difficulty · static analysis only"

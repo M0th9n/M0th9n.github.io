@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unclassified ROR13 hash-resolving TCP stager（PE · exe · e6e51ff0）"
+title: "恶意样本分析：Unattributed ROR13 hash-resolving TCP stager（PE · exe · e6e51ff0）"
 published: 2026-11-10
 draft: false
 description: "恶意（置信度低）：Unclassified ROR13 hash-resolving TCP stager · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"

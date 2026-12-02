@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: XorDDoS (ELF · elf · dcefe4cd)"
+title: "Malware Sample Analysis: XorDDoS (ELF · elf · dcefe4cd)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): XorDDoS · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

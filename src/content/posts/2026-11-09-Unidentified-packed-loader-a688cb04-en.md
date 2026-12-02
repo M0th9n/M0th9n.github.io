@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unidentified packed loader (PE · exe · a688cb04)"
+title: "Malware Sample Analysis: Unidentified packed loader (PE · exe · a688cb04)"
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): Unidentified packed loader · loader/injector/backdoor · difficulty hard · Dynamic sandbox + static decompilation"

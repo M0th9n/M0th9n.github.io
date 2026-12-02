@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unclassified Delphi Wallet Stealer (PE · exe · d7fa54fc)"
+title: "Malware Sample Analysis: Unclassified Delphi Wallet Stealer (PE · exe · d7fa54fc)"
 published: 2026-11-15
 draft: false
 description: "Malicious (medium confidence): Unclassified Delphi wallet stealer · stealer · difficulty medium · dynamic sandbox + static decompilation"

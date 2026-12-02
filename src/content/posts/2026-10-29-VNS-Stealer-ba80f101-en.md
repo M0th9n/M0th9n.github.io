@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: VNS Stealer (PE · exe · ba80f101)"
+title: "Malware Sample Analysis: VNS Stealer (PE · exe · ba80f101)"
 published: 2026-10-29
 draft: false
 description: "Malicious (medium confidence): VNS Stealer · stealer/loader · difficulty medium · dynamic sandbox + static decompilation"

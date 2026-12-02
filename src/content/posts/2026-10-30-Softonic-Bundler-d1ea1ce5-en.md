@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Softonic Bundler (PE · exe · d1ea1ce5)"
+title: "Malware Sample Analysis: Softonic Bundler (PE · exe · d1ea1ce5)"
 published: 2026-10-30
 draft: false
 description: "Grey/PUA (high confidence): Softonic Bundler · pua_bundler/downloader · difficulty medium · dynamic sandbox + static decompilation"

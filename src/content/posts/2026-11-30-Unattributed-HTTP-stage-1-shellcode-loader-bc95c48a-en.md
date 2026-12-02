@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unattributed HTTP stage-1 shellcode loader (PE · exe · bc95c48a)"
+title: "Malware Sample Analysis: Unattributed HTTP stage-1 shellcode loader (PE · exe · bc95c48a)"
 published: 2026-11-30
 draft: false
 description: "Malicious (low confidence): Unattributed HTTP stage-1 shellcode loader · downloader/loader · difficulty medium · dynamic sandbox + static decompilation"

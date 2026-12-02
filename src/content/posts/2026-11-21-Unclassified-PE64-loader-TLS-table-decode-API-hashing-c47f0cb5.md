@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unclassified PE64 loader (TLS-table decode + API hashing)（PE · exe · c47f0cb5）"
+title: "恶意样本分析：Unattributed PE64 loader — TLS-table decode + API hashing（PE · exe · c47f0cb5）"
 published: 2026-11-21
 draft: false
 description: "恶意（置信度低）：Unclassified PE64 loader (TLS-table decode + API hashing) · loader · 难度 hard · 动态沙箱 + 静态反编译"

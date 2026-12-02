@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: RustRAT-implant (PE · exe · bc8f59df)"
+title: "Malware Sample Analysis: RustRAT-implant (PE · exe · bc8f59df)"
 published: 2026-11-19
 draft: false
 description: "Malicious (medium confidence): RustRAT-implant · rat/backdoor/stealer · difficulty medium · dynamic sandbox + static decompilation"

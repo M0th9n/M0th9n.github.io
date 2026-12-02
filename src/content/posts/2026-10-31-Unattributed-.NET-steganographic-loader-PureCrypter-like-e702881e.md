@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unattributed .NET steganographic loader (PureCrypter-like)（PE · exe · e702881e）"
+title: "恶意样本分析：Unattributed .NET steganographic loader — PureCrypter-like（PE · exe · e702881e）"
 published: 2026-10-31
 draft: false
 description: "恶意（置信度低）：Unattributed .NET steganographic loader (PureCrypter-like) · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed .NET steganographic loader (PureCrypter-like) (PE · exe · e702881e)"
+title: "Malware Sample Analysis: Unattributed .NET steganographic loader (PureCrypter-like) (PE · exe · e702881e)"
 published: 2026-10-31
 draft: false
 description: "Malicious (low confidence): Unattributed .NET steganographic loader (PureCrypter-like) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

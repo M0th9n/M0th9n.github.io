@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: MintsLoader (PE · exe · ba15e72c)"
+title: "Malware Sample Analysis: MintsLoader (PE · exe · ba15e72c)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): MintsLoader · downloader/loader · difficulty medium · dynamic sandbox + static decompilation"

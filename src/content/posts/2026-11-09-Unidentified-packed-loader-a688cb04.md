@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unidentified packed loader（PE · exe · a688cb04）"
+title: "恶意样本分析：Unattributed packed loader（PE · exe · a688cb04）"
 published: 2026-11-09
 draft: false
 description: "恶意（置信度低）：Unidentified packed loader · loader/injector/backdoor · 难度 hard · 动态沙箱 + 静态反编译"

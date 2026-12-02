@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: AppHelper (PE · exe · 7eef7f97)"
+title: "Malware Sample Analysis: AppHelper (PE · exe · 7eef7f97)"
 published: 2026-11-10
 draft: false
 description: "Malicious (high confidence): AppHelper · stealer/rat · difficulty medium · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Panchan (ELF · elf · 6b5afe50)"
+title: "Malware Sample Analysis: Panchan (ELF · elf · 6b5afe50)"
 published: 2026-10-30
 draft: false
 description: "Malicious (high confidence): Panchan · miner/botnet · difficulty hard · static analysis only"

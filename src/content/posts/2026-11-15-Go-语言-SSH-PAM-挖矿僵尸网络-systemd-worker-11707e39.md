@@ -1,9 +1,9 @@
 ---
-title: "恶意样本分析：Go 语言 SSH/PAM 挖矿僵尸网络（systemd-worker）（ELF · elf · 11707e39）"
+title: "恶意样本分析：Go 语言 SSH/PAM 挖矿僵尸网络 — systemd-worker（ELF · elf · 11707e39）"
 published: 2026-11-15
 draft: false
 description: "恶意（置信度中）：Go 语言 SSH/PAM 挖矿僵尸网络（systemd-worker） · botnet/miner/backdoor · 难度 hard · 纯静态分析"
-tags: ["语言 SSH", "botnet", "miner", "backdoor", "ELF"]
+tags: ["Go SSH/PAM（未归因）", "botnet", "miner", "backdoor", "ELF"]
 category: "恶意样本日报"
 lang: "zh"
 ---

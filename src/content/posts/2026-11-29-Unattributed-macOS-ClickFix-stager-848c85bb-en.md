@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unattributed macOS ClickFix stager (other · zsh · 848c85bb)"
+title: "Malware Sample Analysis: Unattributed macOS ClickFix stager (other · zsh · 848c85bb)"
 published: 2026-11-29
 draft: false
 description: "Malicious (low confidence): Unattributed macOS ClickFix stager · downloader/dropper · difficulty medium · static-only analysis"

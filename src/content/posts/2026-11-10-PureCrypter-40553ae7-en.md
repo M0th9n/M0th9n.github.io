@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: PureCrypter (PE · exe · 40553ae7)"
+title: "Malware Sample Analysis: PureCrypter (PE · exe · 40553ae7)"
 published: 2026-11-10
 draft: false
 description: "Malicious (medium confidence): PureCrypter · stealer/loader · difficulty hard · Dynamic sandbox + static decompilation"

@@ -3,7 +3,7 @@ title: "恶意样本分析：Agent Tesla（other · vbe · fdbdf977）"
 published: 2026-11-15
 draft: false
 description: "恶意（置信度高）：Agent Tesla · stealer/injector/loader · 难度 medium · 纯静态分析"
-tags: ["Agent Tesla", "stealer", "injector", "loader"]
+tags: ["Agent Tesla", "stealer", "injector", "loader", "Script"]
 category: "恶意样本日报"
 lang: "zh"
 ---

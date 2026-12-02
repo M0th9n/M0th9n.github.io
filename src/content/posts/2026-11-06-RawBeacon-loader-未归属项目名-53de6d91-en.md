@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: RawBeacon loader (unattributed) (PE · dll · 53de6d91)"
+title: "Malware Sample Analysis: RawBeacon loader (unattributed) (PE · dll · 53de6d91)"
 published: 2026-11-06
 draft: false
 description: "Malicious (medium confidence): RawBeacon loader (unattributed) · loader · difficulty hard · static decompilation (DLL not loaded by host)"

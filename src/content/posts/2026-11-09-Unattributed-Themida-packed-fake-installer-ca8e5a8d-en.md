@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed Themida-packed fake installer (other · iso · ca8e5a8d)"
+title: "Malware Sample Analysis: Unattributed Themida-packed fake installer (other · iso · ca8e5a8d)"
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): Unattributed Themida-packed fake installer · dropper/loader · difficulty hard · Static decompilation (dynamic execution yielded no runtime behavior)"

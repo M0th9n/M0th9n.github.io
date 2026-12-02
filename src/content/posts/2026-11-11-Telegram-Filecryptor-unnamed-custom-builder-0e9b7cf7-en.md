@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Telegram Filecryptor (unnamed/custom builder) (PE · exe · 0e9b7cf7)"
+title: "Malware Sample Analysis: Telegram Filecryptor (unnamed/custom builder) (PE · exe · 0e9b7cf7)"
 published: 2026-11-11
 draft: false
 description: "Malicious (confidence medium): Telegram Filecryptor (unnamed/custom builder) · ransomware/stealer · difficulty medium · dynamic sandbox + static decompilation"

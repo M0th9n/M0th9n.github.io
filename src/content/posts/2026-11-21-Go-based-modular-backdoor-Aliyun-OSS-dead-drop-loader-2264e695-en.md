@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Go-based modular backdoor (Aliyun OSS dead-drop loader) (PE · exe · 2264e695)"
+title: "Malware Sample Analysis: Go-based modular backdoor (Aliyun OSS dead-drop loader) (PE · exe · 2264e695)"
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Go-based modular backdoor (Aliyun OSS dead-drop loader) · backdoor/loader/implant · difficulty hard · dynamic sandbox + static decompilation"

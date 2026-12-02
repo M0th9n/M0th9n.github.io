@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unattributed macOS zsh downloader (other · zsh · 06750874)"
+title: "Malware Sample Analysis: Unattributed macOS zsh downloader (other · zsh · 06750874)"
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Unattributed macOS zsh downloader · dropper/downloader · difficulty medium · static-only analysis"

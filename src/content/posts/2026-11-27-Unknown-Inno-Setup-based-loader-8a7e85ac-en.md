@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Unknown (Inno Setup-based loader) (PE · exe · 8a7e85ac)"
+title: "Malware Sample Analysis: Unknown (Inno Setup-based loader) (PE · exe · 8a7e85ac)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: low): Unknown (Inno Setup-based loader) · dropper/loader · difficulty hard · dynamic sandbox + static decompilation"

@@ -3,7 +3,7 @@ title: "恶意样本分析：Unattributed Themida-packed fake installer（other 
 published: 2026-11-09
 draft: false
 description: "恶意（置信度低）：Unattributed Themida-packed fake installer · dropper/loader · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["dropper", "loader"]
+tags: ["dropper", "loader", "ISO"]
 category: "恶意样本日报"
 lang: "zh"
 ---

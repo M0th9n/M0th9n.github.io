@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: VenetianMirror Stego Loader (PE · exe · e8cce583)"
+title: "Malware Sample Analysis: VenetianMirror Stego Loader (PE · exe · e8cce583)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: medium): VenetianMirror Stego Loader · loader/dropper · difficulty hard · dynamic sandbox + static decompilation"

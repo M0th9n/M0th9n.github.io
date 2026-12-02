@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Delphi PoolParty Injector Loader (PE · exe · e0cb3810)"
+title: "Malware Sample Analysis: Delphi PoolParty Injector Loader (PE · exe · e0cb3810)"
 published: 2026-11-15
 draft: false
 description: "Malicious (low confidence): Delphi PoolParty injector loader · loader/injector/pua_bundler · difficulty hard · dynamic sandbox + static decompilation"

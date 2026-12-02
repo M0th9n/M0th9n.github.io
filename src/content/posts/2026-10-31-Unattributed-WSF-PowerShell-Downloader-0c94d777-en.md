@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed WSF/PowerShell Downloader (other · wsf · 0c94d777)"
+title: "Malware Sample Analysis: Unattributed WSF/PowerShell Downloader (other · wsf · 0c94d777)"
 published: 2026-10-31
 draft: false
 description: "Malicious (low confidence): Unattributed WSF/PowerShell Downloader · downloader/loader · difficulty easy · pure static analysis"

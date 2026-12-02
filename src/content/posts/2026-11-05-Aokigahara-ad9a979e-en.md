@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Aokigahara (PE · exe · ad9a979e)"
+title: "Malware Sample Analysis: Aokigahara (PE · exe · ad9a979e)"
 published: 2026-11-05
 draft: false
 description: "Malicious (medium confidence): Aokigahara · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"

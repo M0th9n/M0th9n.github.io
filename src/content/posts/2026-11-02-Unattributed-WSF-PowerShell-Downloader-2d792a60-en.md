@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed WSF PowerShell Downloader (other · wsf · 2d792a60)"
+title: "Malware Sample Analysis: Unattributed WSF PowerShell Downloader (other · wsf · 2d792a60)"
 published: 2026-11-02
 draft: false
 description: "Malicious (low confidence): Unattributed WSF PowerShell Downloader · downloader/loader/dropper · difficulty easy · static analysis only"

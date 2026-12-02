@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: ScreenConnect ClickOnce Loader (ConnectWise Control ClickOnceRunner dual-signature abuse) (PE · exe · b5332586)"
+title: "Malware Sample Analysis: ScreenConnect ClickOnce Loader (ConnectWise Control ClickOnceRunner dual-signature abuse) (PE · exe · b5332586)"
 published: 2026-11-02
 draft: false
 description: "Malicious (medium confidence): ScreenConnect ClickOnce Loader (ConnectWise Control ClickOnceRunner dual-signature abuse) · loader/downloader/rat · difficulty medium · dynamic sandbox + static decompilation"

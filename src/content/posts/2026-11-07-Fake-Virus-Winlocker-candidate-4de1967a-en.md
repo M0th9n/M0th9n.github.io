@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Fake-Virus Winlocker (candidate) (PE · exe · 4de1967a)"
+title: "Malware Sample Analysis: Fake-Virus Winlocker (candidate) (PE · exe · 4de1967a)"
 published: 2026-11-07
 draft: false
 description: "Malicious (low confidence): Fake-Virus Winlocker (candidate) · ransomware · difficulty hard · Dynamic sandbox analysis + static decompilation"

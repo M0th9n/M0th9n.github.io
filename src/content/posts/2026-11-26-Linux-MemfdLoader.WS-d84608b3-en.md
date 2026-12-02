@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Linux/MemfdLoader.WS (ELF · elf · d84608b3)"
+title: "Malware Sample Analysis: Linux/MemfdLoader.WS (ELF · elf · d84608b3)"
 published: 2026-11-26
 draft: false
 description: "Malicious (confidence: low): Linux/MemfdLoader.WS · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

@@ -3,7 +3,7 @@ title: "恶意样本分析：Remcos RAT（other · vbe · 0aa6ce48）"
 published: 2026-11-28
 draft: false
 description: "恶意（置信度高）：Remcos RAT · rat/stealer/backdoor · 难度 medium · 静态反编译（动态执行未取得运行时行为）"
-tags: ["Remcos", "rat", "stealer", "backdoor"]
+tags: ["Remcos", "rat", "stealer", "backdoor", "Script"]
 category: "恶意样本日报"
 lang: "zh"
 ---

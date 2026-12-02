@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: PhantomStealer (PE · exe · ed198c2f)"
+title: "Malware Sample Analysis: PhantomStealer (PE · exe · ed198c2f)"
 published: 2026-11-28
 draft: false
 description: "Malicious (confidence high): PhantomStealer · stealer/loader/injector · difficulty hard · dynamic sandbox + static decompilation"

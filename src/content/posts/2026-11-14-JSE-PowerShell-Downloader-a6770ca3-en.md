@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: JSE PowerShell Downloader (other · jse · a6770ca3)"
+title: "Malware Sample Analysis: JSE PowerShell Downloader (other · jse · a6770ca3)"
 published: 2026-11-14
 draft: false
 description: "Malicious (low confidence): JSE PowerShell Downloader · downloader/loader · difficulty easy · pure static analysis"

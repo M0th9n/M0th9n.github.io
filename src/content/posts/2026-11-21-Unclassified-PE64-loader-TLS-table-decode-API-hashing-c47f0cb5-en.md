@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unclassified PE64 loader (TLS-table decode + API hashing) (PE · exe · c47f0cb5)"
+title: "Malware Sample Analysis: Unclassified PE64 loader (TLS-table decode + API hashing) (PE · exe · c47f0cb5)"
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Unclassified PE64 loader (TLS-table decode + API hashing) · loader · difficulty hard · dynamic sandbox + static decompilation"

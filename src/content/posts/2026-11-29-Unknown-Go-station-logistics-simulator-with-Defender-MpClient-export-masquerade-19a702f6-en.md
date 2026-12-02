@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unknown Go station-logistics simulator with Defender MpClient export masquerade (PE · exe · 19a702f6)"
+title: "Malware Sample Analysis: Unknown Go station-logistics simulator with Defender MpClient export masquerade (PE · exe · 19a702f6)"
 published: 2026-11-29
 draft: false
 description: "Gray/PUA (low confidence): Unknown Go station-logistics simulator with Defender MpClient export masquerade · benign · difficulty hard · dynamic sandbox + static decompilation"

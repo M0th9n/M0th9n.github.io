@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unknown Go station-logistics simulator with Defender MpClient export masquerade（PE · exe · 19a702f6）"
+title: "恶意样本分析：Unattributed Go station-logistics simulator with Defender MpClient export masquerade（PE · exe · 19a702f6）"
 published: 2026-11-29
 draft: false
 description: "灰色/PUA（置信度低）：Unknown Go station-logistics simulator with Defender MpClient export masquerade · benign · 难度 hard · 动态沙箱 + 静态反编译"

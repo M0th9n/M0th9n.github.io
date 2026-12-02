@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：macOS ClickFix zsh loader (SHub candidate)（other · zsh · 1b7d288c）"
+title: "恶意样本分析：macOS ClickFix zsh loader — SHub · 候选（other · zsh · 1b7d288c）"
 published: 2026-11-28
 draft: false
 description: "恶意（置信度低）：macOS ClickFix zsh loader (SHub candidate) · loader/dropper · 难度 medium · 纯静态分析"

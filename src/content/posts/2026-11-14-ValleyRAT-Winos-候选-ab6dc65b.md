@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：ValleyRAT / Winos（候选）（PE · exe · ab6dc65b）"
+title: "恶意样本分析：ValleyRAT / Winos — 候选（PE · exe · ab6dc65b）"
 published: 2026-11-14
 draft: false
 description: "恶意（置信度低）：ValleyRAT / Winos（候选） · loader/rat/injector · 难度 hard · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Mirai (Sakura variant)（ELF · elf · da8a16ad）"
+title: "恶意样本分析：Mirai — Sakura variant（ELF · elf · da8a16ad）"
 published: 2026-11-08
 draft: false
 description: "恶意（置信度中）：Mirai (Sakura variant) · botnet · 难度 medium · 静态反编译（动态执行未取得运行时行为）"

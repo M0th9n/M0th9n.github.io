@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Go SSH/PAM Mining Botnet (systemd-worker) (ELF · elf · 11707e39)"
+title: "Malware Sample Analysis: Go SSH/PAM Mining Botnet (systemd-worker) (ELF · elf · 11707e39)"
 published: 2026-11-15
 draft: false
 description: "Malicious (medium confidence): Go SSH/PAM mining botnet (systemd-worker) · botnet/miner/backdoor · difficulty hard · purely static analysis"

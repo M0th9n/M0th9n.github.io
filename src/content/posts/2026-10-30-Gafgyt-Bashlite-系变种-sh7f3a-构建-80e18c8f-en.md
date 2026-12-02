@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Gafgyt/Bashlite variant (sh7f3a build) (ELF · elf · 80e18c8f)"
+title: "Malware Sample Analysis: Gafgyt/Bashlite variant (sh7f3a build) (ELF · elf · 80e18c8f)"
 published: 2026-10-30
 draft: false
 description: "Malicious (medium confidence): Gafgyt/Bashlite variant (sh7f3a build) · botnet/backdoor/miner · difficulty hard · dynamic sandbox + static decompilation"

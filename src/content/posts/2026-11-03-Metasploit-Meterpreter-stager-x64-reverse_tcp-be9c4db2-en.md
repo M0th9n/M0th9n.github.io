@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Metasploit Meterpreter stager (x64 reverse_tcp) (PE · exe · be9c4db2)"
+title: "Malware Sample Analysis: Metasploit Meterpreter stager (x64 reverse_tcp) (PE · exe · be9c4db2)"
 published: 2026-11-03
 draft: false
 description: "Malicious (medium confidence): Metasploit Meterpreter stager (x64 reverse_tcp) · loader/downloader · difficulty easy · dynamic sandbox + static decompilation"

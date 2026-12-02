@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Unattributed XLAM/OLE shellcode downloader (other · xlam · 04d05058)"
+title: "Malware Sample Analysis: Unattributed XLAM/OLE shellcode downloader (other · xlam · 04d05058)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: low): Unattributed XLAM/OLE shellcode downloader · downloader/loader · difficulty medium · pure static analysis"

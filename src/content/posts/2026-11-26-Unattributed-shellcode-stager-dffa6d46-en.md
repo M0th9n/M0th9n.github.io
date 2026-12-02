@@ -1,5 +1,5 @@
 ---
-title: "Malware analysis: Unattributed shellcode stager (PE · exe · dffa6d46)"
+title: "Malware Sample Analysis: Unattributed shellcode stager (PE · exe · dffa6d46)"
 published: 2026-11-26
 draft: false
 description: "Malicious (low confidence): Unattributed shellcode stager · downloader/loader · difficulty easy · dynamic sandbox + static decompilation"

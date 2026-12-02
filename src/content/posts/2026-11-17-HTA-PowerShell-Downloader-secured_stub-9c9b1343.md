@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：HTA PowerShell Downloader (secured_stub)（other · hta · 9c9b1343）"
+title: "恶意样本分析：HTA PowerShell Downloader — secured_stub（other · hta · 9c9b1343）"
 published: 2026-11-17
 draft: false
 description: "恶意（置信度中）：HTA PowerShell Downloader (secured_stub) · downloader/loader · 难度 easy · 纯静态分析"

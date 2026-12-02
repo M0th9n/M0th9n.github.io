@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Menace Hub (PE · exe · 6fe7a4ec)"
+title: "Malware Sample Analysis: Menace Hub (PE · exe · 6fe7a4ec)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): Menace Hub · stealer/rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"

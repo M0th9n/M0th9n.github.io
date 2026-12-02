@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed NSIS downloader (PE · exe · 85c35b2d)"
+title: "Malware Sample Analysis: Unattributed NSIS downloader (PE · exe · 85c35b2d)"
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): Unattributed NSIS downloader · downloader/dropper · difficulty medium · dynamic sandbox + static decompilation"

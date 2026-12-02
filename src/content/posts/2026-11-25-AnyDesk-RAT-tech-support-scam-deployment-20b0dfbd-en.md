@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: AnyDesk RAT (tech support scam deployment) (PE · exe · 20b0dfbd)"
+title: "Malware Sample Analysis: AnyDesk RAT (tech support scam deployment) (PE · exe · 20b0dfbd)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): AnyDesk RAT (tech support scam deployment) · rat/dropper · difficulty easy · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unknown macOS downloader (paste-and-run / ClickFix delivery) (other · zsh · ae02f57c)"
+title: "Malware Sample Analysis: Unknown macOS downloader (paste-and-run / ClickFix delivery) (other · zsh · ae02f57c)"
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): Unknown macOS downloader (paste-and-run / ClickFix delivery) · loader/downloader · difficulty medium · pure static analysis"

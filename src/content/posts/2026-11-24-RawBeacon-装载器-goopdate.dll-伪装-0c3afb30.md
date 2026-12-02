@@ -1,9 +1,9 @@
 ---
-title: "恶意样本分析：RawBeacon 装载器(goopdate.dll 伪装)（PE · dll · 0c3afb30）"
+title: "恶意样本分析：RawBeacon 装载器 — goopdate.dll 伪装（PE · dll · 0c3afb30）"
 published: 2026-11-24
 draft: false
 description: "恶意（置信度低）：RawBeacon 装载器(goopdate.dll 伪装) · loader/dropper · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["RawBeacon 装载器", "loader", "dropper", "PE"]
+tags: ["RawBeacon", "loader", "dropper", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---

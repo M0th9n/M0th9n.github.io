@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: macOS AppleScript stealer loader (candidate) (other · zsh · 93e784fd)"
+title: "Malware Sample Analysis: macOS AppleScript stealer loader (candidate) (other · zsh · 93e784fd)"
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): macOS AppleScript stealer loader (candidate) · stealer/loader/downloader · difficulty easy · pure static analysis"

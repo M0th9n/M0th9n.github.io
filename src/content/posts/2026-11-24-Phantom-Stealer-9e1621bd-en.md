@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: Phantom Stealer (PE · exe · 9e1621bd)"
+title: "Malware Sample Analysis: Phantom Stealer (PE · exe · 9e1621bd)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: high): Phantom Stealer · stealer/spyware · difficulty medium · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unclassified Go-based Linux tunnel/backdoor (custom bridge implant) (ELF · elf · 17485b17)"
+title: "Malware Sample Analysis: Unclassified Go-based Linux tunnel/backdoor (custom bridge implant) (ELF · elf · 17485b17)"
 published: 2026-11-01
 draft: false
 description: "Malicious (low confidence): Unclassified Go-based Linux tunnel/backdoor (custom bridge implant) · backdoor/implant · difficulty medium · dynamic sandbox + static decompilation"

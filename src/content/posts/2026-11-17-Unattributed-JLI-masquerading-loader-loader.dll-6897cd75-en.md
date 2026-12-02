@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unattributed JLI-masquerading loader (loader.dll) (PE · exe · 6897cd75)"
+title: "Malware Sample Analysis: Unattributed JLI-masquerading loader (loader.dll) (PE · exe · 6897cd75)"
 published: 2026-11-17
 draft: false
 description: "Malicious (low confidence): Unattributed JLI-masquerading loader (loader.dll) · loader/implant · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"

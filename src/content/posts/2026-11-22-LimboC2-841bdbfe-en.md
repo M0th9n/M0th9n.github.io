@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: LimboC2 (ELF · elf · 841bdbfe)"
+title: "Malware Sample Analysis: LimboC2 (ELF · elf · 841bdbfe)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): LimboC2 · botnet/implant · medium difficulty · static decompilation (dynamic execution produced no runtime behavior)"

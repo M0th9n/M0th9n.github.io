@@ -3,7 +3,7 @@ title: "恶意样本分析：ChickenStealer（PE · exe · 859af3d0）"
 published: 2026-11-11
 draft: false
 description: "恶意（置信度高）：ChickenStealer · stealer · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Chicken", "stealer", "PE"]
+tags: ["ChickenStealer", "stealer", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---

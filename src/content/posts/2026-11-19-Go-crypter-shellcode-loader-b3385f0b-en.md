@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Go crypter shellcode loader (PE · exe · b3385f0b)"
+title: "Malware Sample Analysis: Go crypter shellcode loader (PE · exe · b3385f0b)"
 published: 2026-11-19
 draft: false
 description: "Malicious (low confidence): Go crypter shellcode loader · loader/backdoor · difficulty medium · dynamic sandbox + static decompilation"

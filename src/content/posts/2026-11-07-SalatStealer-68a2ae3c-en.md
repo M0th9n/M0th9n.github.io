@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: SalatStealer (PE · exe · 68a2ae3c)"
+title: "Malware Sample Analysis: SalatStealer (PE · exe · 68a2ae3c)"
 published: 2026-11-07
 draft: false
 description: "Malicious (high confidence): SalatStealer · stealer/rat/backdoor · difficulty hard · Dynamic sandbox analysis + static decompilation"

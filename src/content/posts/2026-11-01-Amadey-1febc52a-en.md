@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Amadey (PE · exe · 1febc52a)"
+title: "Malware Sample Analysis: Amadey (PE · exe · 1febc52a)"
 published: 2026-11-01
 draft: false
 description: "Malicious (medium confidence): Amadey · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"

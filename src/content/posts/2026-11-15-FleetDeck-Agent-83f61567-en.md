@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: FleetDeck Agent (PE · exe · 83f61567)"
+title: "Malware Sample Analysis: FleetDeck Agent (PE · exe · 83f61567)"
 published: 2026-11-15
 draft: false
 description: "Gray/PUA (high confidence): FleetDeck Agent · rat/implant · difficulty medium · dynamic sandbox + static decompilation"

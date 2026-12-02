@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: WSF PowerShell Downloader (other · wsf · df00d262)"
+title: "Malware Sample Analysis: WSF PowerShell Downloader (other · wsf · df00d262)"
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): WSF PowerShell Downloader · downloader/dropper/loader · difficulty easy · static analysis only"

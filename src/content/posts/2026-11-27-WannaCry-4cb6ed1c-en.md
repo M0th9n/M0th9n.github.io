@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: WannaCry (PE · dll · 4cb6ed1c)"
+title: "Malware Sample Analysis: WannaCry (PE · dll · 4cb6ed1c)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: high): WannaCry · dropper/ransomware · difficulty medium · dynamic sandbox + static decompilation"

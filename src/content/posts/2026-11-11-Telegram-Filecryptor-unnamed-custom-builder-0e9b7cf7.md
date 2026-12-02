@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Telegram Filecryptor (unnamed/custom builder)（PE · exe · 0e9b7cf7）"
+title: "恶意样本分析：Telegram Filecryptor — unnamed/custom builder（PE · exe · 0e9b7cf7）"
 published: 2026-11-11
 draft: false
 description: "恶意（置信度中）：Telegram Filecryptor (unnamed/custom builder) · ransomware/stealer · 难度 medium · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unclassified ROR13 hash-resolving TCP stager (PE · exe · e6e51ff0)"
+title: "Malware Sample Analysis: Unclassified ROR13 hash-resolving TCP stager (PE · exe · e6e51ff0)"
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): Unclassified ROR13 hash-resolving TCP stager · loader/downloader · difficulty medium · Dynamic sandbox analysis + static decompilation"

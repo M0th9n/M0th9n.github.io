@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Unidentified obfuscated loader (PE · exe · c8f5b1c2)"
+title: "Malware Sample Analysis: Unidentified obfuscated loader (PE · exe · c8f5b1c2)"
 published: 2026-11-20
 draft: true
 description: "Malicious (low confidence): Unidentified obfuscated loader · loader/downloader · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"

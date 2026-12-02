@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Unidentified obfuscated loader（PE · exe · c8f5b1c2）"
+title: "恶意样本分析：Unattributed obfuscated loader（PE · exe · c8f5b1c2）"
 published: 2026-11-20
 draft: true
 description: "恶意（置信度低）：Unidentified obfuscated loader · loader/downloader · 难度 hard · 静态反编译（动态执行未取得运行时行为）"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Unidentified stage2 loader (stage2.dll/RunStage2) (PE · exe · 5761156e)"
+title: "Malware Sample Analysis: Unidentified stage2 loader (stage2.dll/RunStage2) (PE · exe · 5761156e)"
 published: 2026-10-30
 draft: false
 description: "Malicious (low confidence): Unidentified stage2 loader (stage2.dll/RunStage2) · loader/dropper/injector · difficulty medium · dynamic sandbox + static decompilation"

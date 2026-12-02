@@ -1,5 +1,5 @@
 ---
-title: "Malicious Sample Analysis: SystemdMiner (ELF · elf · 595bae8d)"
+title: "Malware Sample Analysis: SystemdMiner (ELF · elf · 595bae8d)"
 published: 2026-11-20
 draft: true
 description: "Malicious (medium confidence): SystemdMiner · backdoor/miner/dropper · difficulty hard · pure static analysis"

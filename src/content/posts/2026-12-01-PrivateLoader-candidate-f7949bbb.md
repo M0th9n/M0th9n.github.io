@@ -1,9 +1,9 @@
 ---
-title: "恶意样本分析：PrivateLoader (candidate)（PE · exe · f7949bbb）"
+title: "恶意样本分析：PrivateLoader — 候选（PE · exe · f7949bbb）"
 published: 2026-12-01
 draft: false
 description: "恶意（置信度低）：PrivateLoader (candidate) · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Private", "loader", "downloader", "PE"]
+tags: ["PrivateLoader", "loader", "downloader", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---

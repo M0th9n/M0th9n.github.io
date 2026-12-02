@@ -1,5 +1,5 @@
 ---
-title: "Malicious sample analysis: AsyncRAT (PE · exe · 7ef46ec2)"
+title: "Malware Sample Analysis: AsyncRAT (PE · exe · 7ef46ec2)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: high): AsyncRAT · rat · difficulty medium · dynamic sandbox + static decompilation"

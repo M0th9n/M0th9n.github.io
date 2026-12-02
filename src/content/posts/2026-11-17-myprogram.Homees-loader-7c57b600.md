@@ -3,7 +3,7 @@ title: "恶意样本分析：myprogram.Homees loader（other · hta · 7c57b600�
 published: 2026-11-17
 draft: false
 description: "恶意（置信度低）：myprogram.Homees loader · downloader/loader · 难度 medium · 纯静态分析"
-tags: ["downloader", "loader", "Script"]
+tags: ["downloader", "loader", "Script", "HTA"]
 category: "恶意样本日报"
 lang: "zh"
 ---

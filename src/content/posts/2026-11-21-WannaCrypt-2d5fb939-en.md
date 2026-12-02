@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: WannaCrypt (PE · exe · 2d5fb939)"
+title: "Malware Sample Analysis: WannaCrypt (PE · exe · 2d5fb939)"
 published: 2026-11-21
 draft: false
 description: "Malicious (high confidence): WannaCrypt · ransomware/dropper · difficulty medium · dynamic sandbox + static decompilation"

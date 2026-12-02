@@ -1,9 +1,9 @@
 ---
-title: "恶意样本分析：EtherHiding 区块链载荷加载器（Zig/Python）（PE · exe · ceeb921f）"
+title: "恶意样本分析：EtherHiding 区块链载荷加载器 — Zig/Python（PE · exe · ceeb921f）"
 published: 2026-11-29
 draft: false
 description: "恶意（置信度中）：EtherHiding 区块链载荷加载器（Zig/Python） · loader/downloader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["EtherHiding 区块链载荷加载器", "loader", "downloader", "PE"]
+tags: ["EtherHiding", "loader", "downloader", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---

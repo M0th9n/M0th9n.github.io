@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：HVNC_SOCKS5 (SanaHeiSayonara)（PE · exe · 6d68d0a9）"
+title: "恶意样本分析：HVNC_SOCKS5 — SanaHeiSayonara（PE · exe · 6d68d0a9）"
 published: 2026-11-01
 draft: false
 description: "恶意（置信度中）：HVNC_SOCKS5 (SanaHeiSayonara) · stealer/rat/backdoor · 难度 medium · 动态沙箱 + 静态反编译"

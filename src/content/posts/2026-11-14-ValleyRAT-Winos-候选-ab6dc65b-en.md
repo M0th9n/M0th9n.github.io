@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: ValleyRAT / Winos (candidate) (PE · exe · ab6dc65b)"
+title: "Malware Sample Analysis: ValleyRAT / Winos (candidate) (PE · exe · ab6dc65b)"
 published: 2026-11-14
 draft: false
 description: "Malicious (low confidence): ValleyRAT / Winos (candidate) · loader/rat/injector · difficulty hard · dynamic sandbox + static decompilation"

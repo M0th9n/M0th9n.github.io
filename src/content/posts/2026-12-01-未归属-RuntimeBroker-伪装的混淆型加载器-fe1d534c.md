@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：未归属（RuntimeBroker 伪装的混淆型加载器）（PE · exe · fe1d534c）"
+title: "恶意样本分析：未归属 — RuntimeBroker 伪装的混淆型加载器（PE · exe · fe1d534c）"
 published: 2026-12-01
 draft: false
 description: "恶意（置信度低）：未归属（RuntimeBroker 伪装的混淆型加载器） · loader/downloader · 难度 hard · 动态沙箱 + 静态反编译"

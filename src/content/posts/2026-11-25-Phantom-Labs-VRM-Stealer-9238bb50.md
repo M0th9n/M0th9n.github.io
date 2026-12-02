@@ -3,7 +3,7 @@ title: "恶意样本分析：Phantom-Labs VRM Stealer（PE · exe · 9238bb50）
 published: 2026-11-25
 draft: false
 description: "恶意（置信度中）：Phantom-Labs VRM Stealer · stealer/loader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Phantom-Labs VRM", "stealer", "loader", "PE"]
+tags: ["VRM", "stealer", "loader", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---

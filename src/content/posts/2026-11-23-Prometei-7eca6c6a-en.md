@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Prometei (ELF · elf · 7eca6c6a)"
+title: "Malware Sample Analysis: Prometei (ELF · elf · 7eca6c6a)"
 published: 2026-11-23
 draft: false
 description: "Malicious (high confidence): Prometei · botnet/miner/downloader · difficulty medium · dynamic sandbox + static decompilation"

@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：HTA PowerShell downloader (unattributed)（other · hta · 76d4367b）"
+title: "恶意样本分析：HTA PowerShell downloader — 未归因（other · hta · 76d4367b）"
 published: 2026-11-18
 draft: false
 description: "恶意（置信度低）：HTA PowerShell downloader (unattributed) · downloader/loader · 难度 medium · 纯静态分析"

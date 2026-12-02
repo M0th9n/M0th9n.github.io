@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: W64 socket loader (block_api hash loader) (PE · exe · 66c32801)"
+title: "Malware Sample Analysis: W64 socket loader (block_api hash loader) (PE · exe · 66c32801)"
 published: 2026-11-07
 draft: false
 description: "Malicious (low confidence): W64 socket loader (block_api hash loader) · downloader/loader · difficulty medium · Dynamic sandbox analysis + static decompilation"

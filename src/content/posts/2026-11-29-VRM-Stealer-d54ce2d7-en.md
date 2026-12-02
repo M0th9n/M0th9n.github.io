@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: VRM Stealer (other · msi · d54ce2d7)"
+title: "Malware Sample Analysis: VRM Stealer (other · msi · d54ce2d7)"
 published: 2026-11-29
 draft: false
 description: "Malicious (medium confidence): VRM Stealer · stealer/loader/injector · difficulty hard · dynamic sandbox + static decompilation"

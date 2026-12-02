@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：DeviceSync Stealer（内部标识 nblx-v2）（PE · exe · 494610ff）"
+title: "恶意样本分析：DeviceSync Stealer — 内部标识 nblx-v2（PE · exe · 494610ff）"
 published: 2026-11-25
 draft: false
 description: "恶意（置信度低）：DeviceSync Stealer（内部标识 nblx-v2） · stealer/loader · 难度 hard · 动态沙箱 + 静态反编译"

@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Prometei (ELF · elf · aa39b28a)"
+title: "Malware Sample Analysis: Prometei (ELF · elf · aa39b28a)"
 published: 2026-10-30
 draft: false
 description: "Malicious (high confidence): Prometei · botnet/downloader/backdoor · difficulty medium · dynamic sandbox + static decompilation"

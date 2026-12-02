@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: macOS two-stage shell loader (unattributed) (other · zsh · ef1c40e8)"
+title: "Malware Sample Analysis: macOS two-stage shell loader (unattributed) (other · zsh · ef1c40e8)"
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): macOS two-stage shell loader (unattributed) · loader/downloader/dropper · difficulty medium · Pure static analysis"

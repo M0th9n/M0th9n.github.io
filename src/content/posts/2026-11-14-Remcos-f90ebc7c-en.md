@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Remcos (other · vbe · f90ebc7c)"
+title: "Malware Sample Analysis: Remcos (other · vbe · f90ebc7c)"
 published: 2026-11-14
 draft: false
 description: "Malicious (high confidence): Remcos · rat/backdoor/stealer · difficulty medium · pure static analysis"

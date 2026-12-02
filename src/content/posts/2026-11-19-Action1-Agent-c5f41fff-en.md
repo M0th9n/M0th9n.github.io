@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: Action1 Agent (other · msi · c5f41fff)"
+title: "Malware Sample Analysis: Action1 Agent (other · msi · c5f41fff)"
 published: 2026-11-19
 draft: false
 description: "Gray/PUA (high confidence): Action1 Agent · implant · difficulty medium · pure static analysis"

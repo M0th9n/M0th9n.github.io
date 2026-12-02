@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: ScreenConnect (other · msi · 2ec27605)"
+title: "Malware Sample Analysis: ScreenConnect (other · msi · 2ec27605)"
 published: 2026-11-08
 draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/backdoor · difficulty medium · Pure static analysis"

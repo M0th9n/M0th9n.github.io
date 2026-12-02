@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: Mirai (ELF · elf · df75fb0a)"
+title: "Malware Sample Analysis: Mirai (ELF · elf · df75fb0a)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): Mirai · loader/dropper · medium difficulty · static decompilation (dynamic execution produced no runtime behavior)"

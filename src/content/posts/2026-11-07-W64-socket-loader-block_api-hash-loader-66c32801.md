@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：W64 socket loader (block_api hash loader)（PE · exe · 66c32801）"
+title: "恶意样本分析：W64 socket loader — block_api hash loader（PE · exe · 66c32801）"
 published: 2026-11-07
 draft: false
 description: "恶意（置信度低）：W64 socket loader (block_api hash loader) · downloader/loader · 难度 medium · 动态沙箱 + 静态反编译"

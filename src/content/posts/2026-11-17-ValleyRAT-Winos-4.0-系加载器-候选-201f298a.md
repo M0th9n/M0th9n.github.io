@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：ValleyRAT/Winos 4.0 系加载器（候选）（PE · exe · 201f298a）"
+title: "恶意样本分析：ValleyRAT/Winos 4.0 系加载器 — 候选（PE · exe · 201f298a）"
 published: 2026-11-17
 draft: false
 description: "恶意（置信度中）：ValleyRAT/Winos 4.0 系加载器（候选） · loader/downloader · 难度 hard · 动态沙箱 + 静态反编译"

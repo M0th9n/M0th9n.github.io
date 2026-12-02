@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：Go-IoT-DDoS-Bot(agent)（ELF · elf · 39d076df）"
+title: "恶意样本分析：Go-IoT-DDoS-Bot — agent（ELF · elf · 39d076df）"
 published: 2026-11-20
 draft: true
 description: "恶意（置信度中）：Go-IoT-DDoS-Bot(agent) · botnet · 难度 medium · 静态反编译（动态执行未取得运行时行为）"

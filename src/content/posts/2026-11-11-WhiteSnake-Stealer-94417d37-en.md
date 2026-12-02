@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: WhiteSnake Stealer (PE · exe · 94417d37)"
+title: "Malware Sample Analysis: WhiteSnake Stealer (PE · exe · 94417d37)"
 published: 2026-11-11
 draft: false
 description: "Malicious (confidence high): WhiteSnake Stealer · stealer · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"

@@ -1,5 +1,5 @@
 ---
-title: "Malware sample analysis: SteamProfile-gated obfuscated implant (unnamed variant) (PE · exe · 216f8ae1)"
+title: "Malware Sample Analysis: SteamProfile-gated obfuscated implant (unnamed variant) (PE · exe · 216f8ae1)"
 published: 2026-11-23
 draft: false
 description: "Malicious (low confidence): SteamProfile-gated obfuscated implant (unnamed variant) · backdoor · difficulty medium · dynamic sandbox + static decompilation"

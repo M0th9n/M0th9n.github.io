@@ -1,5 +1,5 @@
 ---
-title: "Malware Analysis: OnyxDynamicsVentures Go Loader (PE · exe · 07d4b1f7)"
+title: "Malware Sample Analysis: OnyxDynamicsVentures Go Loader (PE · exe · 07d4b1f7)"
 published: 2026-11-08
 draft: false
 description: "Malicious (low confidence): OnyxDynamicsVentures Go Loader · loader/implant · difficulty hard · Dynamic sandbox analysis + static decompilation"

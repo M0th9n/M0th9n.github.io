@@ -1,5 +1,5 @@
 ---
-title: "恶意样本分析：JLI DLL Loader (unattributed)（PE · exe · 05bc075d）"
+title: "恶意样本分析：JLI DLL Loader — 未归因（PE · exe · 05bc075d）"
 published: 2026-11-10
 draft: false
 description: "恶意（置信度低）：JLI DLL Loader (unattributed) · loader · 难度 medium · 静态反编译（动态执行未取得运行时行为）"

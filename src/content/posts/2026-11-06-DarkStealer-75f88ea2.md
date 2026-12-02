@@ -3,7 +3,7 @@ title: "恶意样本分析：DarkStealer（PE · exe · 75f88ea2）"
 published: 2026-11-06
 draft: false
 description: "恶意（置信度中）：DarkStealer · stealer/loader/injector · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Dark", "stealer", "loader", "injector", "PE"]
+tags: ["DarkStealer", "stealer", "loader", "injector", "PE"]
 category: "恶意样本日报"
 lang: "zh"
 ---
