@@ -1,7 +1,7 @@
 ---
 title: "Malware Sample Analysis: Unattributed Go loader/crypter (PE · exe · 40b7e58a)"
 published: 2026-11-30
-draft: true
+draft: false
 description: "Malicious (low confidence): Unattributed Go loader/crypter · loader/injector · difficulty hard · dynamic sandbox + static decompilation"
 tags: ["loader", "injector", "PE"]
 category: "恶意样本日报"

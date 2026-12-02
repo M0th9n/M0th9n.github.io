@@ -1,7 +1,7 @@
 ---
 title: "Malware sample analysis: Unclassified Chrome-update impostor (loader) (PE · exe · b7689a72)"
 published: 2026-11-30
-draft: true
+draft: false
 description: "Malicious (low confidence): Unclassified Chrome-update impostor (loader) · loader · difficulty hard · dynamic sandbox + static decompilation"
 tags: ["loader", "PE"]
 category: "恶意样本日报"

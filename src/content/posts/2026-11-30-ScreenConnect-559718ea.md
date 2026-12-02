@@ -1,7 +1,7 @@
 ---
 title: "恶意样本分析：ScreenConnect（other · msi · 559718ea）"
 published: 2026-11-30
-draft: true
+draft: false
 description: "恶意（置信度高）：ScreenConnect · rat/backdoor · 难度 easy · 动态沙箱 + 静态反编译"
 tags: ["ScreenConnect", "rat", "backdoor", "MSI"]
 category: "恶意样本日报"

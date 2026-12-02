@@ -1,7 +1,7 @@
 ---
 title: "恶意样本分析：Unclassified Chrome-update impostor (loader)（PE · exe · b7689a72）"
 published: 2026-11-30
-draft: true
+draft: false
 description: "恶意（置信度低）：Unclassified Chrome-update impostor (loader) · loader · 难度 hard · 动态沙箱 + 静态反编译"
 tags: ["loader", "PE"]
 category: "恶意样本日报"

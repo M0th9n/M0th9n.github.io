@@ -1,7 +1,7 @@
 ---
 title: "Malware sample analysis: ScreenConnect (other · msi · 559718ea)"
 published: 2026-11-30
-draft: true
+draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/backdoor · difficulty easy · dynamic sandbox + static decompilation"
 tags: ["ScreenConnect", "rat", "backdoor", "MSI"]
 category: "恶意样本日报"

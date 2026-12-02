@@ -1,7 +1,7 @@
 ---
 title: "恶意样本分析：StaticlibProj（PE · exe · 841a13bf）"
 published: 2026-11-30
-draft: true
+draft: false
 description: "恶意（置信度低）：StaticlibProj · loader/dropper/downloader · 难度 medium · 动态沙箱 + 静态反编译"
 tags: ["StaticlibProj", "loader", "dropper", "downloader", "PE"]
 category: "恶意样本日报"

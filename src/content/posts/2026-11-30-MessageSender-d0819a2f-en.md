@@ -1,7 +1,7 @@
 ---
 title: "Malware sample analysis: MessageSender (PE · exe · d0819a2f)"
 published: 2026-11-30
-draft: true
+draft: false
 description: "Malicious (low confidence): MessageSender · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
 tags: ["MessageSender", "loader", "downloader", "PE"]
 category: "恶意样本日报"
