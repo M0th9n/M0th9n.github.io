@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: HTA/PowerShell .NET reflective loader (myfileba
 published: 2026-11-18
 draft: false
 description: "Malicious (low confidence): HTA/PowerShell .NET reflective loader (myfilebase/IPFS distribution) · loader/downloader · difficulty easy · pure static analysis"
-tags: ["HTA", "loader", "downloader", "Script"]
+tags: ["HTA","loader","downloader","Script"]
+behaviors: ["loader","downloader"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-18-HTA-PowerShell-.NET-反射加载器-myfilebase-IPFS-分发-27a106bf"

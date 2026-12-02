@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: EasyShell HTTP Beacon Implant (ELF · elf · 1f
 published: 2026-11-27
 draft: false
 description: "Malicious (medium confidence): EasyShell HTTP beacon implant · backdoor/rat/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["EasyShell HTTP", "backdoor", "rat", "implant", "ELF"]
+tags: ["EasyShell","backdoor","rat","implant","ELF"]
+family: "EasyShell"
+behaviors: ["backdoor","rat","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-EasyShell-HTTP-beacon-implant-1f9a948f"

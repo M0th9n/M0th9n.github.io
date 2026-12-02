@@ -3,7 +3,12 @@ title: "恶意样本分析：WSF PowerShell Loader（other · wsf · 27957fd6）
 published: 2026-11-23
 draft: false
 description: "恶意（置信度中）：WSF PowerShell Loader · downloader/loader · 难度 easy · 纯静态分析"
-tags: ["WSF", "downloader", "loader", "Script"]
+tags: ["WSF","downloader","loader","Script"]
+behaviors: ["downloader","loader"]
+formats: ["WSF","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

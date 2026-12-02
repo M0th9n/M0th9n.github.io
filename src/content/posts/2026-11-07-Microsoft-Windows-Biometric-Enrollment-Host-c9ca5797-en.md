@@ -4,6 +4,10 @@ published: 2026-11-07
 draft: false
 description: "Benign (high confidence): Microsoft Windows Biometric Enrollment Host · benign · difficulty easy · Dynamic sandbox analysis + static decompilation"
 tags: ["PE"]
+formats: ["PE"]
+verdict: "良性"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-Microsoft-Windows-Biometric-Enrollment-Host-c9ca5797"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: OSA Stealer (other · zsh · cd86aee4)"
 published: 2026-11-09
 draft: false
 description: "Malicious (medium confidence): OSA Stealer · stealer/downloader/implant · difficulty easy · Pure static analysis"
-tags: ["OSA", "stealer", "downloader", "implant", "Script"]
+tags: ["OSA","stealer","downloader","implant","Script"]
+family: "OSA"
+behaviors: ["stealer","downloader","implant"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-OSA-Stealer-cd86aee4"

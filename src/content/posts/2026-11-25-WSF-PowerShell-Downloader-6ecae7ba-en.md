@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: WSF PowerShell Downloader (other · wsf · 6eca
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): WSF PowerShell Downloader · downloader/dropper · difficulty easy · pure static analysis"
-tags: ["WSF", "downloader", "dropper", "Script"]
+tags: ["WSF","downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["WSF","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-25-WSF-PowerShell-Downloader-6ecae7ba"

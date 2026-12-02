@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: HellHookBot (PE · exe · 1a8ea1b9)"
 published: 2026-12-01
 draft: false
 description: "Malicious (confidence medium): HellHookBot · dropper/rat/stealer · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["HellHookBot", "dropper", "rat", "stealer", "PE"]
+tags: ["HellHookBot","dropper","rat","stealer","PE"]
+family: "HellHookBot"
+behaviors: ["dropper","rat","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-HellHookBot-1a8ea1b9"

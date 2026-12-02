@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Memu Helper (PE · exe · e522b4df)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): Memu Helper · spyware/injector · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Memu Helper", "spyware", "injector", "PE"]
+tags: ["Memu Helper","spyware","injector","PE"]
+family: "Memu Helper"
+behaviors: ["spyware","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-Memu-Helper-e522b4df"

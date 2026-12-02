@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ChickenStealer (PE · exe · 859af3d0)"
 published: 2026-11-11
 draft: false
 description: "Malicious (high confidence): ChickenStealer · stealer · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Chicken", "stealer", "PE"]
+tags: ["ChickenStealer","stealer","PE"]
+family: "ChickenStealer"
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-11-ChickenStealer-859af3d0"

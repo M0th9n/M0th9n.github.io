@@ -4,6 +4,10 @@ published: 2026-11-29
 draft: false
 description: "Gray/PUA (low confidence): Unknown Go station-logistics simulator with Defender MpClient export masquerade · benign · difficulty hard · dynamic sandbox + static decompilation"
 tags: ["PE"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-Unknown-Go-station-logistics-simulator-with-Defender-MpClient-export-masquerade-19a702f6"

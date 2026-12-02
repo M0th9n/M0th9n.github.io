@@ -70,6 +70,28 @@ function languageInfo(lang: string | undefined) {
 const counterpartLanguage = counterpart
 	? languageInfo(counterpart.data.lang)
 	: undefined;
+const isEnglishPost = (entry.data.lang ?? "").toLowerCase().startsWith("en");
+const verdictLabels: Record<string, string> = {
+	恶意: "Malicious",
+	"灰色/PUA": "Grayware / PUA",
+	良性: "Benign",
+	未定: "Undetermined",
+};
+const confidenceLabels: Record<string, string> = {
+	高: "High",
+	中: "Medium",
+	低: "Low",
+};
+const displayVerdict = entry.data.verdict
+	? isEnglishPost
+		? (verdictLabels[entry.data.verdict] ?? entry.data.verdict)
+		: entry.data.verdict
+	: undefined;
+const displayConfidence = entry.data.confidence
+	? isEnglishPost
+		? (confidenceLabels[entry.data.confidence] ?? entry.data.confidence)
+		: entry.data.confidence
+	: undefined;
 const { Content, headings, remarkPluginFrontmatter } = await entry.render();
 const showCategory = (await getCategoryList()).length > 1;
 
@@ -151,10 +173,10 @@ const jsonLd = {
                 ></PostMetadata>
                 {!entry.data.image && <div class="border-[var(--line-divider)] border-dashed border-b-[1px] mb-5"></div>}
             </div>
-            {(entry.data.verdict || entry.data.confidence || entry.data.analysisMethod) && <dl class="flex flex-wrap gap-x-6 gap-y-2 text-sm mb-5">
-                {entry.data.verdict && <div><dt class="text-50">判定</dt><dd class="font-medium text-90">{entry.data.verdict}</dd></div>}
-                {entry.data.confidence && <div><dt class="text-50">置信度</dt><dd class="font-medium text-90">{entry.data.confidence}</dd></div>}
-                {entry.data.analysisMethod && <div><dt class="text-50">分析范围</dt><dd class="text-75">{entry.data.analysisMethod}</dd></div>}
+            {(displayVerdict || displayConfidence || entry.data.analysisMethod) && <dl class="flex flex-wrap gap-x-6 gap-y-2 text-sm mb-5">
+                {displayVerdict && <div><dt class="text-50">{isEnglishPost ? "Verdict" : "判定"}</dt><dd class="font-medium text-90">{displayVerdict}</dd></div>}
+                {displayConfidence && <div><dt class="text-50">{isEnglishPost ? "Confidence" : "置信度"}</dt><dd class="font-medium text-90">{displayConfidence}</dd></div>}
+                {entry.data.analysisMethod && <div><dt class="text-50">{isEnglishPost ? "Analysis scope" : "分析范围"}</dt><dd class="text-75">{entry.data.analysisMethod}</dd></div>}
             </dl>}
             {siteConfig.toc.enable && <ReadingTOC headings={headings} />}
 

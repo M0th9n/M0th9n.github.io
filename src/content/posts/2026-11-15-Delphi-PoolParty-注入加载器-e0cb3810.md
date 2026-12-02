@@ -3,7 +3,13 @@ title: "恶意样本分析：Delphi PoolParty 注入加载器（PE · exe · e0c
 published: 2026-11-15
 draft: false
 description: "恶意（置信度低）：Delphi PoolParty 注入加载器 · loader/injector/pua_bundler · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Delphi PoolParty", "loader", "injector", "pua", "PE"]
+tags: ["Delphi PoolParty","loader","injector","pua","PE"]
+family: "Delphi PoolParty"
+behaviors: ["loader","injector","pua"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

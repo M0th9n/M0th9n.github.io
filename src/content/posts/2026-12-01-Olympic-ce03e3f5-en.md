@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Olympic (PE · exe · ce03e3f5)"
 published: 2026-12-01
 draft: false
 description: "Malicious (confidence medium): Olympic · rat/backdoor/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Olympic", "rat", "backdoor", "implant", "PE"]
+tags: ["Olympic","rat","backdoor","implant","PE"]
+family: "Olympic"
+behaviors: ["rat","backdoor","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-Olympic-ce03e3f5"

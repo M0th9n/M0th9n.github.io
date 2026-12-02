@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: WhiteSnake Stealer (PE · exe · 94417d37)"
 published: 2026-11-11
 draft: false
 description: "Malicious (confidence high): WhiteSnake Stealer · stealer · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["WhiteSnake", "stealer", "PE"]
+tags: ["WhiteSnake","stealer","PE"]
+family: "WhiteSnake"
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-11-WhiteSnake-Stealer-94417d37"

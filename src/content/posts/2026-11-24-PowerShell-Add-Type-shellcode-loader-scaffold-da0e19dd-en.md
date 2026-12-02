@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: PowerShell Add-Type shellcode loader (scaffold)
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): PowerShell Add-Type shellcode loader (scaffold) · loader/injector · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["Add-Type", "loader", "injector", "PE"]
+tags: ["Add-Type","loader","injector","PE"]
+family: "Add-Type"
+behaviors: ["loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-PowerShell-Add-Type-shellcode-loader-scaffold-da0e19dd"

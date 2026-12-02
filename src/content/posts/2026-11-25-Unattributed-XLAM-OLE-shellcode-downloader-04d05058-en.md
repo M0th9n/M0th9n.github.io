@@ -3,7 +3,11 @@ title: "Malware Sample Analysis: Unattributed XLAM/OLE shellcode downloader (oth
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: low): Unattributed XLAM/OLE shellcode downloader · downloader/loader · difficulty medium · pure static analysis"
-tags: ["downloader", "loader"]
+tags: ["downloader","loader"]
+behaviors: ["downloader","loader"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-25-Unattributed-XLAM-OLE-shellcode-downloader-04d05058"

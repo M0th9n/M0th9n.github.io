@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: CatStorm (ELF · elf · 9e0eca4e)"
 published: 2026-11-23
 draft: false
 description: "Malicious (confidence medium): CatStorm · botnet/miner · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["CatStorm", "botnet", "miner", "ELF"]
+tags: ["CatStorm","botnet","miner","ELF"]
+family: "CatStorm"
+behaviors: ["botnet","miner"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-CatStorm-9e0eca4e"

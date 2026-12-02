@@ -3,7 +3,13 @@ title: "恶意样本分析：Chromelevator（PE · exe · bbd2bd11）"
 published: 2026-11-27
 draft: false
 description: "恶意（置信度高）：Chromelevator · stealer/injector · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Chromelevator", "stealer", "injector", "PE"]
+tags: ["Chromelevator","stealer","injector","PE"]
+family: "Chromelevator"
+behaviors: ["stealer","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

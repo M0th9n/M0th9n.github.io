@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed Go loader/crypter（PE · exe · 40b7e
 published: 2026-11-30
 draft: false
 description: "恶意（置信度低）：Unattributed Go loader/crypter · loader/injector · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["loader", "injector", "PE"]
+tags: ["loader","injector","PE"]
+behaviors: ["loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

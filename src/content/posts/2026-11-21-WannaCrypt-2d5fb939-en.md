@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: WannaCrypt (PE · exe · 2d5fb939)"
 published: 2026-11-21
 draft: false
 description: "Malicious (high confidence): WannaCrypt · ransomware/dropper · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["WannaCrypt", "ransomware", "dropper", "PE"]
+tags: ["WannaCry","ransomware","dropper","PE"]
+family: "WannaCry"
+behaviors: ["ransomware","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-WannaCrypt-2d5fb939"

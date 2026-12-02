@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Go-based modular backdoor (Aliyun OSS dead-drop
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Go-based modular backdoor (Aliyun OSS dead-drop loader) · backdoor/loader/implant · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Go-based modular", "backdoor", "loader", "implant", "PE"]
+tags: ["Go-based modular","backdoor","loader","implant","PE"]
+family: "Go-based modular"
+behaviors: ["backdoor","loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-Go-based-modular-backdoor-Aliyun-OSS-dead-drop-loader-2264e695"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: HTA PowerShell downloader (unattributed) (other
 published: 2026-11-18
 draft: false
 description: "Malicious (low confidence): HTA PowerShell downloader (unattributed) · downloader/loader · difficulty medium · pure static analysis"
-tags: ["HTA", "downloader", "loader", "Script"]
+tags: ["HTA","downloader","loader","Script"]
+behaviors: ["downloader","loader"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-18-HTA-PowerShell-downloader-unattributed-76d4367b"

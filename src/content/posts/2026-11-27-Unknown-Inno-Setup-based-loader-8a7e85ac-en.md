@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unknown (Inno Setup-based loader) (PE · exe ·
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: low): Unknown (Inno Setup-based loader) · dropper/loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["dropper", "loader", "PE"]
+tags: ["dropper","loader","PE"]
+behaviors: ["dropper","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-Unknown-Inno-Setup-based-loader-8a7e85ac"

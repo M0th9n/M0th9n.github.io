@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Aokigahara (PE · exe · 01ad296c)"
 published: 2026-11-07
 draft: false
 description: "Malicious (medium confidence): Aokigahara · stealer/loader · difficulty medium · Dynamic sandbox analysis + static decompilation"
-tags: ["Aokigahara", "stealer", "loader", "PE"]
+tags: ["Aokigahara","stealer","loader","PE"]
+family: "Aokigahara"
+behaviors: ["stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-Aokigahara-01ad296c"

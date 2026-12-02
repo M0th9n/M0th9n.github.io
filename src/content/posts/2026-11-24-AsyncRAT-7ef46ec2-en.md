@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: AsyncRAT (PE · exe · 7ef46ec2)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: high): AsyncRAT · rat · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["AsyncRAT", "rat", "PE"]
+tags: ["AsyncRAT","rat","PE"]
+family: "AsyncRAT"
+behaviors: ["rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-AsyncRAT-7ef46ec2"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: WSF PowerShell Downloader (other · wsf · d891
 published: 2026-11-28
 draft: false
 description: "Malicious (medium confidence): WSF PowerShell Downloader · downloader/dropper · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["WSF", "downloader", "dropper", "Script"]
+tags: ["WSF","downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["WSF","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic analysis of script host + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-WSF-PowerShell-Downloader-d8911e00"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Softonic Bundler (PE · exe · d1ea1ce5)"
 published: 2026-10-30
 draft: false
 description: "Grey/PUA (high confidence): Softonic Bundler · pua_bundler/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Softonic", "pua", "downloader", "PE"]
+tags: ["Softonic","pua","downloader","PE"]
+family: "Softonic"
+behaviors: ["pua","downloader"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-Softonic-Bundler-d1ea1ce5"

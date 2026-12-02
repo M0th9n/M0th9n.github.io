@@ -3,7 +3,14 @@ title: "恶意样本分析：Mirai（ELF · elf · 9c4ddcfb）"
 published: 2026-11-05
 draft: false
 description: "恶意（置信度高）：Mirai · botnet/backdoor · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Mirai", "botnet", "backdoor", "ELF"]
+tags: ["Mirai","botnet","backdoor","ELF"]
+listTitle: "Mirai · 9c4ddcfb"
+family: "Mirai"
+behaviors: ["botnet","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

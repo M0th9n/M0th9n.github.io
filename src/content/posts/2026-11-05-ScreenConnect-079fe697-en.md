@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ScreenConnect (PE · exe · 079fe697)"
 published: 2026-11-05
 draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/backdoor · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["ScreenConnect", "rat", "backdoor", "PE"]
+tags: ["ScreenConnect","rat","backdoor","PE"]
+family: "ScreenConnect"
+behaviors: ["rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-05-ScreenConnect-079fe697"

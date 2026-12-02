@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Go SSH/PAM Mining Botnet (systemd-worker) (ELF 
 published: 2026-11-15
 draft: false
 description: "Malicious (medium confidence): Go SSH/PAM mining botnet (systemd-worker) · botnet/miner/backdoor · difficulty hard · purely static analysis"
-tags: ["语言 SSH", "botnet", "miner", "backdoor", "ELF"]
+tags: ["Go SSH/PAM（未归因）","botnet","miner","backdoor","ELF"]
+behaviors: ["botnet","miner","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Purely static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-15-Go-语言-SSH-PAM-挖矿僵尸网络-systemd-worker-11707e39"

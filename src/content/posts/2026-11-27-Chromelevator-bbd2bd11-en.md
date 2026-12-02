@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Chromelevator (PE · exe · bbd2bd11)"
 published: 2026-11-27
 draft: false
 description: "Malicious (high confidence): Chromelevator · stealer/injector · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Chromelevator", "stealer", "injector", "PE"]
+tags: ["Chromelevator","stealer","injector","PE"]
+family: "Chromelevator"
+behaviors: ["stealer","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-Chromelevator-bbd2bd11"

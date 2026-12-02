@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Menace Hub (PE · exe · 6fe7a4ec)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): Menace Hub · stealer/rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Menace Hub", "stealer", "rat", "backdoor", "PE"]
+tags: ["Menace Hub","stealer","rat","backdoor","PE"]
+family: "Menace Hub"
+behaviors: ["stealer","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-25-Menace-Hub-6fe7a4ec"

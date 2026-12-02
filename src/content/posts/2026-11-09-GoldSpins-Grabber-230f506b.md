@@ -3,7 +3,13 @@ title: "恶意样本分析：GoldSpins Grabber（PE · exe · 230f506b）"
 published: 2026-11-09
 draft: false
 description: "恶意（置信度低）：GoldSpins Grabber · stealer/injector · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["GoldSpins Grabber", "stealer", "injector", "PE"]
+tags: ["GoldSpins Grabber","stealer","injector","PE"]
+family: "GoldSpins Grabber"
+behaviors: ["stealer","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

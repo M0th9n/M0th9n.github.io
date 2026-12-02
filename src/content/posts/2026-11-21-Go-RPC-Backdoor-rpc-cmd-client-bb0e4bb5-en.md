@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Go RPC Backdoor (rpc/cmd/client) (PE · exe · 
 published: 2026-11-21
 draft: false
 description: "Malicious (medium confidence): Go RPC Backdoor (rpc/cmd/client) · backdoor/rat · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["RPC", "backdoor", "rat", "PE"]
+tags: ["RPC","backdoor","rat","PE"]
+family: "RPC"
+behaviors: ["backdoor","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-Go-RPC-Backdoor-rpc-cmd-client-bb0e4bb5"

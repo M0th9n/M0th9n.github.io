@@ -3,7 +3,14 @@ title: "恶意样本分析：Meterpreter（PE · exe · c9b5a0f9）"
 published: 2026-11-06
 draft: false
 description: "恶意（置信度高）：Meterpreter · loader/rat · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Meterpreter", "loader", "rat", "PE"]
+tags: ["Meterpreter","loader","rat","PE"]
+listTitle: "Meterpreter · c9b5a0f9"
+family: "Meterpreter"
+behaviors: ["loader","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

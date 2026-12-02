@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed WSF PowerShell Downloader (other �
 published: 2026-11-02
 draft: false
 description: "Malicious (low confidence): Unattributed WSF PowerShell Downloader · downloader/loader/dropper · difficulty easy · static analysis only"
-tags: ["downloader", "loader", "dropper", "Script"]
+tags: ["downloader","loader","dropper","Script"]
+behaviors: ["downloader","loader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-02-Unattributed-WSF-PowerShell-Downloader-2d792a60"

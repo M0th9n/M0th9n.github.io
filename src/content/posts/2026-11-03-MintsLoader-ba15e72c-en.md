@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: MintsLoader (PE · exe · ba15e72c)"
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): MintsLoader · downloader/loader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Mints", "downloader", "loader", "PE"]
+tags: ["MintsLoader","downloader","loader","PE"]
+family: "MintsLoader"
+behaviors: ["downloader","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-03-MintsLoader-ba15e72c"

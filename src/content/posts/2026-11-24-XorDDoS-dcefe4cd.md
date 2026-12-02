@@ -3,7 +3,14 @@ title: "恶意样本分析：XorDDoS（ELF · elf · dcefe4cd）"
 published: 2026-11-24
 draft: false
 description: "恶意（置信度低）：XorDDoS · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["XorDDoS", "loader", "downloader", "ELF"]
+tags: ["XorDDoS","loader","downloader","ELF"]
+listTitle: "XorDDoS · dcefe4cd"
+family: "XorDDoS"
+behaviors: ["loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

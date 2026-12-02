@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed Themida-packed .NET loader (PE · 
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: low): Unattributed Themida-packed .NET loader · loader/implant · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "implant", "PE"]
+tags: ["loader","implant","PE"]
+behaviors: ["loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-Unattributed-Themida-packed-.NET-loader-32eac20d"

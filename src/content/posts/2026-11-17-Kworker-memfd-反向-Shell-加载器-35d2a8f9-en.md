@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Kworker memfd reverse shell loader (ELF · elf 
 published: 2026-11-17
 draft: false
 description: "Malicious (confidence low): Kworker memfd reverse shell loader · backdoor/downloader/loader · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["Kworker memfd", "backdoor", "downloader", "loader", "ELF"]
+tags: ["Kworker memfd","backdoor","downloader","loader","ELF"]
+family: "Kworker memfd"
+behaviors: ["backdoor","downloader","loader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-Kworker-memfd-反向-Shell-加载器-35d2a8f9"

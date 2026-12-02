@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: VRM Stealer (other · msi · d54ce2d7)"
 published: 2026-11-29
 draft: false
 description: "Malicious (medium confidence): VRM Stealer · stealer/loader/injector · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["VRM", "stealer", "loader", "injector", "MSI"]
+tags: ["VRM","stealer","loader","injector","MSI"]
+family: "VRM"
+behaviors: ["stealer","loader","injector"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Installer dynamic analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-VRM-Stealer-d54ce2d7"

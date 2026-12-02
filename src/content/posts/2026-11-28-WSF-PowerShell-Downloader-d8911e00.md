@@ -3,7 +3,13 @@ title: "恶意样本分析：WSF PowerShell Downloader（other · wsf · d8911e0
 published: 2026-11-28
 draft: false
 description: "恶意（置信度中）：WSF PowerShell Downloader · downloader/dropper · 难度 easy · 动态沙箱 + 静态反编译"
-tags: ["WSF", "downloader", "dropper", "Script"]
+tags: ["WSF","downloader","dropper","Script"]
+listTitle: "WSF PowerShell Downloader · d8911e00"
+behaviors: ["downloader","dropper"]
+formats: ["WSF","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "脚本宿主动态分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

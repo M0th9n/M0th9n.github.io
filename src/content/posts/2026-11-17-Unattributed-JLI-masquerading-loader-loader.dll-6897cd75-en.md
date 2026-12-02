@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed JLI-masquerading loader (loader.dl
 published: 2026-11-17
 draft: false
 description: "Malicious (low confidence): Unattributed JLI-masquerading loader (loader.dll) · loader/implant · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["loader", "implant", "PE"]
+tags: ["loader","implant","PE"]
+behaviors: ["loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-Unattributed-JLI-masquerading-loader-loader.dll-6897cd75"

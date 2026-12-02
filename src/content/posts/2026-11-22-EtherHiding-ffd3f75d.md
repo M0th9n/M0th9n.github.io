@@ -3,7 +3,13 @@ title: "恶意样本分析：EtherHiding（other · msi · ffd3f75d）"
 published: 2026-11-22
 draft: false
 description: "恶意（置信度中）：EtherHiding · loader/backdoor/implant · 难度 medium · 纯静态分析"
-tags: ["EtherHiding", "loader", "backdoor", "implant", "MSI"]
+tags: ["EtherHiding","loader","backdoor","implant","MSI"]
+family: "EtherHiding"
+behaviors: ["loader","backdoor","implant"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: PylangGhost (candidate) (PE · exe · 9aa37877)
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): PylangGhost (candidate) · loader/downloader/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["PylangGhost", "loader", "downloader", "implant", "PE"]
+tags: ["PylangGhost","loader","downloader","implant","PE"]
+behaviors: ["loader","downloader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-03-PylangGhost-候选-9aa37877"

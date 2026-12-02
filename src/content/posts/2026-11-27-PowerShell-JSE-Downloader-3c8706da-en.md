@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: PowerShell JSE Downloader (other · jse · 3c87
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: low): PowerShell JSE Downloader · downloader/dropper · difficulty easy · pure static analysis"
-tags: ["JSE", "downloader", "dropper"]
+tags: ["JSE","downloader","dropper"]
+behaviors: ["downloader","dropper"]
+formats: ["JSE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-PowerShell-JSE-Downloader-3c8706da"

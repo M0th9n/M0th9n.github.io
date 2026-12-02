@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Lumma Stealer (candidate) (PE · exe · 875f4f7
 published: 2026-11-19
 draft: false
 description: "Malicious (low confidence): Lumma Stealer (candidate) · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Lumma", "stealer", "loader", "PE"]
+tags: ["Lumma","stealer","loader","PE"]
+behaviors: ["stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-19-Lumma-Stealer-candidate-875f4f70"

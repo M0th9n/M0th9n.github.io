@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: JLI DLL Loader (unattributed) (PE · exe · 05b
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): JLI DLL Loader (unattributed) · loader · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["JLI", "loader", "PE"]
+tags: ["JLI","loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-JLI-DLL-Loader-unattributed-05bc075d"

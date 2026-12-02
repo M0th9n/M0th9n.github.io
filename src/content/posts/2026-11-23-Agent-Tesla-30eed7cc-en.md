@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Agent Tesla (PE · exe · 30eed7cc)"
 published: 2026-11-23
 draft: false
 description: "Malicious (confidence medium): Agent Tesla · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Agent Tesla", "stealer", "loader", "PE"]
+tags: ["Agent Tesla","stealer","loader","PE"]
+family: "Agent Tesla"
+behaviors: ["stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-Agent-Tesla-30eed7cc"

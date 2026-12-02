@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Prometei (ELF · elf · aa39b28a)"
 published: 2026-10-30
 draft: false
 description: "Malicious (high confidence): Prometei · botnet/downloader/backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Prometei", "botnet", "downloader", "backdoor", "ELF"]
+tags: ["Prometei","botnet","downloader","backdoor","ELF"]
+family: "Prometei"
+behaviors: ["botnet","downloader","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-Prometei-aa39b28a"

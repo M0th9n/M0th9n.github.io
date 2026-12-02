@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: WannaCry (PE · exe · bfe9197d)"
 published: 2026-11-28
 draft: false
 description: "Malicious (high confidence): WannaCry · ransomware/dropper/botnet · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["WannaCry", "ransomware", "dropper", "botnet", "PE"]
+tags: ["WannaCry","ransomware","dropper","botnet","PE"]
+family: "WannaCry"
+behaviors: ["ransomware","dropper","botnet"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-WannaCry-bfe9197d"

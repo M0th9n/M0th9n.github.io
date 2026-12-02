@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed HTTP stage-1 shellcode loader (PE 
 published: 2026-11-30
 draft: false
 description: "Malicious (low confidence): Unattributed HTTP stage-1 shellcode loader · downloader/loader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["downloader", "loader", "PE"]
+tags: ["downloader","loader","PE"]
+behaviors: ["downloader","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-30-Unattributed-HTTP-stage-1-shellcode-loader-bc95c48a"

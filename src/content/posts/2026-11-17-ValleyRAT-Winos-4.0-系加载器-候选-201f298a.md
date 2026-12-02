@@ -3,7 +3,12 @@ title: "恶意样本分析：ValleyRAT/Winos 4.0 系加载器 — 候选（PE ·
 published: 2026-11-17
 draft: false
 description: "恶意（置信度中）：ValleyRAT/Winos 4.0 系加载器（候选） · loader/downloader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["ValleyRAT", "loader", "downloader", "PE"]
+tags: ["ValleyRAT","loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

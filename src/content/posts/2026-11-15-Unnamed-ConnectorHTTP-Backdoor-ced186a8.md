@@ -3,7 +3,13 @@ title: "恶意样本分析：Unnamed ConnectorHTTP Backdoor（PE · exe · ced18
 published: 2026-11-15
 draft: false
 description: "恶意（置信度低）：Unnamed ConnectorHTTP Backdoor · backdoor/rat · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Unnamed ConnectorHTTP", "backdoor", "rat", "PE"]
+tags: ["Unnamed ConnectorHTTP","backdoor","rat","PE"]
+family: "Unnamed ConnectorHTTP"
+behaviors: ["backdoor","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed (RuntimeBroker-masquerading obfusc
 published: 2026-12-01
 draft: false
 description: "Malicious (low confidence): Unattributed (RuntimeBroker-masquerading obfuscated loader) · loader/downloader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-未归属-RuntimeBroker-伪装的混淆型加载器-fe1d534c"

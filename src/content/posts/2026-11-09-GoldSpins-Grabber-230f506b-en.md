@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: GoldSpins Grabber (PE · exe · 230f506b)"
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): GoldSpins Grabber · stealer/injector · difficulty medium · Dynamic sandbox + static decompilation"
-tags: ["GoldSpins Grabber", "stealer", "injector", "PE"]
+tags: ["GoldSpins Grabber","stealer","injector","PE"]
+family: "GoldSpins Grabber"
+behaviors: ["stealer","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-GoldSpins-Grabber-230f506b"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Rust LoadPE Dropper (pe_stub) (PE · exe · 219
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: low): Rust LoadPE Dropper (pe_stub) · loader/dropper/injector · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["LoadPE", "loader", "dropper", "injector", "PE"]
+tags: ["LoadPE","loader","dropper","injector","PE"]
+family: "LoadPE"
+behaviors: ["loader","dropper","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-25-Rust-LoadPE-Dropper-pe_stub-219c4881"

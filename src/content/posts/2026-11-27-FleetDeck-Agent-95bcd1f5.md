@@ -3,7 +3,14 @@ title: "恶意样本分析：FleetDeck Agent（PE · exe · 95bcd1f5）"
 published: 2026-11-27
 draft: false
 description: "灰色/PUA（置信度高）：FleetDeck Agent · rat/implant · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["FleetDeck", "rat", "implant", "PE"]
+tags: ["FleetDeck","rat","implant","PE"]
+listTitle: "FleetDeck Agent · 95bcd1f5"
+family: "FleetDeck"
+behaviors: ["rat","implant"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

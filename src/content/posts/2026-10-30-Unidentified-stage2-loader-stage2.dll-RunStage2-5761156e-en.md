@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unidentified stage2 loader (stage2.dll/RunStage
 published: 2026-10-30
 draft: false
 description: "Malicious (low confidence): Unidentified stage2 loader (stage2.dll/RunStage2) · loader/dropper/injector · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["loader", "dropper", "injector", "PE"]
+tags: ["loader","dropper","injector","PE"]
+behaviors: ["loader","dropper","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-Unidentified-stage2-loader-stage2.dll-RunStage2-5761156e"

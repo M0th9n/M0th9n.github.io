@@ -3,7 +3,13 @@ title: "恶意样本分析：EtherHiding RAT（PE · exe · 55996cc7）"
 published: 2026-11-14
 draft: false
 description: "恶意（置信度中）：EtherHiding RAT · dropper/backdoor · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["EtherHiding", "dropper", "backdoor", "PE"]
+tags: ["EtherHiding","dropper","backdoor","PE"]
+family: "EtherHiding"
+behaviors: ["dropper","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

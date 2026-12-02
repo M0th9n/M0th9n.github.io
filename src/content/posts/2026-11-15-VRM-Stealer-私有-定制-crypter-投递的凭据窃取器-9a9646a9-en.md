@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: VRM Stealer (Credential Stealer Delivered by Pr
 published: 2026-11-15
 draft: false
 description: "Malicious (medium confidence): VRM Stealer (credential stealer delivered by a private/custom crypter) · stealer · difficulty hard · static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["VRM", "stealer", "PE"]
+tags: ["VRM","stealer","PE"]
+family: "VRM"
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-15-VRM-Stealer-私有-定制-crypter-投递的凭据窃取器-9a9646a9"

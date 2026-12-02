@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed stage2 loader — stage2.dll/RunStage2
 published: 2026-10-30
 draft: false
 description: "恶意（置信度低）：Unidentified stage2 loader (stage2.dll/RunStage2) · loader/dropper/injector · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["loader", "dropper", "injector", "PE"]
+tags: ["loader","dropper","injector","PE"]
+behaviors: ["loader","dropper","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

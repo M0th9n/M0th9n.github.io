@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Mirai (SwaG variant) (ELF · elf · 76de7419)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: medium): Mirai (SwaG variant) · botnet/downloader/backdoor · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Mirai", "botnet", "downloader", "backdoor", "ELF"]
+tags: ["Mirai","botnet","downloader","backdoor","ELF"]
+family: "Mirai"
+behaviors: ["botnet","downloader","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-Mirai-SwaG-variant-76de7419"

@@ -3,7 +3,13 @@ title: "恶意样本分析：MessageSender（PE · exe · d0819a2f）"
 published: 2026-11-30
 draft: false
 description: "恶意（置信度低）：MessageSender · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["MessageSender", "loader", "downloader", "PE"]
+tags: ["MessageSender","loader","downloader","PE"]
+family: "MessageSender"
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

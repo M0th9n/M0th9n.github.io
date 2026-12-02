@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed shellcode stager (PE · exe · dff
 published: 2026-11-26
 draft: false
 description: "Malicious (low confidence): Unattributed shellcode stager · downloader/loader · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["downloader", "loader", "PE"]
+tags: ["downloader","loader","PE"]
+behaviors: ["downloader","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-26-Unattributed-shellcode-stager-dffa6d46"

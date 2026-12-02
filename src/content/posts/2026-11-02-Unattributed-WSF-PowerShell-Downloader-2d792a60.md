@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed WSF PowerShell Downloader（other · w
 published: 2026-11-02
 draft: false
 description: "恶意（置信度低）：Unattributed WSF PowerShell Downloader · downloader/loader/dropper · 难度 easy · 纯静态分析"
-tags: ["downloader", "loader", "dropper", "Script", "WSF"]
+tags: ["downloader","loader","dropper","Script","WSF"]
+behaviors: ["downloader","loader","dropper"]
+formats: ["Script","WSF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "恶意样本分析：HTA PowerShell Downloader（other · hta · 7006f1d
 published: 2026-11-19
 draft: false
 description: "恶意（置信度低）：HTA PowerShell Downloader · downloader/dropper · 难度 easy · 纯静态分析"
-tags: ["HTA", "downloader", "dropper", "Script"]
+tags: ["HTA","downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

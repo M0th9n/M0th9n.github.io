@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed macOS ClickFix stager (other · zs
 published: 2026-11-29
 draft: false
 description: "Malicious (low confidence): Unattributed macOS ClickFix stager · downloader/dropper · difficulty medium · static-only analysis"
-tags: ["downloader", "dropper", "Script"]
+tags: ["downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static-only analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-Unattributed-macOS-ClickFix-stager-848c85bb"

@@ -3,7 +3,13 @@ title: "恶意样本分析：ScreenConnect ClickOnce Loader — ConnectWise Cont
 published: 2026-11-02
 draft: false
 description: "恶意（置信度中）：ScreenConnect ClickOnce Loader（ConnectWise Control ClickOnceRunner 双签名滥用） · loader/downloader/rat · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["ScreenConnect", "loader", "downloader", "rat", "PE"]
+tags: ["ScreenConnect","loader","downloader","rat","PE"]
+family: "ScreenConnect"
+behaviors: ["loader","downloader","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

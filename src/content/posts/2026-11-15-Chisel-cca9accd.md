@@ -3,7 +3,14 @@ title: "恶意样本分析：Chisel（ELF · elf · cca9accd）"
 published: 2026-11-15
 draft: false
 description: "灰色/PUA（置信度高）：Chisel · backdoor · 难度 easy · 静态反编译（动态执行未取得运行时行为）"
-tags: ["Chisel", "backdoor", "ELF"]
+tags: ["Chisel","backdoor","ELF"]
+listTitle: "Chisel · cca9accd"
+family: "Chisel"
+behaviors: ["backdoor"]
+formats: ["ELF"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

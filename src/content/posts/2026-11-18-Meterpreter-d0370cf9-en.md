@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Meterpreter (PE · exe · d0370cf9)"
 published: 2026-11-18
 draft: false
 description: "Malicious (medium confidence): Meterpreter · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Meterpreter", "loader", "downloader", "PE"]
+tags: ["Meterpreter","loader","downloader","PE"]
+family: "Meterpreter"
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-18-Meterpreter-d0370cf9"

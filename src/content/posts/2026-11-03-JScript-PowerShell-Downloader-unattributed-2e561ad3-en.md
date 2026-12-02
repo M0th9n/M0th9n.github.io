@@ -3,7 +3,11 @@ title: "Malware Sample Analysis: JScript/PowerShell Downloader (unattributed) (o
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): JScript/PowerShell Downloader (unattributed) · downloader/dropper · difficulty easy · static analysis only"
-tags: ["downloader", "dropper"]
+tags: ["downloader","dropper"]
+behaviors: ["downloader","dropper"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-03-JScript-PowerShell-Downloader-unattributed-2e561ad3"

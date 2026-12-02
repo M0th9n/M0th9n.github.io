@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified Go-based Linux tunnel/backdoor (cu
 published: 2026-11-01
 draft: false
 description: "Malicious (low confidence): Unclassified Go-based Linux tunnel/backdoor (custom bridge implant) · backdoor/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["backdoor", "implant", "ELF"]
+tags: ["backdoor","implant","ELF"]
+behaviors: ["backdoor","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-01-Unclassified-Go-based-Linux-tunnel-backdoor-custom-bridge-implant-17485b17"

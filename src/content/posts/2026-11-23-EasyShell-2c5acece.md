@@ -3,7 +3,14 @@ title: "恶意样本分析：EasyShell（ELF · elf · 2c5acece）"
 published: 2026-11-23
 draft: false
 description: "恶意（置信度高）：EasyShell · rat/backdoor/implant · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["EasyShell", "rat", "backdoor", "implant", "ELF"]
+tags: ["EasyShell","rat","backdoor","implant","ELF"]
+listTitle: "EasyShell · 2c5acece"
+family: "EasyShell"
+behaviors: ["rat","backdoor","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "恶意样本分析：Telegram Filecryptor — unnamed/custom builder（P
 published: 2026-11-11
 draft: false
 description: "恶意（置信度中）：Telegram Filecryptor (unnamed/custom builder) · ransomware/stealer · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Telegram Filecryptor", "ransomware", "stealer", "PE"]
+tags: ["Telegram Filecryptor","ransomware","stealer","PE"]
+family: "Telegram Filecryptor"
+behaviors: ["ransomware","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

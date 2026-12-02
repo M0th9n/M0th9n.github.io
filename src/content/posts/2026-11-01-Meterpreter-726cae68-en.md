@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Meterpreter (ELF · elf · 726cae68)"
 published: 2026-11-01
 draft: false
 description: "Malicious (medium confidence): Meterpreter · backdoor/loader/downloader · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["Meterpreter", "backdoor", "loader", "downloader", "ELF"]
+tags: ["Meterpreter","backdoor","loader","downloader","ELF"]
+family: "Meterpreter"
+behaviors: ["backdoor","loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-01-Meterpreter-726cae68"

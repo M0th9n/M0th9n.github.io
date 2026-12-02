@@ -3,7 +3,13 @@ title: "恶意样本分析：KiraServices（ELF · elf · 5fbab60d）"
 published: 2026-11-26
 draft: false
 description: "恶意（置信度中）：KiraServices · botnet/backdoor · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["KiraServices", "botnet", "backdoor", "ELF"]
+tags: ["KiraServices","botnet","backdoor","ELF"]
+family: "KiraServices"
+behaviors: ["botnet","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

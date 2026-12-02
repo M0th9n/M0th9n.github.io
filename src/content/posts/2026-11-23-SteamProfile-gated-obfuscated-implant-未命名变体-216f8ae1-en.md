@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: SteamProfile-gated obfuscated implant (unnamed 
 published: 2026-11-23
 draft: false
 description: "Malicious (low confidence): SteamProfile-gated obfuscated implant (unnamed variant) · backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["backdoor", "PE"]
+tags: ["backdoor","PE"]
+behaviors: ["backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-SteamProfile-gated-obfuscated-implant-未命名变体-216f8ae1"

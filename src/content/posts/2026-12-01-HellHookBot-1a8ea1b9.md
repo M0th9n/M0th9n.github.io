@@ -3,7 +3,13 @@ title: "恶意样本分析：HellHookBot（PE · exe · 1a8ea1b9）"
 published: 2026-12-01
 draft: false
 description: "恶意（置信度中）：HellHookBot · dropper/rat/stealer · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["HellHookBot", "dropper", "rat", "stealer", "PE"]
+tags: ["HellHookBot","dropper","rat","stealer","PE"]
+family: "HellHookBot"
+behaviors: ["dropper","rat","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

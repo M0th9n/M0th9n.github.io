@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed HTTP stage-1 shellcode loader（PE · 
 published: 2026-11-30
 draft: false
 description: "恶意（置信度低）：Unattributed HTTP stage-1 shellcode loader · downloader/loader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["downloader", "loader", "PE"]
+tags: ["downloader","loader","PE"]
+behaviors: ["downloader","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

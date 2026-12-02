@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: RawBeacon loader (goopdate.dll disguise) (PE ·
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): RawBeacon loader (goopdate.dll disguise) · loader/dropper · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["RawBeacon 装载器", "loader", "dropper", "PE"]
+tags: ["RawBeacon","loader","dropper","PE"]
+family: "RawBeacon"
+behaviors: ["loader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-RawBeacon-装载器-goopdate.dll-伪装-0c3afb30"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ClipBanker (PE · exe · fb09d0e5)"
 published: 2026-11-11
 draft: false
 description: "Malicious (medium confidence): ClipBanker · stealer/injector/backdoor · difficulty hard · static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["ClipBanker", "stealer", "injector", "backdoor", "PE"]
+tags: ["ClipBanker","stealer","injector","backdoor","PE"]
+family: "ClipBanker"
+behaviors: ["stealer","injector","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-11-ClipBanker-fb09d0e5"

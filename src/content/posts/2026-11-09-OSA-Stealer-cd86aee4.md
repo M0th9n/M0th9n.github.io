@@ -3,7 +3,13 @@ title: "恶意样本分析：OSA Stealer（other · zsh · cd86aee4）"
 published: 2026-11-09
 draft: false
 description: "恶意（置信度中）：OSA Stealer · stealer/downloader/implant · 难度 easy · 纯静态分析"
-tags: ["OSA", "stealer", "downloader", "implant", "Script"]
+tags: ["OSA","stealer","downloader","implant","Script"]
+family: "OSA"
+behaviors: ["stealer","downloader","implant"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

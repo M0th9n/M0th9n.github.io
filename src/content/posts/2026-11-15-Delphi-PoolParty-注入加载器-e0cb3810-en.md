@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Delphi PoolParty Injector Loader (PE · exe · 
 published: 2026-11-15
 draft: false
 description: "Malicious (low confidence): Delphi PoolParty injector loader · loader/injector/pua_bundler · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Delphi PoolParty", "loader", "injector", "pua", "PE"]
+tags: ["Delphi PoolParty","loader","injector","pua","PE"]
+family: "Delphi PoolParty"
+behaviors: ["loader","injector","pua"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-15-Delphi-PoolParty-注入加载器-e0cb3810"

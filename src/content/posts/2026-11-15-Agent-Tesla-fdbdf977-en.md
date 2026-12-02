@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Agent Tesla (other · vbe · fdbdf977)"
 published: 2026-11-15
 draft: false
 description: "Malicious (high confidence): Agent Tesla · stealer/injector/loader · difficulty medium · purely static analysis"
-tags: ["Agent Tesla", "stealer", "injector", "loader"]
+tags: ["Agent Tesla","stealer","injector","loader"]
+family: "Agent Tesla"
+behaviors: ["stealer","injector","loader"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Purely static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-15-Agent-Tesla-fdbdf977"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Phantom Stealer (PE · exe · 9e1621bd)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: high): Phantom Stealer · stealer/spyware · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Phantom", "stealer", "spyware", "PE"]
+tags: ["Phantom","stealer","spyware","PE"]
+family: "Phantom"
+behaviors: ["stealer","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-Phantom-Stealer-9e1621bd"

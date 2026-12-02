@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: NSIS-based loader (unattributed) (PE · exe · 
 published: 2026-11-02
 draft: false
 description: "Malicious (low confidence): NSIS-based loader (unattributed) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-02-NSIS-based-loader-unattributed-ec2ea177"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: XorDDoS (ELF · elf · dcefe4cd)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: low): XorDDoS · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["XorDDoS", "loader", "downloader", "ELF"]
+tags: ["XorDDoS","loader","downloader","ELF"]
+family: "XorDDoS"
+behaviors: ["loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-XorDDoS-dcefe4cd"

@@ -3,7 +3,14 @@ title: "恶意样本分析：VRM Stealer（other · msi · d54ce2d7）"
 published: 2026-11-29
 draft: false
 description: "恶意（置信度中）：VRM Stealer · stealer/loader/injector · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["VRM", "stealer", "loader", "injector", "MSI"]
+tags: ["VRM","stealer","loader","injector","MSI"]
+listTitle: "VRM Stealer · d54ce2d7"
+family: "VRM"
+behaviors: ["stealer","loader","injector"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "安装包动态分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "恶意样本分析：HTA/PowerShell .NET 反射加载器 — myfilebase/
 published: 2026-11-18
 draft: false
 description: "恶意（置信度低）：HTA/PowerShell .NET 反射加载器（myfilebase/IPFS 分发） · loader/downloader · 难度 easy · 纯静态分析"
-tags: ["HTA", "loader", "downloader", "Script"]
+tags: ["HTA","loader","downloader","Script"]
+behaviors: ["loader","downloader"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

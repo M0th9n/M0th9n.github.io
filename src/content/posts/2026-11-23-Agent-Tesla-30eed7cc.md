@@ -3,7 +3,14 @@ title: "恶意样本分析：Agent Tesla（PE · exe · 30eed7cc）"
 published: 2026-11-23
 draft: false
 description: "恶意（置信度中）：Agent Tesla · stealer/loader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Agent Tesla", "stealer", "loader", "PE"]
+tags: ["Agent Tesla","stealer","loader","PE"]
+listTitle: "Agent Tesla · 30eed7cc"
+family: "Agent Tesla"
+behaviors: ["stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Linux DHT-P2P botnet (B1txor20/Pink/Fodcha line
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): Linux DHT-P2P botnet (B1txor20/Pink/Fodcha lineage candidate) · botnet/backdoor · difficulty medium · emulation"
-tags: ["botnet", "backdoor", "ELF"]
+tags: ["botnet","backdoor","ELF"]
+behaviors: ["botnet","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "emulation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-28-linux-dht-botnet-06bbe6f0"

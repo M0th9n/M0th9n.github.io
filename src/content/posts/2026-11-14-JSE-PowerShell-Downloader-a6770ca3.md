@@ -3,7 +3,12 @@ title: "恶意样本分析：JSE PowerShell Downloader（other · jse · a6770ca
 published: 2026-11-14
 draft: false
 description: "恶意（置信度低）：JSE PowerShell Downloader · downloader/loader · 难度 easy · 纯静态分析"
-tags: ["JSE", "downloader", "loader"]
+tags: ["JSE","downloader","loader"]
+behaviors: ["downloader","loader"]
+formats: ["JSE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

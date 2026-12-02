@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: WSF PowerShell Downloader (other · wsf · df00
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): WSF PowerShell Downloader · downloader/dropper/loader · difficulty easy · static analysis only"
-tags: ["downloader", "dropper", "loader", "Script"]
+tags: ["downloader","dropper","loader","Script"]
+behaviors: ["downloader","dropper","loader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-29-wsf-downloader-df00d262"

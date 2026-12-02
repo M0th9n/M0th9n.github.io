@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: macOS AppleScript stealer loader (candidate) (o
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): macOS AppleScript stealer loader (candidate) · stealer/loader/downloader · difficulty easy · pure static analysis"
-tags: ["stealer", "loader", "downloader", "Script"]
+tags: ["stealer","loader","downloader","Script"]
+behaviors: ["stealer","loader","downloader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-29-macos-applescript-93e784fd"

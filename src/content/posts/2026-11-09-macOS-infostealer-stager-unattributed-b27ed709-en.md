@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: macOS infostealer stager (unattributed) (other 
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): macOS infostealer stager (unattributed) · loader/downloader · difficulty easy · Pure static analysis"
-tags: ["macOS infostealer", "loader", "downloader", "Script"]
+tags: ["macOS infostealer","loader","downloader","Script"]
+behaviors: ["loader","downloader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-macOS-infostealer-stager-unattributed-b27ed709"

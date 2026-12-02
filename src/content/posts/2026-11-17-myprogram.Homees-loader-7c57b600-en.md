@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: myprogram.Homees loader (other · hta · 7c57b6
 published: 2026-11-17
 draft: false
 description: "Malicious (low confidence): myprogram.Homees loader · downloader/loader · difficulty medium · pure static analysis"
-tags: ["downloader", "loader", "Script"]
+tags: ["downloader","loader","Script"]
+behaviors: ["downloader","loader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-myprogram.Homees-loader-7c57b600"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified .NET Loader (ConfuserEx-style prot
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): Unclassified .NET Loader (ConfuserEx-style protected) · loader/backdoor · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "backdoor", "PE"]
+tags: ["loader","backdoor","PE"]
+behaviors: ["loader","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-03-Unclassified-.NET-Loader-ConfuserEx-style-protected-468fda82"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ScreenConnect (ConnectWise Control) client drop
 published: 2026-10-29
 draft: false
 description: "Malicious (medium confidence): ScreenConnect (ConnectWise Control) client dropper · loader/downloader/rat · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["ScreenConnect", "loader", "downloader", "rat", "PE"]
+tags: ["ScreenConnect","loader","downloader","rat","PE"]
+family: "ScreenConnect"
+behaviors: ["loader","downloader","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-29-ScreenConnect-ConnectWise-Control-客户端投递器-32256065"

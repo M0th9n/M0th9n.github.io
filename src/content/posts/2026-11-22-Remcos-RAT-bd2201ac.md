@@ -3,7 +3,14 @@ title: "恶意样本分析：Remcos RAT（other · vbe · bd2201ac）"
 published: 2026-11-22
 draft: false
 description: "恶意（置信度高）：Remcos RAT · rat/backdoor/stealer · 难度 medium · 纯静态分析"
-tags: ["Remcos", "rat", "backdoor", "stealer", "Script"]
+tags: ["Remcos","rat","backdoor","stealer","Script"]
+listTitle: "Remcos RAT · bd2201ac"
+family: "Remcos"
+behaviors: ["rat","backdoor","stealer"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

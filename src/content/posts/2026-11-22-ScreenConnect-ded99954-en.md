@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ScreenConnect (other · msi · ded99954)"
 published: 2026-11-22
 draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/backdoor · medium difficulty · static analysis only"
-tags: ["ScreenConnect", "rat", "backdoor", "MSI"]
+tags: ["ScreenConnect","rat","backdoor","MSI"]
+family: "ScreenConnect"
+behaviors: ["rat","backdoor"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-ScreenConnect-ded99954"

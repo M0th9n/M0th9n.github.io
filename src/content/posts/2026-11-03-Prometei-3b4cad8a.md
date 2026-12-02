@@ -3,7 +3,14 @@ title: "恶意样本分析：Prometei（ELF · elf · 3b4cad8a）"
 published: 2026-11-03
 draft: false
 description: "恶意（置信度高）：Prometei · botnet/loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Prometei", "botnet", "loader", "downloader", "ELF"]
+tags: ["Prometei","botnet","loader","downloader","ELF"]
+listTitle: "Prometei · 3b4cad8a"
+family: "Prometei"
+behaviors: ["botnet","loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

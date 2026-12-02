@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: macOS two-stage shell loader (unattributed) (ot
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): macOS two-stage shell loader (unattributed) · loader/downloader/dropper · difficulty medium · Pure static analysis"
-tags: ["macOS two-stage", "loader", "downloader", "dropper", "Script"]
+tags: ["macOS two-stage","loader","downloader","dropper","Script"]
+behaviors: ["loader","downloader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-macOS-two-stage-shell-loader-unattributed-ef1c40e8"

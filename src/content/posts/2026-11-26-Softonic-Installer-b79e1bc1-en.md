@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Softonic Installer (PE · exe · b79e1bc1)"
 published: 2026-11-26
 draft: false
 description: "Gray/PUA (medium confidence): Softonic Installer · pua_bundler · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Softonic Installer", "pua", "PE"]
+tags: ["Softonic Installer","pua","PE"]
+family: "Softonic Installer"
+behaviors: ["pua"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-26-Softonic-Installer-b79e1bc1"

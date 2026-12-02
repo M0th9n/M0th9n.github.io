@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Mirai (ELF · elf · df75fb0a)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): Mirai · loader/dropper · medium difficulty · static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["Mirai", "loader", "dropper", "ELF"]
+tags: ["Mirai","loader","dropper","ELF"]
+family: "Mirai"
+behaviors: ["loader","dropper"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-Mirai-df75fb0a"

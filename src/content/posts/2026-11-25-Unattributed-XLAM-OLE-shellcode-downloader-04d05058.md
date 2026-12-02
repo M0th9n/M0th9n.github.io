@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed XLAM/OLE shellcode downloader（other 
 published: 2026-11-25
 draft: false
 description: "恶意（置信度低）：Unattributed XLAM/OLE shellcode downloader · downloader/loader · 难度 medium · 纯静态分析"
-tags: ["downloader", "loader", "XLAM"]
+tags: ["downloader","loader","XLAM"]
+behaviors: ["downloader","loader"]
+formats: ["XLAM"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

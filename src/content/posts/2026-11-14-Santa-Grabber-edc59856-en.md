@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Santa Grabber (PE · exe · edc59856)"
 published: 2026-11-14
 draft: false
 description: "Malicious (high confidence): Santa Grabber · stealer/downloader · difficulty hard · static decompilation (no runtime behavior obtained)"
-tags: ["Santa Grabber", "stealer", "downloader", "PE"]
+tags: ["Santa Grabber","stealer","downloader","PE"]
+family: "Santa Grabber"
+behaviors: ["stealer","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static decompilation (no runtime behavior obtained)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-14-Santa-Grabber-edc59856"

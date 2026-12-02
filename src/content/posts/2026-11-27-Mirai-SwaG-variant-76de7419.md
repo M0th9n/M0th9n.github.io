@@ -3,7 +3,13 @@ title: "恶意样本分析：Mirai — SwaG variant（ELF · elf · 76de7419）"
 published: 2026-11-27
 draft: false
 description: "恶意（置信度中）：Mirai (SwaG variant) · botnet/downloader/backdoor · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Mirai", "botnet", "downloader", "backdoor", "ELF"]
+tags: ["Mirai","botnet","downloader","backdoor","ELF"]
+family: "Mirai"
+behaviors: ["botnet","downloader","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

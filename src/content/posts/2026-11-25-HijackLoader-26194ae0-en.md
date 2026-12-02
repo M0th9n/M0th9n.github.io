@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: HijackLoader (PE · exe · 26194ae0)"
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: low): HijackLoader · loader/downloader/injector · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Hijack", "loader", "downloader", "injector", "PE"]
+tags: ["Hijack","loader","downloader","injector","PE"]
+family: "Hijack"
+behaviors: ["loader","downloader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-25-HijackLoader-26194ae0"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ChinaZ (ELF · elf · fd7cdd39)"
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): ChinaZ · downloader/dropper · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["ChinaZ", "downloader", "dropper", "ELF"]
+tags: ["ChinaZ","downloader","dropper","ELF"]
+family: "ChinaZ"
+behaviors: ["downloader","dropper"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-ChinaZ-fd7cdd39"

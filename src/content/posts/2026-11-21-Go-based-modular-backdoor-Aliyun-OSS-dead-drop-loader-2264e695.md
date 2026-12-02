@@ -3,7 +3,13 @@ title: "恶意样本分析：Go-based modular backdoor — Aliyun OSS dead-drop 
 published: 2026-11-21
 draft: false
 description: "恶意（置信度低）：Go-based modular backdoor (Aliyun OSS dead-drop loader) · backdoor/loader/implant · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Go-based modular", "backdoor", "loader", "implant", "PE"]
+tags: ["Go-based modular","backdoor","loader","implant","PE"]
+family: "Go-based modular"
+behaviors: ["backdoor","loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

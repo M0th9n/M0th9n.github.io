@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: XorDdos (ELF · elf · f8c2baa8)"
 published: 2026-11-08
 draft: false
 description: "Malicious (medium confidence): XorDdos · downloader/loader/backdoor · difficulty medium · Dynamic sandbox analysis + static decompilation"
-tags: ["XorDdos", "downloader", "loader", "backdoor", "ELF"]
+tags: ["XorDDoS","downloader","loader","backdoor","ELF"]
+family: "XorDDoS"
+behaviors: ["downloader","loader","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-08-XorDdos-f8c2baa8"

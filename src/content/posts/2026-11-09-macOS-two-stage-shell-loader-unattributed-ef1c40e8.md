@@ -3,7 +3,12 @@ title: "恶意样本分析：macOS two-stage shell loader — 未归因（other 
 published: 2026-11-09
 draft: false
 description: "恶意（置信度低）：macOS two-stage shell loader (unattributed) · loader/downloader/dropper · 难度 medium · 纯静态分析"
-tags: ["macOS two-stage", "loader", "downloader", "dropper", "Script"]
+tags: ["macOS two-stage","loader","downloader","dropper","Script"]
+behaviors: ["loader","downloader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

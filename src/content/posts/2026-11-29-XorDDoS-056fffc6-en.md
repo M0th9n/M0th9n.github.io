@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: XorDDoS (ELF · elf · 056fffc6)"
 published: 2026-11-29
 draft: false
 description: "Malicious (confidence medium): XorDDoS · dropper/loader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["XorDDoS", "dropper", "loader", "ELF"]
+tags: ["XorDDoS","dropper","loader","ELF"]
+family: "XorDDoS"
+behaviors: ["dropper","loader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-XorDDoS-056fffc6"

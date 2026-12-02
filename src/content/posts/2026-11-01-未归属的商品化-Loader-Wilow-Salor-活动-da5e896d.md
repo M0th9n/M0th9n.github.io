@@ -3,7 +3,12 @@ title: "恶意样本分析：未归属的商品化 Loader — Wilow/Salor 活动
 published: 2026-11-01
 draft: false
 description: "恶意（置信度低）：未归属的商品化 Loader（Wilow/Salor 活动） · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

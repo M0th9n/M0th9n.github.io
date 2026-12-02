@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: AutoIt IExpress Loader (PE · exe · 33655b25)"
 published: 2026-11-22
 draft: false
 description: "Malicious (low confidence): AutoIt IExpress Loader · loader/dropper · medium difficulty · dynamic sandbox + static decompilation"
-tags: ["AutoIt IExpress", "loader", "dropper", "PE"]
+tags: ["AutoIt IExpress","loader","dropper","PE"]
+family: "AutoIt IExpress"
+behaviors: ["loader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-AutoIt-IExpress-Loader-33655b25"

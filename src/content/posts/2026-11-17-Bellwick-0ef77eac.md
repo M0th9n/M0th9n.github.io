@@ -3,7 +3,13 @@ title: "恶意样本分析：Bellwick（PE · exe · 0ef77eac）"
 published: 2026-11-17
 draft: false
 description: "恶意（置信度低）：Bellwick · loader/downloader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Bellwick", "loader", "downloader", "PE"]
+tags: ["Bellwick","loader","downloader","PE"]
+family: "Bellwick"
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

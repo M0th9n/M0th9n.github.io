@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: RDPWrap (other · msi · 9899ffec)"
 published: 2026-11-09
 draft: false
 description: "Gray/PUA (high confidence): RDPWrap · backdoor · difficulty medium · Pure static analysis"
-tags: ["RDPWrap", "backdoor", "MSI"]
+tags: ["RDPWrap","backdoor","MSI"]
+family: "RDPWrap"
+behaviors: ["backdoor"]
+formats: ["MSI"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-RDPWrap-9899ffec"

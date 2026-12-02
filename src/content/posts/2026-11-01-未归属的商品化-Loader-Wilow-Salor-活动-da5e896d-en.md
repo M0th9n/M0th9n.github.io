@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed commodity loader (Wilow/Salor camp
 published: 2026-11-01
 draft: false
 description: "Malicious (low confidence): Unattributed commodity loader (Wilow/Salor campaign) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-01-未归属的商品化-Loader-Wilow-Salor-活动-da5e896d"

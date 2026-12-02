@@ -3,7 +3,13 @@ title: "恶意样本分析：Rust LoadPE Dropper — pe_stub（PE · exe · 219c
 published: 2026-11-25
 draft: false
 description: "恶意（置信度低）：Rust LoadPE Dropper (pe_stub) · loader/dropper/injector · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["LoadPE", "loader", "dropper", "injector", "PE"]
+tags: ["LoadPE","loader","dropper","injector","PE"]
+family: "LoadPE"
+behaviors: ["loader","dropper","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

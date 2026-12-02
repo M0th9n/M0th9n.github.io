@@ -4,6 +4,10 @@ published: 2026-11-07
 draft: false
 description: "良性（置信度高）：Microsoft Windows Biometric Enrollment Host · benign · 难度 easy · 动态沙箱 + 静态反编译"
 tags: ["PE"]
+formats: ["PE"]
+verdict: "良性"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

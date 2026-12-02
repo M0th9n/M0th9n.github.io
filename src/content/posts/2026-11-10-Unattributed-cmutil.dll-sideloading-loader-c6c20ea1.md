@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed cmutil.dll sideloading loader（PE · 
 published: 2026-11-10
 draft: false
 description: "恶意（置信度低）：Unattributed cmutil.dll sideloading loader · loader/injector/dropper · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["loader", "injector", "dropper", "PE"]
+tags: ["loader","injector","dropper","PE"]
+behaviors: ["loader","injector","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

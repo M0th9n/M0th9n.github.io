@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: FILED Loader (other · vbe · 78bb8d2b)"
 published: 2026-11-05
 draft: false
 description: "Malicious (medium confidence): FILED Loader · loader/injector · difficulty hard · static analysis only"
-tags: ["FILED", "loader", "injector"]
+tags: ["FILED","loader","injector"]
+family: "FILED"
+behaviors: ["loader","injector"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-05-FILED-Loader-78bb8d2b"

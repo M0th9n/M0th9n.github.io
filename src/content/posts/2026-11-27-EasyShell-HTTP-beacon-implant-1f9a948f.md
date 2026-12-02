@@ -3,7 +3,13 @@ title: "恶意样本分析：EasyShell HTTP beacon implant（ELF · elf · 1f9a9
 published: 2026-11-27
 draft: false
 description: "恶意（置信度中）：EasyShell HTTP beacon implant · backdoor/rat/implant · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["EasyShell", "backdoor", "rat", "implant", "ELF"]
+tags: ["EasyShell","backdoor","rat","implant","ELF"]
+family: "EasyShell"
+behaviors: ["backdoor","rat","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

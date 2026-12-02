@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed macOS downloader — paste-and-run / C
 published: 2026-10-28
 draft: false
 description: "恶意（置信度低）：Unknown macOS downloader (paste-and-run / ClickFix delivery) · loader/downloader · 难度 medium · 纯静态分析"
-tags: ["loader", "downloader", "Script"]
+tags: ["loader","downloader","Script"]
+behaviors: ["loader","downloader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

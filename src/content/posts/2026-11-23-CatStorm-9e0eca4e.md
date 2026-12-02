@@ -3,7 +3,14 @@ title: "恶意样本分析：CatStorm（ELF · elf · 9e0eca4e）"
 published: 2026-11-23
 draft: false
 description: "恶意（置信度中）：CatStorm · botnet/miner · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["CatStorm", "botnet", "miner", "ELF"]
+tags: ["CatStorm","botnet","miner","ELF"]
+listTitle: "CatStorm · 9e0eca4e"
+family: "CatStorm"
+behaviors: ["botnet","miner"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

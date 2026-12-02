@@ -3,7 +3,13 @@ title: "恶意样本分析：FILED Loader（other · vbe · 78bb8d2b）"
 published: 2026-11-05
 draft: false
 description: "恶意（置信度中）：FILED Loader · loader/injector · 难度 hard · 纯静态分析"
-tags: ["FILED", "loader", "injector", "Script"]
+tags: ["FILED","loader","injector","Script"]
+family: "FILED"
+behaviors: ["loader","injector"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

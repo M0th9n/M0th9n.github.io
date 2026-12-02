@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ScreenConnect (PE · exe · 88ba0868)"
 published: 2026-11-21
 draft: false
 description: "Malicious (high confidence): ScreenConnect · rat/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["ScreenConnect", "rat", "implant", "PE"]
+tags: ["ScreenConnect","rat","implant","PE"]
+family: "ScreenConnect"
+behaviors: ["rat","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-ScreenConnect-88ba0868"

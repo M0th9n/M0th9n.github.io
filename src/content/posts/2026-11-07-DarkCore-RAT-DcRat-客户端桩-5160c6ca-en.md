@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: DarkCore RAT (DcRat client stub) (PE · exe · 
 published: 2026-11-07
 draft: false
 description: "Malicious (medium confidence): DarkCore RAT (DcRat client stub) · rat/backdoor/injector · difficulty hard · Dynamic sandbox analysis + static decompilation"
-tags: ["DarkCore", "rat", "backdoor", "injector", "PE"]
+tags: ["DarkCore","rat","backdoor","injector","PE"]
+family: "DarkCore"
+behaviors: ["rat","backdoor","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-DarkCore-RAT-DcRat-客户端桩-5160c6ca"

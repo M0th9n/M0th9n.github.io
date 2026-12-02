@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: AnyDesk RAT (tech support scam deployment) (PE 
 published: 2026-11-25
 draft: false
 description: "Malicious (confidence: medium): AnyDesk RAT (tech support scam deployment) · rat/dropper · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["AnyDesk", "rat", "dropper", "PE"]
+tags: ["AnyDesk","rat","dropper","PE"]
+family: "AnyDesk"
+behaviors: ["rat","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-25-AnyDesk-RAT-tech-support-scam-deployment-20b0dfbd"

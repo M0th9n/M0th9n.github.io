@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: PineBorough Loader (PE · exe · 2075bc1b)"
 published: 2026-11-19
 draft: false
 description: "Malicious (low confidence): PineBorough Loader · loader/injector · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["PineBorough", "loader", "injector", "PE"]
+tags: ["PineBorough","loader","injector","PE"]
+family: "PineBorough"
+behaviors: ["loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-19-PineBorough-Loader-2075bc1b"

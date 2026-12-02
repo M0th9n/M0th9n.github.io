@@ -3,7 +3,13 @@ title: "恶意样本分析：Vietnam852 Loader（PE · exe · ab6d56fb）"
 published: 2026-11-21
 draft: false
 description: "恶意（置信度低）：Vietnam852 Loader · loader/downloader/botnet · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Vietnam852", "loader", "downloader", "botnet", "PE"]
+tags: ["Vietnam852","loader","downloader","botnet","PE"]
+family: "Vietnam852"
+behaviors: ["loader","downloader","botnet"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

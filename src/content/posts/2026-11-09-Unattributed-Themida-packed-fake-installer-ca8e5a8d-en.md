@@ -3,7 +3,11 @@ title: "Malware Sample Analysis: Unattributed Themida-packed fake installer (oth
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): Unattributed Themida-packed fake installer · dropper/loader · difficulty hard · Static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["dropper", "loader"]
+tags: ["dropper","loader"]
+behaviors: ["dropper","loader"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-Unattributed-Themida-packed-fake-installer-ca8e5a8d"

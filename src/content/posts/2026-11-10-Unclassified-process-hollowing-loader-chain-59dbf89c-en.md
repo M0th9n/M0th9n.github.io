@@ -3,7 +3,11 @@ title: "Malware Sample Analysis: Unclassified process-hollowing loader chain (ot
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): Unclassified process-hollowing loader chain · dropper/loader · difficulty medium · Static analysis only"
-tags: ["dropper", "loader"]
+tags: ["dropper","loader"]
+behaviors: ["dropper","loader"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-Unclassified-process-hollowing-loader-chain-59dbf89c"

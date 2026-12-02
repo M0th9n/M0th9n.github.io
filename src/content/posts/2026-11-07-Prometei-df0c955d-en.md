@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Prometei (ELF · elf · df0c955d)"
 published: 2026-11-07
 draft: false
 description: "Malicious (high confidence): Prometei · botnet/backdoor/miner · difficulty hard · Static decompilation (Linux dynamic execution produced no runtime behavior)"
-tags: ["Prometei", "botnet", "backdoor", "miner", "ELF"]
+tags: ["Prometei","botnet","backdoor","miner","ELF"]
+family: "Prometei"
+behaviors: ["botnet","backdoor","miner"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static decompilation (Linux dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-Prometei-df0c955d"

@@ -3,7 +3,13 @@ title: "恶意样本分析：PliarerexSneshork（PE · exe · 62de3fd6）"
 published: 2026-12-01
 draft: false
 description: "恶意（置信度低）：PliarerexSneshork · injector/spyware · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["PliarerexSneshork", "injector", "spyware", "PE"]
+tags: ["PliarerexSneshork","injector","spyware","PE"]
+family: "PliarerexSneshork"
+behaviors: ["injector","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

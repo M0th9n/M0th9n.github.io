@@ -3,7 +3,13 @@ title: "恶意样本分析：Kworker memfd 反向 Shell 加载器（ELF · elf �
 published: 2026-11-17
 draft: false
 description: "恶意（置信度低）：Kworker memfd 反向 Shell 加载器 · backdoor/downloader/loader · 难度 easy · 动态沙箱 + 静态反编译"
-tags: ["Kworker memfd", "backdoor", "downloader", "loader", "ELF"]
+tags: ["Kworker memfd","backdoor","downloader","loader","ELF"]
+family: "Kworker memfd"
+behaviors: ["backdoor","downloader","loader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

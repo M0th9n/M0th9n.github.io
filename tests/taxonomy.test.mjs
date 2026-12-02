@@ -29,12 +29,17 @@ function loadPosts() {
 			const field = (key) =>
 				fm.match(new RegExp(`^${key}:\\s*(.*)$`, "m"))?.[1]?.trim();
 			const scalar = (key) => (field(key) ?? "").replace(/^["']|["']$/g, "");
+			const list = (key) => (field(key) ? JSON.parse(field(key)) : []);
 			return {
 				slug: name.slice(0, -3),
 				data: {
 					title: scalar("title"),
+					...(scalar("listTitle") ? { listTitle: scalar("listTitle") } : {}),
 					description: scalar("description"),
-					tags: JSON.parse(field("tags") ?? "[]"),
+					tags: list("tags"),
+					...(scalar("family") ? { family: scalar("family") } : {}),
+					behaviors: list("behaviors"),
+					formats: list("formats"),
 					category: scalar("category"),
 					published: scalar("published"),
 					draft: field("draft") === "true",
@@ -207,4 +212,69 @@ test("dates are timezone independent and compact titles preserve attribution", (
 		data.title,
 		"恶意样本分析：Lumma (candidate)（PE · exe · 1234abcd）",
 	);
+});
+
+test("published daily reports follow title, tag, format, and listTitle conventions", () => {
+	const extFormatMap = {
+		exe: "PE",
+		dll: "PE",
+		elf: "ELF",
+		msi: "MSI",
+		hta: "HTA",
+		wsf: "WSF",
+		jse: "JSE",
+		iso: "ISO",
+		xlam: "XLAM",
+		vbe: "Script",
+		vbs: "Script",
+		ps1: "Script",
+		bat: "Script",
+		sh: "Script",
+		py: "Script",
+		js: "Script",
+	};
+	const originals = posts.filter(
+		({ data }) => !data.draft && !data.translationOf,
+	);
+	const translations = posts.filter(
+		({ data }) => !data.draft && Boolean(data.translationOf),
+	);
+
+	const listTitles = new Set();
+	for (const { slug, data } of originals) {
+		assert.match(data.title, /^恶意样本分析：/, `${slug}: ZH prefix`);
+		assert.doesNotMatch(data.title, /[()]/, `${slug}: no ASCII parens in ZH title`);
+		assert.doesNotMatch(data.title, /）（/, `${slug}: no adjacent parens`);
+		assert.deepEqual(
+			data.tags,
+			normalizeTags(data.tags),
+			`${slug}: tags must be canonical and deduplicated`,
+		);
+		const extMatch = data.title.match(/·\s*([a-z0-9]+)\s*·\s*[a-f\d]{8}[）)]\s*$/i);
+		if (extMatch) {
+			const expectedFormat = extFormatMap[extMatch[1].toLowerCase()];
+			if (expectedFormat) {
+				assert.ok(
+					getPostTags(data).includes(expectedFormat),
+					`${slug}: missing format tag ${expectedFormat} for .${extMatch[1]}`,
+				);
+			}
+		}
+		const lt = getListTitle(data);
+		assert.ok(!listTitles.has(lt), `${slug}: duplicate listTitle "${lt}"`);
+		listTitles.add(lt);
+	}
+
+	for (const { slug, data } of translations) {
+		assert.match(
+			data.title,
+			/^Malware Sample Analysis:\s+/,
+			`${slug}: EN prefix`,
+		);
+		assert.deepEqual(
+			data.tags,
+			normalizeTags(data.tags),
+			`${slug}: translation tags must be canonical`,
+		);
+	}
 });

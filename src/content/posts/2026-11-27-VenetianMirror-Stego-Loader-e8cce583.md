@@ -3,7 +3,13 @@ title: "恶意样本分析：VenetianMirror Stego Loader（PE · exe · e8cce583
 published: 2026-11-27
 draft: false
 description: "恶意（置信度中）：VenetianMirror Stego Loader · loader/dropper · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["VenetianMirror Stego", "loader", "dropper", "PE"]
+tags: ["VenetianMirror Stego","loader","dropper","PE"]
+family: "VenetianMirror Stego"
+behaviors: ["loader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

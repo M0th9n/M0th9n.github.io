@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unknown macOS downloader (paste-and-run / Click
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): Unknown macOS downloader (paste-and-run / ClickFix delivery) · loader/downloader · difficulty medium · pure static analysis"
-tags: ["loader", "downloader", "Script"]
+tags: ["loader","downloader","Script"]
+behaviors: ["loader","downloader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-28-macos-downloader-ae02f57c"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: AppHelper (PE · exe · 7eef7f97)"
 published: 2026-11-10
 draft: false
 description: "Malicious (high confidence): AppHelper · stealer/rat · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["AppHelper", "stealer", "rat", "PE"]
+tags: ["AppHelper","stealer","rat","PE"]
+family: "AppHelper"
+behaviors: ["stealer","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-AppHelper-7eef7f97"

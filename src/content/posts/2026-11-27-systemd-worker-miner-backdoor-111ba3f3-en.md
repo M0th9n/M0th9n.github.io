@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: systemd-worker miner backdoor (ELF · elf · 11
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: medium): systemd-worker miner backdoor · miner/backdoor/downloader · difficulty medium · static analysis only"
-tags: ["systemd-worker", "miner", "backdoor", "downloader", "ELF"]
+tags: ["systemd-worker","miner","backdoor","downloader","ELF"]
+family: "systemd-worker"
+behaviors: ["miner","backdoor","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-systemd-worker-miner-backdoor-111ba3f3"

@@ -3,7 +3,12 @@ title: "恶意样本分析：NSIS-based loader — 未归因（PE · exe · ec2e
 published: 2026-11-02
 draft: false
 description: "恶意（置信度低）：NSIS-based loader (unattributed) · loader/downloader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

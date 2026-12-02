@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: HubEncrypt (PE · exe · 8092dfb1)"
 published: 2026-11-23
 draft: false
 description: "Malicious (low confidence): HubEncrypt · loader/injector/backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["HubEncrypt", "loader", "injector", "backdoor", "PE"]
+tags: ["HubEncrypt","loader","injector","backdoor","PE"]
+family: "HubEncrypt"
+behaviors: ["loader","injector","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-HubEncrypt-8092dfb1"

@@ -3,7 +3,12 @@ title: "恶意样本分析：Linux/ARM DoH-Tunnel Backdoor — 未归因（ELF �
 published: 2026-10-29
 draft: false
 description: "恶意（置信度低）：Linux/ARM DoH-Tunnel Backdoor (unattributed) · backdoor/implant · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["backdoor", "implant", "ELF"]
+tags: ["backdoor","implant","ELF"]
+behaviors: ["backdoor","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

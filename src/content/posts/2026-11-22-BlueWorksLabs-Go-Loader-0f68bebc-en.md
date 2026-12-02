@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: BlueWorksLabs Go Loader (PE · exe · 0f68bebc)
 published: 2026-11-22
 draft: false
 description: "Malicious (low confidence): BlueWorksLabs Go Loader · loader/rat/spyware · medium difficulty · dynamic sandbox + static decompilation"
-tags: ["BlueWorksLabs", "loader", "rat", "spyware", "PE"]
+tags: ["BlueWorksLabs","loader","rat","spyware","PE"]
+family: "BlueWorksLabs"
+behaviors: ["loader","rat","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-BlueWorksLabs-Go-Loader-0f68bebc"

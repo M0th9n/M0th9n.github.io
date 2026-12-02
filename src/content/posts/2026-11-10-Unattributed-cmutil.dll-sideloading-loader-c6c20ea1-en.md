@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed cmutil.dll sideloading loader (PE 
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): Unattributed cmutil.dll sideloading loader · loader/injector/dropper · difficulty hard · Static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["loader", "injector", "dropper", "PE"]
+tags: ["loader","injector","dropper","PE"]
+behaviors: ["loader","injector","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-Unattributed-cmutil.dll-sideloading-loader-c6c20ea1"

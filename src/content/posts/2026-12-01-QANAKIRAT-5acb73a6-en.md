@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: QANAKIRAT (PE · exe · 5acb73a6)"
 published: 2026-12-01
 draft: false
 description: "Malicious (medium confidence): QANAKIRAT · stealer/spyware · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["QANAKIRAT", "stealer", "spyware", "PE"]
+tags: ["QANAKIRAT","stealer","spyware","PE"]
+family: "QANAKIRAT"
+behaviors: ["stealer","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-QANAKIRAT-5acb73a6"

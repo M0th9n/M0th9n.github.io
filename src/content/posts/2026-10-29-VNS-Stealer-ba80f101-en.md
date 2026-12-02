@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: VNS Stealer (PE · exe · ba80f101)"
 published: 2026-10-29
 draft: false
 description: "Malicious (medium confidence): VNS Stealer · stealer/loader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["VNS", "stealer", "loader", "PE"]
+tags: ["VNS","stealer","loader","PE"]
+family: "VNS"
+behaviors: ["stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-29-VNS-Stealer-ba80f101"

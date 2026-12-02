@@ -3,7 +3,13 @@ title: "恶意样本分析：JLI launcher DLL loader（PE · exe · 8cd439c7）"
 published: 2026-11-03
 draft: false
 description: "恶意（置信度低）：JLI launcher DLL loader · loader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["JLI", "loader", "PE"]
+tags: ["JLI","loader","PE"]
+family: "JLI"
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

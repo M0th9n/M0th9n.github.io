@@ -3,7 +3,13 @@ title: "恶意样本分析：PowerShell Add-Type shellcode loader — scaffold�
 published: 2026-11-24
 draft: false
 description: "恶意（置信度低）：PowerShell Add-Type shellcode loader (scaffold) · loader/injector · 难度 easy · 动态沙箱 + 静态反编译"
-tags: ["Add-Type", "loader", "injector", "PE"]
+tags: ["Add-Type","loader","injector","PE"]
+family: "Add-Type"
+behaviors: ["loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified ROR13 hash-resolving TCP stager (P
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): Unclassified ROR13 hash-resolving TCP stager · loader/downloader · difficulty medium · Dynamic sandbox analysis + static decompilation"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-Unclassified-ROR13-hash-resolving-TCP-stager-e6e51ff0"

@@ -3,7 +3,13 @@ title: "恶意样本分析：PlikanLocker（PE · exe · 5bac59b3）"
 published: 2026-11-11
 draft: false
 description: "恶意（置信度中）：PlikanLocker · ransomware · 难度 medium · 静态反编译（动态执行未取得运行时行为）"
-tags: ["PlikanLocker", "ransomware", "PE"]
+tags: ["PlikanLocker","ransomware","PE"]
+family: "PlikanLocker"
+behaviors: ["ransomware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

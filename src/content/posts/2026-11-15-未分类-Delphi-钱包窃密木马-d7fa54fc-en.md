@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified Delphi Wallet Stealer (PE · exe �
 published: 2026-11-15
 draft: false
 description: "Malicious (medium confidence): Unclassified Delphi wallet stealer · stealer · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["未分类 Delphi", "stealer", "PE"]
+tags: ["Delphi（未归因）","stealer","PE"]
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-15-未分类-Delphi-钱包窃密木马-d7fa54fc"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified PE64 loader (TLS-table decode + AP
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Unclassified PE64 loader (TLS-table decode + API hashing) · loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "PE"]
+tags: ["loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-Unclassified-PE64-loader-TLS-table-decode-API-hashing-c47f0cb5"

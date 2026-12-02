@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: JSE PowerShell Downloader (other · jse · a677
 published: 2026-11-14
 draft: false
 description: "Malicious (low confidence): JSE PowerShell Downloader · downloader/loader · difficulty easy · pure static analysis"
-tags: ["JSE", "downloader", "loader"]
+tags: ["JSE","downloader","loader"]
+behaviors: ["downloader","loader"]
+formats: ["JSE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-14-JSE-PowerShell-Downloader-a6770ca3"

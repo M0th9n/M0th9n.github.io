@@ -3,7 +3,14 @@ title: "恶意样本分析：libbase XMRig coinminer（ELF · elf · 805ac9c6）
 published: 2026-11-09
 draft: false
 description: "恶意（置信度中）：libbase XMRig coinminer · miner/backdoor · 难度 medium · 纯静态分析"
-tags: ["libbase XMRig", "miner", "backdoor", "ELF"]
+tags: ["libbase XMRig","miner","backdoor","ELF"]
+listTitle: "libbase XMRig coinminer · 805ac9c6"
+family: "libbase XMRig"
+behaviors: ["miner","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

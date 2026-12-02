@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Agent Tesla (other · vbe · c07f09b9)"
 published: 2026-11-23
 draft: false
 description: "Malicious (high confidence): Agent Tesla · stealer/loader/dropper · difficulty hard · pure static analysis"
-tags: ["Agent Tesla", "stealer", "loader", "dropper"]
+tags: ["Agent Tesla","stealer","loader","dropper"]
+family: "Agent Tesla"
+behaviors: ["stealer","loader","dropper"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-Agent-Tesla-c07f09b9"

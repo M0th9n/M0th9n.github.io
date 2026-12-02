@@ -3,7 +3,13 @@ title: "恶意样本分析：WSF PowerShell Downloader（other · wsf · 55ea024
 published: 2026-11-24
 draft: false
 description: "恶意（置信度低）：WSF PowerShell Downloader · downloader/dropper · 难度 easy · 纯静态分析"
-tags: ["WSF", "downloader", "dropper", "Script"]
+tags: ["WSF","downloader","dropper","Script"]
+listTitle: "WSF PowerShell Downloader · 55ea024e"
+behaviors: ["downloader","dropper"]
+formats: ["WSF","Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

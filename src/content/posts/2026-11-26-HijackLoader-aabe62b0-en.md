@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: HijackLoader (PE · exe · aabe62b0)"
 published: 2026-11-26
 draft: false
 description: "Malicious (confidence: low): HijackLoader · loader/dropper · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Hijack", "loader", "dropper", "PE"]
+tags: ["Hijack","loader","dropper","PE"]
+family: "Hijack"
+behaviors: ["loader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-26-HijackLoader-aabe62b0"

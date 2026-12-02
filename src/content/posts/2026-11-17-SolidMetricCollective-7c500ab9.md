@@ -3,7 +3,13 @@ title: "恶意样本分析：SolidMetricCollective（PE · exe · 7c500ab9）"
 published: 2026-11-17
 draft: false
 description: "恶意（置信度低）：SolidMetricCollective · loader/rat · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["SolidMetricCollective", "loader", "rat", "PE"]
+tags: ["SolidMetricCollective","loader","rat","PE"]
+family: "SolidMetricCollective"
+behaviors: ["loader","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Hijack Loader (IDAT) candidate (PE · exe · 5b
 published: 2026-11-07
 draft: false
 description: "Malicious (low confidence): Hijack Loader (IDAT) candidate · loader/downloader · difficulty medium · Dynamic sandbox analysis + static decompilation"
-tags: ["Hijack", "loader", "downloader", "PE"]
+tags: ["Hijack","loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-Hijack-Loader-IDAT-候选-5bf9af44"

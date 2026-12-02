@@ -3,7 +3,14 @@ title: "恶意样本分析：Meterpreter（ELF · elf · 726cae68）"
 published: 2026-11-01
 draft: false
 description: "恶意（置信度中）：Meterpreter · backdoor/loader/downloader · 难度 easy · 动态沙箱 + 静态反编译"
-tags: ["Meterpreter", "backdoor", "loader", "downloader", "ELF"]
+tags: ["Meterpreter","backdoor","loader","downloader","ELF"]
+listTitle: "Meterpreter · 726cae68"
+family: "Meterpreter"
+behaviors: ["backdoor","loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

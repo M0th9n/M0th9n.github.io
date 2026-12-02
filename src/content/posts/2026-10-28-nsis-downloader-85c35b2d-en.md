@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed NSIS downloader (PE · exe · 85c3
 published: 2026-10-28
 draft: false
 description: "Malicious (low confidence): Unattributed NSIS downloader · downloader/dropper · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["downloader", "dropper", "PE"]
+tags: ["downloader","dropper","PE"]
+behaviors: ["downloader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-28-nsis-downloader-85c35b2d"

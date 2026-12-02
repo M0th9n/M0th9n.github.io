@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: ValleyRAT / Winos (candidate) (PE · exe · ab6
 published: 2026-11-14
 draft: false
 description: "Malicious (low confidence): ValleyRAT / Winos (candidate) · loader/rat/injector · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["ValleyRAT", "loader", "rat", "injector", "PE"]
+tags: ["ValleyRAT","loader","rat","injector","PE"]
+behaviors: ["loader","rat","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-14-ValleyRAT-Winos-候选-ab6dc65b"

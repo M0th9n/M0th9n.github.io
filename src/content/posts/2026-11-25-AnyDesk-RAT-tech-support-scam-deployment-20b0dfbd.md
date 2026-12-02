@@ -3,7 +3,13 @@ title: "恶意样本分析：AnyDesk RAT — tech support scam deployment（PE �
 published: 2026-11-25
 draft: false
 description: "恶意（置信度中）：AnyDesk RAT (tech support scam deployment) · rat/dropper · 难度 easy · 动态沙箱 + 静态反编译"
-tags: ["AnyDesk", "rat", "dropper", "PE"]
+tags: ["AnyDesk","rat","dropper","PE"]
+family: "AnyDesk"
+behaviors: ["rat","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

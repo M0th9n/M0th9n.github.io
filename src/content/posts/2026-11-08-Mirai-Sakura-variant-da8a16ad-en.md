@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Mirai (Sakura variant) (ELF · elf · da8a16ad)
 published: 2026-11-08
 draft: false
 description: "Malicious (medium confidence): Mirai (Sakura variant) · botnet · difficulty medium · Static decompilation (Linux dynamic execution produced no runtime behavior)"
-tags: ["Mirai", "botnet", "ELF"]
+tags: ["Mirai","botnet","ELF"]
+family: "Mirai"
+behaviors: ["botnet"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (Linux dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-08-Mirai-Sakura-variant-da8a16ad"

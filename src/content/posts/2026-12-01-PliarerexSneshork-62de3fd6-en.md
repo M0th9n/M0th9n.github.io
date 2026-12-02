@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: PliarerexSneshork (PE · exe · 62de3fd6)"
 published: 2026-12-01
 draft: false
 description: "Malicious (low confidence): PliarerexSneshork · injector/spyware · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["PliarerexSneshork", "injector", "spyware", "PE"]
+tags: ["PliarerexSneshork","injector","spyware","PE"]
+family: "PliarerexSneshork"
+behaviors: ["injector","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-PliarerexSneshork-62de3fd6"

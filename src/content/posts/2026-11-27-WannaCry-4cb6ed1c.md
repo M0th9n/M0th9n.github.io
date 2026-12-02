@@ -3,7 +3,14 @@ title: "恶意样本分析：WannaCry（PE · dll · 4cb6ed1c）"
 published: 2026-11-27
 draft: false
 description: "恶意（置信度高）：WannaCry · dropper/ransomware · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["WannaCry", "dropper", "ransomware", "PE"]
+tags: ["WannaCry","dropper","ransomware","PE"]
+listTitle: "WannaCry · 4cb6ed1c"
+family: "WannaCry"
+behaviors: ["dropper","ransomware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

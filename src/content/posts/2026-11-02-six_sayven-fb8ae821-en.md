@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: six_sayven (ELF · elf · fb8ae821)"
 published: 2026-11-02
 draft: false
 description: "Malicious (low confidence): six_sayven · botnet/backdoor · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["botnet", "backdoor", "ELF"]
+tags: ["botnet","backdoor","ELF"]
+behaviors: ["botnet","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-02-six_sayven-fb8ae821"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: HTA PowerShell Downloader (secured_stub) (other
 published: 2026-11-17
 draft: false
 description: "Malicious (medium confidence): HTA PowerShell Downloader (secured_stub) · downloader/loader · difficulty easy · pure static analysis"
-tags: ["HTA", "downloader", "loader", "Script"]
+tags: ["HTA","downloader","loader","Script"]
+behaviors: ["downloader","loader"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-HTA-PowerShell-Downloader-secured_stub-9c9b1343"

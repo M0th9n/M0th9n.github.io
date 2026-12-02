@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: MSF block_api-style shellcode stager (PE · exe
 published: 2026-10-30
 draft: false
 description: "Malicious (low confidence): MSF block_api-style shellcode stager · downloader/loader · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["MSF", "downloader", "loader", "PE"]
+tags: ["MSF","downloader","loader","PE"]
+family: "MSF"
+behaviors: ["downloader","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-MSF-block_api-style-shellcode-stager-89da6d13"

@@ -3,7 +3,12 @@ title: "恶意样本分析：Pikabot — 候选（other · vbe · 72c89b13）"
 published: 2026-11-05
 draft: false
 description: "恶意（置信度低）：Pikabot (candidate) · downloader/loader/dropper · 难度 easy · 纯静态分析"
-tags: ["Pikabot", "downloader", "loader", "dropper", "Script"]
+tags: ["Pikabot","downloader","loader","dropper","Script"]
+behaviors: ["downloader","loader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

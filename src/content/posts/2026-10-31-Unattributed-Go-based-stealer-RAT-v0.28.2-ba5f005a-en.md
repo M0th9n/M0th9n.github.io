@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed Go-based stealer/RAT (v0.28.2) (PE
 published: 2026-10-31
 draft: false
 description: "Malicious (low confidence): Unattributed Go-based stealer/RAT (v0.28.2) · stealer/rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["stealer", "rat", "backdoor", "PE"]
+tags: ["stealer","rat","backdoor","PE"]
+behaviors: ["stealer","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-31-Unattributed-Go-based-stealer-RAT-v0.28.2-ba5f005a"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: ValleyRAT (Winos) (PE · exe · 850d135d)"
 published: 2026-10-30
 draft: false
 description: "Malicious (medium confidence): ValleyRAT (Winos) · dropper/rat/backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["ValleyRAT", "dropper", "rat", "backdoor", "PE"]
+tags: ["ValleyRAT","dropper","rat","backdoor","PE"]
+family: "ValleyRAT"
+behaviors: ["dropper","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-ValleyRAT-Winos-850d135d"

@@ -3,7 +3,12 @@ title: "恶意样本分析：JLI DLL Loader — 未归因（PE · exe · 05bc075
 published: 2026-11-10
 draft: false
 description: "恶意（置信度低）：JLI DLL Loader (unattributed) · loader · 难度 medium · 静态反编译（动态执行未取得运行时行为）"
-tags: ["JLI", "loader", "PE"]
+tags: ["JLI","loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "恶意样本分析：Softonic Installer（PE · exe · b79e1bc1）"
 published: 2026-11-26
 draft: false
 description: "灰色/PUA（置信度中）：Softonic Installer · pua_bundler · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Softonic Installer", "pua", "PE"]
+tags: ["Softonic Installer","pua","PE"]
+family: "Softonic Installer"
+behaviors: ["pua"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -4,6 +4,10 @@ published: 2026-11-29
 draft: false
 description: "灰色/PUA（置信度低）：Unknown Go station-logistics simulator with Defender MpClient export masquerade · benign · 难度 hard · 动态沙箱 + 静态反编译"
 tags: ["PE"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

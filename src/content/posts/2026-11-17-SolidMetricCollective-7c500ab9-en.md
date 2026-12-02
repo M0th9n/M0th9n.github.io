@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: SolidMetricCollective (PE · exe · 7c500ab9)"
 published: 2026-11-17
 draft: false
 description: "Malicious (low confidence): SolidMetricCollective · loader/rat · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["SolidMetricCollective", "loader", "rat", "PE"]
+tags: ["SolidMetricCollective","loader","rat","PE"]
+family: "SolidMetricCollective"
+behaviors: ["loader","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-SolidMetricCollective-7c500ab9"

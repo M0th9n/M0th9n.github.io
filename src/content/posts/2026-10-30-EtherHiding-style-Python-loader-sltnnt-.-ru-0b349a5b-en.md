@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: EtherHiding-style Python loader (sltnnt[.]ru) (
 published: 2026-10-30
 draft: false
 description: "Malicious (low confidence): EtherHiding-style Python loader (sltnnt[.]ru) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["EtherHiding", "loader", "downloader", "PE"]
+tags: ["EtherHiding","loader","downloader","PE"]
+family: "EtherHiding"
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-EtherHiding-style-Python-loader-sltnnt-.-ru-0b349a5b"

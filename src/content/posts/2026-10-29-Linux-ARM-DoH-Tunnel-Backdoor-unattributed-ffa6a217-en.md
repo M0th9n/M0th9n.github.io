@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Linux/ARM DoH-Tunnel Backdoor (unattributed) (E
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): Linux/ARM DoH-Tunnel Backdoor (unattributed) · backdoor/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["backdoor", "implant", "ELF"]
+tags: ["backdoor","implant","ELF"]
+behaviors: ["backdoor","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-29-Linux-ARM-DoH-Tunnel-Backdoor-unattributed-ffa6a217"

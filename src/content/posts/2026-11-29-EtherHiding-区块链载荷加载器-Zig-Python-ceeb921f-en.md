@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: EtherHiding blockchain payload loader (Zig/Pyth
 published: 2026-11-29
 draft: false
 description: "Malicious (medium confidence): EtherHiding blockchain payload loader (Zig/Python) · loader/downloader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["EtherHiding 区块链载荷加载器", "loader", "downloader", "PE"]
+tags: ["EtherHiding","loader","downloader","PE"]
+family: "EtherHiding"
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-EtherHiding-区块链载荷加载器-Zig-Python-ceeb921f"

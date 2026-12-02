@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: VenetianMirror Stego Loader (PE · exe · e8cce
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: medium): VenetianMirror Stego Loader · loader/dropper · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["VenetianMirror Stego", "loader", "dropper", "PE"]
+tags: ["VenetianMirror Stego","loader","dropper","PE"]
+family: "VenetianMirror Stego"
+behaviors: ["loader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-VenetianMirror-Stego-Loader-e8cce583"

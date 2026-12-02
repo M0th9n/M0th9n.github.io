@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: EzzVPN-themed installer (NetGuard_S / BootPack 
 published: 2026-11-05
 draft: false
 description: "Malicious (low confidence): EzzVPN-themed installer (NetGuard_S / BootPack build) · dropper/pua_bundler · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["dropper", "pua", "PE"]
+tags: ["dropper","pua","PE"]
+behaviors: ["dropper","pua"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-05-EzzVPN-主题安装器-NetGuard_S-BootPack-构建-0e4d87b4"

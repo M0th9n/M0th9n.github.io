@@ -3,7 +3,13 @@ title: "恶意样本分析：VRM Stealer — 私有/定制 crypter 投递的凭�
 published: 2026-11-15
 draft: false
 description: "恶意（置信度中）：VRM Stealer（私有/定制 crypter 投递的凭据窃取器） · stealer · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["VRM", "stealer", "PE"]
+tags: ["VRM","stealer","PE"]
+family: "VRM"
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

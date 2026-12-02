@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: OnyxDynamicsVentures Go Loader (PE · exe · 07
 published: 2026-11-08
 draft: false
 description: "Malicious (low confidence): OnyxDynamicsVentures Go Loader · loader/implant · difficulty hard · Dynamic sandbox analysis + static decompilation"
-tags: ["OnyxDynamicsVentures", "loader", "implant", "PE"]
+tags: ["OnyxDynamicsVentures","loader","implant","PE"]
+family: "OnyxDynamicsVentures"
+behaviors: ["loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-08-OnyxDynamicsVentures-Go-Loader-07d4b1f7"

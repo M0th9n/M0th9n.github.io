@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed JLI-masquerading loader — loader.dll
 published: 2026-11-17
 draft: false
 description: "恶意（置信度低）：Unattributed JLI-masquerading loader (loader.dll) · loader/implant · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["loader", "implant", "PE"]
+tags: ["loader","implant","PE"]
+behaviors: ["loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

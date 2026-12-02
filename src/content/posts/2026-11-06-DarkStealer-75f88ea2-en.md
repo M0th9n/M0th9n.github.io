@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: DarkStealer (PE · exe · 75f88ea2)"
 published: 2026-11-06
 draft: false
 description: "Malicious (medium confidence): DarkStealer · stealer/loader/injector · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Dark", "stealer", "loader", "injector", "PE"]
+tags: ["DarkStealer","stealer","loader","injector","PE"]
+family: "DarkStealer"
+behaviors: ["stealer","loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-06-DarkStealer-75f88ea2"

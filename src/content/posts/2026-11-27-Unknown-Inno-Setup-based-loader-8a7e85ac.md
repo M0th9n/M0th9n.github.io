@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed — Inno Setup-based loader（PE · ex
 published: 2026-11-27
 draft: false
 description: "恶意（置信度低）：Unknown (Inno Setup-based loader) · dropper/loader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["dropper", "loader", "PE"]
+tags: ["dropper","loader","PE"]
+behaviors: ["dropper","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

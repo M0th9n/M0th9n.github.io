@@ -3,7 +3,12 @@ title: "恶意样本分析：未归属 — RuntimeBroker 伪装的混淆型加�
 published: 2026-12-01
 draft: false
 description: "恶意（置信度低）：未归属（RuntimeBroker 伪装的混淆型加载器） · loader/downloader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["loader", "downloader", "PE"]
+tags: ["loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

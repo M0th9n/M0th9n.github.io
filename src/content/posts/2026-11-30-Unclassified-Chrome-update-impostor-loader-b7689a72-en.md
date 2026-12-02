@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified Chrome-update impostor (loader) (P
 published: 2026-11-30
 draft: false
 description: "Malicious (low confidence): Unclassified Chrome-update impostor (loader) · loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "PE"]
+tags: ["loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-30-Unclassified-Chrome-update-impostor-loader-b7689a72"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: HTA PowerShell Downloader (other · hta · 7006
 published: 2026-11-19
 draft: false
 description: "Malicious (low confidence): HTA PowerShell Downloader · downloader/dropper · difficulty easy · pure static analysis"
-tags: ["HTA", "downloader", "dropper", "Script"]
+tags: ["HTA","downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-19-HTA-PowerShell-Downloader-7006f1de"

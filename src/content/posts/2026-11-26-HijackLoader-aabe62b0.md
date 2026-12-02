@@ -3,7 +3,14 @@ title: "恶意样本分析：HijackLoader（PE · exe · aabe62b0）"
 published: 2026-11-26
 draft: false
 description: "恶意（置信度低）：HijackLoader · loader/dropper · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Hijack", "loader", "dropper", "PE"]
+tags: ["Hijack","loader","dropper","PE"]
+listTitle: "HijackLoader · aabe62b0"
+family: "Hijack"
+behaviors: ["loader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

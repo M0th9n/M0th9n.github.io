@@ -3,7 +3,12 @@ title: "恶意样本分析：Linux/MemfdLoader.TCP（ELF · elf · e2554ab0）"
 published: 2026-11-28
 draft: false
 description: "恶意（置信度低）：Linux/MemfdLoader.TCP · loader/downloader · 难度 easy · 动态沙箱 + 静态反编译"
-tags: ["loader", "downloader", "ELF"]
+tags: ["loader","downloader","ELF"]
+behaviors: ["loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

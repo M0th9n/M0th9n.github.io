@@ -3,7 +3,13 @@ title: "恶意样本分析：BlueWorksLabs Go Loader（PE · exe · 0f68bebc）"
 published: 2026-11-22
 draft: false
 description: "恶意（置信度低）：BlueWorksLabs Go Loader · loader/rat/spyware · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["BlueWorksLabs", "loader", "rat", "spyware", "PE"]
+tags: ["BlueWorksLabs","loader","rat","spyware","PE"]
+family: "BlueWorksLabs"
+behaviors: ["loader","rat","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

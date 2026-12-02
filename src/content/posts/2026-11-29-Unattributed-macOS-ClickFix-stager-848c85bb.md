@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed macOS ClickFix stager（other · zsh �
 published: 2026-11-29
 draft: false
 description: "恶意（置信度低）：Unattributed macOS ClickFix stager · downloader/dropper · 难度 medium · 纯静态分析"
-tags: ["downloader", "dropper", "Script"]
+tags: ["downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

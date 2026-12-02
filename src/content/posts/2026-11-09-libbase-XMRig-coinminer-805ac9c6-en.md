@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: libbase XMRig coinminer (ELF · elf · 805ac9c6
 published: 2026-11-09
 draft: false
 description: "Malicious (medium confidence): libbase XMRig coinminer · miner/backdoor · difficulty medium · Pure static analysis"
-tags: ["libbase XMRig", "miner", "backdoor", "ELF"]
+tags: ["libbase XMRig","miner","backdoor","ELF"]
+family: "libbase XMRig"
+behaviors: ["miner","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-libbase-XMRig-coinminer-805ac9c6"

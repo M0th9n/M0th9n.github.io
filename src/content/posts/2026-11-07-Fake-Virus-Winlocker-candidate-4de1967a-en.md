@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Fake-Virus Winlocker (candidate) (PE · exe · 
 published: 2026-11-07
 draft: false
 description: "Malicious (low confidence): Fake-Virus Winlocker (candidate) · ransomware · difficulty hard · Dynamic sandbox analysis + static decompilation"
-tags: ["ransomware", "PE"]
+tags: ["ransomware","PE"]
+behaviors: ["ransomware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-Fake-Virus-Winlocker-candidate-4de1967a"

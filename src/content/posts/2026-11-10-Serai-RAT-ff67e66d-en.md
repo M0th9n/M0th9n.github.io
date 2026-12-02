@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Serai RAT (PE · exe · ff67e66d)"
 published: 2026-11-10
 draft: false
 description: "Malicious (low confidence): Serai RAT · rat/backdoor/spyware · difficulty medium · Static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["Serai", "rat", "backdoor", "spyware", "PE"]
+tags: ["Serai","rat","backdoor","spyware","PE"]
+family: "Serai"
+behaviors: ["rat","backdoor","spyware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-Serai-RAT-ff67e66d"

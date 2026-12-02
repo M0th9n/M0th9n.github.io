@@ -3,7 +3,13 @@ title: "恶意样本分析：SterlingPulseSystems（PE · exe · f4006a1b）"
 published: 2026-11-28
 draft: false
 description: "恶意（置信度中）：SterlingPulseSystems · loader/backdoor · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["SterlingPulseSystems", "loader", "backdoor", "PE"]
+tags: ["SterlingPulseSystems","loader","backdoor","PE"]
+family: "SterlingPulseSystems"
+behaviors: ["loader","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

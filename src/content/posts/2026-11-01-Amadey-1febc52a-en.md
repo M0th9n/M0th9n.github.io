@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Amadey (PE · exe · 1febc52a)"
 published: 2026-11-01
 draft: false
 description: "Malicious (medium confidence): Amadey · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Amadey", "loader", "downloader", "PE"]
+tags: ["Amadey","loader","downloader","PE"]
+family: "Amadey"
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-01-Amadey-1febc52a"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: EtherHiding RAT (PE · exe · 55996cc7)"
 published: 2026-11-14
 draft: false
 description: "Malicious (medium confidence): EtherHiding RAT · dropper/backdoor · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["EtherHiding", "dropper", "backdoor", "PE"]
+tags: ["EtherHiding","dropper","backdoor","PE"]
+family: "EtherHiding"
+behaviors: ["dropper","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-14-EtherHiding-RAT-55996cc7"

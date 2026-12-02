@@ -3,7 +3,14 @@ title: "恶意样本分析：customdvr（ELF · elf · 5cfda71d）"
 published: 2026-11-24
 draft: false
 description: "恶意（置信度中）：customdvr · loader/dropper/botnet · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["customdvr", "loader", "dropper", "botnet", "ELF"]
+tags: ["customdvr","loader","dropper","botnet","ELF"]
+listTitle: "customdvr · 5cfda71d"
+family: "customdvr"
+behaviors: ["loader","dropper","botnet"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Aokigahara (PE · exe · ad9a979e)"
 published: 2026-11-05
 draft: false
 description: "Malicious (medium confidence): Aokigahara · stealer/loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Aokigahara", "stealer", "loader", "PE"]
+tags: ["Aokigahara","stealer","loader","PE"]
+family: "Aokigahara"
+behaviors: ["stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-05-Aokigahara-ad9a979e"

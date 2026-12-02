@@ -3,7 +3,14 @@ title: "恶意样本分析：SalatStealer（PE · exe · 68a2ae3c）"
 published: 2026-11-07
 draft: false
 description: "恶意（置信度高）：SalatStealer · stealer/rat/backdoor · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Salat", "stealer", "rat", "backdoor", "PE"]
+tags: ["Salat","stealer","rat","backdoor","PE"]
+listTitle: "SalatStealer · 68a2ae3c"
+family: "Salat"
+behaviors: ["stealer","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

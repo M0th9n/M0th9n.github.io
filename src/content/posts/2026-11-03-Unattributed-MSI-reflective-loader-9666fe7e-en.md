@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed MSI reflective loader (other · ms
 published: 2026-11-03
 draft: false
 description: "Malicious (low confidence): Unattributed MSI reflective loader · loader/dropper · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["loader", "dropper", "MSI"]
+tags: ["loader","dropper","MSI"]
+behaviors: ["loader","dropper"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-03-Unattributed-MSI-reflective-loader-9666fe7e"

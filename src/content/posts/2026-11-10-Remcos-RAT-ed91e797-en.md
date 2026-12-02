@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Remcos RAT (PE · exe · ed91e797)"
 published: 2026-11-10
 draft: false
 description: "Malicious (high confidence): Remcos RAT · rat/stealer · difficulty medium · Dynamic sandbox + static decompilation"
-tags: ["Remcos", "rat", "stealer", "PE"]
+tags: ["Remcos","rat","stealer","PE"]
+family: "Remcos"
+behaviors: ["rat","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-10-Remcos-RAT-ed91e797"

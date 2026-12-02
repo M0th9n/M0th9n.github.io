@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Action1 Agent (other · msi · c5f41fff)"
 published: 2026-11-19
 draft: false
 description: "Gray/PUA (high confidence): Action1 Agent · implant · difficulty medium · pure static analysis"
-tags: ["Action1 Agent", "implant", "MSI"]
+tags: ["Action1 Agent","implant","MSI"]
+family: "Action1 Agent"
+behaviors: ["implant"]
+formats: ["MSI"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-19-Action1-Agent-c5f41fff"

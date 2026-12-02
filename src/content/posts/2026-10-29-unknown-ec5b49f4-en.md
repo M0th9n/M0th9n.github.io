@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: unknown (PE · exe · ec5b49f4)"
 published: 2026-10-29
 draft: false
 description: "Malicious (low confidence): unknown · loader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "PE"]
+tags: ["loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-29-unknown-ec5b49f4"

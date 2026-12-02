@@ -3,7 +3,12 @@ title: "恶意样本分析：macOS ClickFix zsh loader — SHub 候选（other �
 published: 2026-11-25
 draft: false
 description: "恶意（置信度低）：macOS ClickFix zsh loader（SHub 候选） · downloader/dropper · 难度 easy · 纯静态分析"
-tags: ["macOS ClickFix", "downloader", "dropper", "Script"]
+tags: ["macOS ClickFix","downloader","dropper","Script"]
+behaviors: ["downloader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: ValleyRAT/Winos 4.0 Lineage Loader (Candidate) 
 published: 2026-11-17
 draft: false
 description: "Malicious (medium confidence): ValleyRAT/Winos 4.0 lineage loader (candidate) · loader/downloader · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["ValleyRAT", "loader", "downloader", "PE"]
+tags: ["ValleyRAT","loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-ValleyRAT-Winos-4.0-系加载器-候选-201f298a"

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Remcos RAT (other · vbe · bd2201ac)"
 published: 2026-11-22
 draft: false
 description: "Malicious (high confidence): Remcos RAT · rat/backdoor/stealer · medium difficulty · static analysis only"
-tags: ["Remcos", "rat", "backdoor", "stealer"]
+tags: ["Remcos","rat","backdoor","stealer"]
+family: "Remcos"
+behaviors: ["rat","backdoor","stealer"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-Remcos-RAT-bd2201ac"

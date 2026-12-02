@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Dairinin (PE · exe · e3df475b)"
 published: 2026-12-01
 draft: false
 description: "Malicious (medium confidence): Dairinin · rat/stealer/loader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Dairinin", "rat", "stealer", "loader", "PE"]
+tags: ["Dairinin","rat","stealer","loader","PE"]
+family: "Dairinin"
+behaviors: ["rat","stealer","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-Dairinin-e3df475b"

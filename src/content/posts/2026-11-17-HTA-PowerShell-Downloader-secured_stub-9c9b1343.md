@@ -3,7 +3,12 @@ title: "恶意样本分析：HTA PowerShell Downloader — secured_stub（other 
 published: 2026-11-17
 draft: false
 description: "恶意（置信度中）：HTA PowerShell Downloader (secured_stub) · downloader/loader · 难度 easy · 纯静态分析"
-tags: ["HTA", "downloader", "loader", "Script"]
+tags: ["HTA","downloader","loader","Script"]
+behaviors: ["downloader","loader"]
+formats: ["HTA","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

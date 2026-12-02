@@ -3,7 +3,12 @@ title: "恶意样本分析：JScript/PowerShell Downloader — 未归因（other
 published: 2026-11-03
 draft: false
 description: "恶意（置信度低）：JScript/PowerShell Downloader (unattributed) · downloader/dropper · 难度 easy · 纯静态分析"
-tags: ["downloader", "dropper", "JSE"]
+tags: ["downloader","dropper","JSE"]
+behaviors: ["downloader","dropper"]
+formats: ["JSE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

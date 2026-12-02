@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed Go-based Linux tunnel/backdoor — cus
 published: 2026-11-01
 draft: false
 description: "恶意（置信度低）：Unclassified Go-based Linux tunnel/backdoor (custom bridge implant) · backdoor/implant · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["backdoor", "implant", "ELF"]
+tags: ["backdoor","implant","ELF"]
+behaviors: ["backdoor","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: StaticlibProj (PE · exe · 841a13bf)"
 published: 2026-11-30
 draft: false
 description: "Malicious (low confidence): StaticlibProj · loader/dropper/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["StaticlibProj", "loader", "dropper", "downloader", "PE"]
+tags: ["StaticlibProj","loader","dropper","downloader","PE"]
+family: "StaticlibProj"
+behaviors: ["loader","dropper","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-30-StaticlibProj-841a13bf"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: SalatStealer (PE · exe · 68a2ae3c)"
 published: 2026-11-07
 draft: false
 description: "Malicious (high confidence): SalatStealer · stealer/rat/backdoor · difficulty hard · Dynamic sandbox analysis + static decompilation"
-tags: ["Salat", "stealer", "rat", "backdoor", "PE"]
+tags: ["Salat","stealer","rat","backdoor","PE"]
+family: "Salat"
+behaviors: ["stealer","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-07-SalatStealer-68a2ae3c"

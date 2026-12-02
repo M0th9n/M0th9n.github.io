@@ -3,7 +3,14 @@ title: "恶意样本分析：HijackLoader（PE · exe · c7fd3f91）"
 published: 2026-11-07
 draft: false
 description: "恶意（置信度低）：HijackLoader · loader · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Hijack", "loader", "PE"]
+tags: ["Hijack","loader","PE"]
+listTitle: "HijackLoader · c7fd3f91"
+family: "Hijack"
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

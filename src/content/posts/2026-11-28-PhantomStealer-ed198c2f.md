@@ -3,7 +3,13 @@ title: "恶意样本分析：PhantomStealer（PE · exe · ed198c2f）"
 published: 2026-11-28
 draft: false
 description: "恶意（置信度高）：PhantomStealer · stealer/loader/injector · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Phantom", "stealer", "loader", "injector", "PE"]
+tags: ["Phantom","stealer","loader","injector","PE"]
+family: "Phantom"
+behaviors: ["stealer","loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

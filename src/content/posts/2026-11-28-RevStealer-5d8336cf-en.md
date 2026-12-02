@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: RevStealer (PE · exe · 5d8336cf)"
 published: 2026-11-28
 draft: false
 description: "Malicious (medium confidence): RevStealer · loader/downloader/dropper · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Rev", "loader", "downloader", "dropper", "PE"]
+tags: ["RevStealer","loader","downloader","dropper","PE"]
+family: "RevStealer"
+behaviors: ["loader","downloader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-RevStealer-5d8336cf"

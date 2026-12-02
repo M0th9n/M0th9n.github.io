@@ -3,7 +3,11 @@ title: "Malware Sample Analysis: Pikabot (candidate) (other · vbe · 72c89b13)"
 published: 2026-11-05
 draft: false
 description: "Malicious (low confidence): Pikabot (candidate) · downloader/loader/dropper · difficulty easy · static analysis only"
-tags: ["Pikabot", "downloader", "loader", "dropper"]
+tags: ["Pikabot","downloader","loader","dropper"]
+behaviors: ["downloader","loader","dropper"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-05-Pikabot-candidate-72c89b13"

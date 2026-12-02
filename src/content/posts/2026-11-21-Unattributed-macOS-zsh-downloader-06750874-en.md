@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unattributed macOS zsh downloader (other · zsh
 published: 2026-11-21
 draft: false
 description: "Malicious (low confidence): Unattributed macOS zsh downloader · dropper/downloader · difficulty medium · static-only analysis"
-tags: ["dropper", "downloader", "Script"]
+tags: ["dropper","downloader","Script"]
+behaviors: ["dropper","downloader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static-only analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-21-Unattributed-macOS-zsh-downloader-06750874"

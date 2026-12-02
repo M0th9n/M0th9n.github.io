@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: PlikanLocker (PE · exe · 5bac59b3)"
 published: 2026-11-11
 draft: false
 description: "Malicious (confidence medium): PlikanLocker · ransomware · difficulty medium · static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["PlikanLocker", "ransomware", "PE"]
+tags: ["PlikanLocker","ransomware","PE"]
+family: "PlikanLocker"
+behaviors: ["ransomware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-11-PlikanLocker-5bac59b3"

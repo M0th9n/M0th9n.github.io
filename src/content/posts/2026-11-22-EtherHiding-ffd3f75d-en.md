@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: EtherHiding (other · msi · ffd3f75d)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): EtherHiding · loader/backdoor/implant · medium difficulty · static analysis only"
-tags: ["EtherHiding", "loader", "backdoor", "implant", "MSI"]
+tags: ["EtherHiding","loader","backdoor","implant","MSI"]
+family: "EtherHiding"
+behaviors: ["loader","backdoor","implant"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static analysis only"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-EtherHiding-ffd3f75d"

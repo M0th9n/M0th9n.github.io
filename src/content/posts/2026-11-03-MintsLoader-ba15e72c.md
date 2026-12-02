@@ -3,7 +3,13 @@ title: "恶意样本分析：MintsLoader（PE · exe · ba15e72c）"
 published: 2026-11-03
 draft: false
 description: "恶意（置信度低）：MintsLoader · downloader/loader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["MintsLoader", "downloader", "loader", "PE"]
+tags: ["MintsLoader","downloader","loader","PE"]
+family: "MintsLoader"
+behaviors: ["downloader","loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Vidar (PE · exe · fdaf6f90)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): Vidar · stealer · hard difficulty · dynamic sandbox + static decompilation"
-tags: ["Vidar", "stealer", "PE"]
+tags: ["Vidar","stealer","PE"]
+family: "Vidar"
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-Vidar-fdaf6f90"

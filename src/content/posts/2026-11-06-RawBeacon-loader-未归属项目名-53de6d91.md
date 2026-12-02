@@ -3,7 +3,12 @@ title: "恶意样本分析：RawBeacon loader — 未归属项目名（PE · dll
 published: 2026-11-06
 draft: false
 description: "恶意（置信度中）：RawBeacon loader (未归属项目名) · loader · 难度 hard · 静态反编译（DLL 未被宿主加载，动态未生效）"
-tags: ["RawBeacon", "loader", "PE"]
+tags: ["RawBeacon","loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "静态反编译（DLL 未被宿主加载，动态未生效）"
 category: "恶意样本日报"
 lang: "zh"
 ---

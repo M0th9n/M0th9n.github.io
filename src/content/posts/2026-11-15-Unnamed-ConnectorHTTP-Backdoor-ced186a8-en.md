@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Unnamed ConnectorHTTP Backdoor (PE · exe · ce
 published: 2026-11-15
 draft: false
 description: "Malicious (low confidence): Unnamed ConnectorHTTP Backdoor · backdoor/rat · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Unnamed ConnectorHTTP", "backdoor", "rat", "PE"]
+tags: ["Unnamed ConnectorHTTP","backdoor","rat","PE"]
+family: "Unnamed ConnectorHTTP"
+behaviors: ["backdoor","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-15-Unnamed-ConnectorHTTP-Backdoor-ced186a8"

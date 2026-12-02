@@ -3,7 +3,13 @@ title: "恶意样本分析：Action1 Agent（other · msi · c5f41fff）"
 published: 2026-11-19
 draft: false
 description: "灰色/PUA（置信度高）：Action1 Agent · implant · 难度 medium · 纯静态分析"
-tags: ["Action1 Agent", "implant", "MSI"]
+tags: ["Action1 Agent","implant","MSI"]
+family: "Action1 Agent"
+behaviors: ["implant"]
+formats: ["MSI"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

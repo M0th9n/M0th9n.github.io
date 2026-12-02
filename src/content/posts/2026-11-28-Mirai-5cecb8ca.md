@@ -3,7 +3,14 @@ title: "恶意样本分析：Mirai（ELF · elf · 5cecb8ca）"
 published: 2026-11-28
 draft: false
 description: "恶意（置信度中）：Mirai · botnet/dropper/backdoor · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["Mirai", "botnet", "dropper", "backdoor", "ELF"]
+tags: ["Mirai","botnet","dropper","backdoor","ELF"]
+listTitle: "Mirai · 5cecb8ca"
+family: "Mirai"
+behaviors: ["botnet","dropper","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析（Linux 样本）+ 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

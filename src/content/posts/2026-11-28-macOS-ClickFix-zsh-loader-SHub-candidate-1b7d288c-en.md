@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: macOS ClickFix zsh loader (SHub candidate) (oth
 published: 2026-11-28
 draft: false
 description: "Malicious (low confidence): macOS ClickFix zsh loader (SHub candidate) · loader/dropper · difficulty medium · static-only analysis"
-tags: ["macOS ClickFix", "loader", "dropper", "Script"]
+tags: ["macOS ClickFix","loader","dropper","Script"]
+behaviors: ["loader","dropper"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Static-only analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-macOS-ClickFix-zsh-loader-SHub-candidate-1b7d288c"

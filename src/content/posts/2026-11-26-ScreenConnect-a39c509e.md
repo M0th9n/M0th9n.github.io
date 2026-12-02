@@ -3,7 +3,14 @@ title: "恶意样本分析：ScreenConnect（other · msi · a39c509e）"
 published: 2026-11-26
 draft: false
 description: "恶意（置信度高）：ScreenConnect · rat/backdoor · 难度 medium · 纯静态分析"
-tags: ["ScreenConnect", "rat", "backdoor", "MSI"]
+tags: ["ScreenConnect","rat","backdoor","MSI"]
+listTitle: "ScreenConnect · a39c509e"
+family: "ScreenConnect"
+behaviors: ["rat","backdoor"]
+formats: ["MSI"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

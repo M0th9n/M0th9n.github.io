@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: NSIS_Downloader (PE · exe · 74a5ddeb)"
 published: 2026-11-26
 draft: false
 description: "Malicious (confidence: low): NSIS_Downloader · downloader/dropper · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["downloader", "dropper", "PE"]
+tags: ["downloader","dropper","PE"]
+behaviors: ["downloader","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-26-NSIS_Downloader-74a5ddeb"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Overlord (PE · exe · 11c36aeb)"
 published: 2026-11-17
 draft: false
 description: "Malicious (confidence high): Overlord · rat/backdoor/dropper · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Overlord", "rat", "backdoor", "dropper", "PE"]
+tags: ["Overlord","rat","backdoor","dropper","PE"]
+family: "Overlord"
+behaviors: ["rat","backdoor","dropper"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-17-Overlord-11c36aeb"

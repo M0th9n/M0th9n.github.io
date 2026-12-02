@@ -3,7 +3,13 @@ title: "恶意样本分析：systemd-worker miner backdoor（ELF · elf · 111ba
 published: 2026-11-27
 draft: false
 description: "恶意（置信度中）：systemd-worker miner backdoor · miner/backdoor/downloader · 难度 medium · 纯静态分析"
-tags: ["systemd-worker", "miner", "backdoor", "downloader", "ELF"]
+tags: ["systemd-worker","miner","backdoor","downloader","ELF"]
+family: "systemd-worker"
+behaviors: ["miner","backdoor","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

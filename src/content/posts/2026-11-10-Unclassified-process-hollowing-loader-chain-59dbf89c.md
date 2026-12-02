@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed process-hollowing loader chain（other
 published: 2026-11-10
 draft: false
 description: "恶意（置信度低）：Unclassified process-hollowing loader chain · dropper/loader · 难度 medium · 纯静态分析"
-tags: ["dropper", "loader", "Script"]
+tags: ["dropper","loader","Script"]
+behaviors: ["dropper","loader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

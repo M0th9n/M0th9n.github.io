@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unclassified loader/stealer (PE · exe · b024d
 published: 2026-11-29
 draft: false
 description: "Malicious (low confidence): Unclassified loader/stealer · loader/stealer · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["loader", "stealer", "PE"]
+tags: ["loader","stealer","PE"]
+behaviors: ["loader","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-Unclassified-loader-stealer-b024ddd7"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Gafgyt/Bashlite variant (sh7f3a build) (ELF · 
 published: 2026-10-30
 draft: false
 description: "Malicious (medium confidence): Gafgyt/Bashlite variant (sh7f3a build) · botnet/backdoor/miner · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["Gafgyt", "botnet", "backdoor", "miner", "ELF"]
+tags: ["Gafgyt","botnet","backdoor","miner","ELF"]
+family: "Gafgyt"
+behaviors: ["botnet","backdoor","miner"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-30-Gafgyt-Bashlite-系变种-sh7f3a-构建-80e18c8f"

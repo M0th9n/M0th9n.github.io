@@ -3,7 +3,12 @@ title: "恶意样本分析：Go crypter shellcode loader（PE · exe · b3385f0b
 published: 2026-11-19
 draft: false
 description: "恶意（置信度低）：Go crypter shellcode loader · loader/backdoor · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["crypter", "loader", "backdoor", "PE"]
+tags: ["crypter","loader","backdoor","PE"]
+behaviors: ["crypter","loader","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

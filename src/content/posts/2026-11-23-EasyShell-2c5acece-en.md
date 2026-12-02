@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: EasyShell (ELF · elf · 2c5acece)"
 published: 2026-11-23
 draft: false
 description: "Malicious (high confidence): EasyShell · rat/backdoor/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["EasyShell", "rat", "backdoor", "implant", "ELF"]
+tags: ["EasyShell","rat","backdoor","implant","ELF"]
+family: "EasyShell"
+behaviors: ["rat","backdoor","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-EasyShell-2c5acece"

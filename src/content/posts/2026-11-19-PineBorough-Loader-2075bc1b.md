@@ -3,7 +3,13 @@ title: "恶意样本分析：PineBorough Loader（PE · exe · 2075bc1b）"
 published: 2026-11-19
 draft: false
 description: "恶意（置信度低）：PineBorough Loader · loader/injector · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["PineBorough", "loader", "injector", "PE"]
+tags: ["PineBorough","loader","injector","PE"]
+family: "PineBorough"
+behaviors: ["loader","injector"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: SterlingPulseSystems (PE · exe · f4006a1b)"
 published: 2026-11-28
 draft: false
 description: "Malicious (medium confidence): SterlingPulseSystems · loader/backdoor · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["SterlingPulseSystems", "loader", "backdoor", "PE"]
+tags: ["SterlingPulseSystems","loader","backdoor","PE"]
+family: "SterlingPulseSystems"
+behaviors: ["loader","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-SterlingPulseSystems-f4006a1b"

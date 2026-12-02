@@ -3,7 +3,12 @@ title: "恶意样本分析：EzzVPN 主题安装器 — NetGuard_S / BootPack �
 published: 2026-11-05
 draft: false
 description: "恶意（置信度低）：EzzVPN 主题安装器（NetGuard_S / BootPack 构建） · dropper/pua_bundler · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["dropper", "pua", "PE"]
+tags: ["dropper","pua","PE"]
+behaviors: ["dropper","pua"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

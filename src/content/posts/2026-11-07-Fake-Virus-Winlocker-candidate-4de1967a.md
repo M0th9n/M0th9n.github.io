@@ -3,7 +3,12 @@ title: "恶意样本分析：Fake-Virus Winlocker — 候选（PE · exe · 4de1
 published: 2026-11-07
 draft: false
 description: "恶意（置信度低）：Fake-Virus Winlocker (candidate) · ransomware · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["ransomware", "PE"]
+tags: ["ransomware","PE"]
+behaviors: ["ransomware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

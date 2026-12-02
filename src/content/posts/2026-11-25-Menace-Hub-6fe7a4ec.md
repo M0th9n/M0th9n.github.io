@@ -3,7 +3,13 @@ title: "恶意样本分析：Menace Hub（PE · exe · 6fe7a4ec）"
 published: 2026-11-25
 draft: false
 description: "恶意（置信度中）：Menace Hub · stealer/rat/backdoor · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Menace Hub", "stealer", "rat", "backdoor", "PE"]
+tags: ["Menace Hub","stealer","rat","backdoor","PE"]
+family: "Menace Hub"
+behaviors: ["stealer","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

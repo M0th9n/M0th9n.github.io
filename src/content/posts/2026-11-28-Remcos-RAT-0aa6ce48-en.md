@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Remcos RAT (other · vbe · 0aa6ce48)"
 published: 2026-11-28
 draft: false
 description: "Malicious (confidence high): Remcos RAT · rat/stealer/backdoor · difficulty medium · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["Remcos", "rat", "stealer", "backdoor"]
+tags: ["Remcos","rat","stealer","backdoor"]
+family: "Remcos"
+behaviors: ["rat","stealer","backdoor"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-Remcos-RAT-0aa6ce48"

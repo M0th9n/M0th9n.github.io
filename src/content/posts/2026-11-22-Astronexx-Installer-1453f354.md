@@ -3,7 +3,13 @@ title: "恶意样本分析：Astronexx Installer（PE · exe · 1453f354）"
 published: 2026-11-22
 draft: false
 description: "灰色/PUA（置信度中）：Astronexx Installer · pua_bundler/loader · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["Astronexx Installer", "pua", "loader", "PE"]
+tags: ["Astronexx Installer","pua","loader","PE"]
+family: "Astronexx Installer"
+behaviors: ["pua","loader"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "中"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: FleetDeck Agent (PE · exe · 95bcd1f5)"
 published: 2026-11-27
 draft: false
 description: "Gray/PUA (high confidence): FleetDeck Agent · rat/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["FleetDeck Agent", "rat", "implant", "PE"]
+tags: ["FleetDeck","rat","implant","PE"]
+family: "FleetDeck"
+behaviors: ["rat","implant"]
+formats: ["PE"]
+verdict: "灰色/PUA"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-FleetDeck-Agent-95bcd1f5"

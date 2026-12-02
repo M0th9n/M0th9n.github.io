@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: DepressionLoader (PE · exe · d02f1b96)"
 published: 2026-12-01
 draft: false
 description: "Malicious (medium confidence): DepressionLoader · stealer/loader/implant · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Depression", "stealer", "loader", "implant", "PE"]
+tags: ["DepressionLoader","stealer","loader","implant","PE"]
+family: "DepressionLoader"
+behaviors: ["stealer","loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-DepressionLoader-d02f1b96"

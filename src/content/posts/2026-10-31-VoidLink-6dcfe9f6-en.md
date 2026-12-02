@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: VoidLink (ELF · elf · 6dcfe9f6)"
 published: 2026-10-31
 draft: false
 description: "Malicious (medium confidence): VoidLink · backdoor/stealer/rat · difficulty hard · pure static analysis"
-tags: ["VoidLink", "backdoor", "stealer", "rat", "ELF"]
+tags: ["VoidLink","backdoor","stealer","rat","ELF"]
+family: "VoidLink"
+behaviors: ["backdoor","stealer","rat"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-10-31-VoidLink-6dcfe9f6"

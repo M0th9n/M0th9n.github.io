@@ -3,7 +3,14 @@ title: "恶意样本分析：VoidLink（ELF · elf · 6dcfe9f6）"
 published: 2026-10-31
 draft: false
 description: "恶意（置信度中）：VoidLink · backdoor/stealer/rat · 难度 hard · 纯静态分析"
-tags: ["VoidLink", "backdoor", "stealer", "rat", "ELF"]
+tags: ["VoidLink","backdoor","stealer","rat","ELF"]
+listTitle: "VoidLink · 6dcfe9f6"
+family: "VoidLink"
+behaviors: ["backdoor","stealer","rat"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

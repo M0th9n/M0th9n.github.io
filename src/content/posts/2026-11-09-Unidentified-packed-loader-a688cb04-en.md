@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Unidentified packed loader (PE · exe · a688cb
 published: 2026-11-09
 draft: false
 description: "Malicious (low confidence): Unidentified packed loader · loader/injector/backdoor · difficulty hard · Dynamic sandbox + static decompilation"
-tags: ["loader", "injector", "backdoor", "PE"]
+tags: ["loader","injector","backdoor","PE"]
+behaviors: ["loader","injector","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-09-Unidentified-packed-loader-a688cb04"

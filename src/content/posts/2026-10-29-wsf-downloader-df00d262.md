@@ -3,7 +3,13 @@ title: "恶意样本分析：WSF PowerShell Downloader（other · wsf · df00d26
 published: 2026-10-29
 draft: false
 description: "恶意（置信度低）：WSF PowerShell Downloader · downloader/dropper/loader · 难度 easy · 纯静态分析"
-tags: ["downloader", "dropper", "loader", "Script", "WSF"]
+tags: ["downloader","dropper","loader","Script","WSF"]
+listTitle: "WSF PowerShell Downloader · df00d262"
+behaviors: ["downloader","dropper","loader"]
+formats: ["Script","WSF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

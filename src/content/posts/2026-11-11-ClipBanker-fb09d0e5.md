@@ -3,7 +3,13 @@ title: "恶意样本分析：ClipBanker（PE · exe · fb09d0e5）"
 published: 2026-11-11
 draft: false
 description: "恶意（置信度中）：ClipBanker · stealer/injector/backdoor · 难度 hard · 静态反编译（动态执行未取得运行时行为）"
-tags: ["ClipBanker", "stealer", "injector", "backdoor", "PE"]
+tags: ["ClipBanker","stealer","injector","backdoor","PE"]
+family: "ClipBanker"
+behaviors: ["stealer","injector","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

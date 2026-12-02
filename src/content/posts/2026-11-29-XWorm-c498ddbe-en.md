@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: XWorm (PE · exe · c498ddbe)"
 published: 2026-11-29
 draft: false
 description: "Malicious (medium confidence): XWorm · rat/backdoor/stealer · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["XWorm", "rat", "backdoor", "stealer", "PE"]
+tags: ["XWorm","rat","backdoor","stealer","PE"]
+family: "XWorm"
+behaviors: ["rat","backdoor","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-29-XWorm-c498ddbe"

@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Mirai (ELF · elf · 9c4ddcfb)"
 published: 2026-11-05
 draft: false
 description: "Malicious (high confidence): Mirai · botnet/backdoor · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Mirai", "botnet", "backdoor", "ELF"]
+tags: ["Mirai","botnet","backdoor","ELF"]
+family: "Mirai"
+behaviors: ["botnet","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-05-Mirai-9c4ddcfb"

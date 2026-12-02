@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed loader/stealer（PE · exe · b024ddd7
 published: 2026-11-29
 draft: false
 description: "恶意（置信度低）：Unclassified loader/stealer · loader/stealer · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["loader", "stealer", "PE"]
+tags: ["loader","stealer","PE"]
+behaviors: ["loader","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: PrivateLoader (candidate) (PE · exe · f7949bb
 published: 2026-12-01
 draft: false
 description: "Malicious (low confidence): PrivateLoader (candidate) · loader/downloader · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Private", "loader", "downloader", "PE"]
+tags: ["PrivateLoader","loader","downloader","PE"]
+behaviors: ["loader","downloader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-12-01-PrivateLoader-candidate-f7949bbb"

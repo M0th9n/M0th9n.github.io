@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed Go-based stealer/RAT — v0.28.2（PE 
 published: 2026-10-31
 draft: false
 description: "恶意（置信度低）：Unattributed Go-based stealer/RAT (v0.28.2) · stealer/rat/backdoor · 难度 medium · 动态沙箱 + 静态反编译"
-tags: ["stealer", "rat", "backdoor", "PE"]
+tags: ["stealer","rat","backdoor","PE"]
+behaviors: ["stealer","rat","backdoor"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

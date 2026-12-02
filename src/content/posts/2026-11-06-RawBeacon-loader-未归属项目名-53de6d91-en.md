@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: RawBeacon loader (unattributed) (PE · dll · 5
 published: 2026-11-06
 draft: false
 description: "Malicious (medium confidence): RawBeacon loader (unattributed) · loader · difficulty hard · static decompilation (DLL not loaded by host)"
-tags: ["RawBeacon", "loader", "PE"]
+tags: ["RawBeacon","loader","PE"]
+behaviors: ["loader"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (DLL not loaded by host; dynamic did not take effect)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-06-RawBeacon-loader-未归属项目名-53de6d91"

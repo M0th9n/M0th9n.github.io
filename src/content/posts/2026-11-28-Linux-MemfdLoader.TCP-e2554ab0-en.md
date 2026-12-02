@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Linux/MemfdLoader.TCP (ELF · elf · e2554ab0)"
 published: 2026-11-28
 draft: false
 description: "Malicious (low confidence): Linux/MemfdLoader.TCP · loader/downloader · difficulty easy · dynamic sandbox + static decompilation"
-tags: ["loader", "downloader", "ELF"]
+tags: ["loader","downloader","ELF"]
+behaviors: ["loader","downloader"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-28-Linux-MemfdLoader.TCP-e2554ab0"

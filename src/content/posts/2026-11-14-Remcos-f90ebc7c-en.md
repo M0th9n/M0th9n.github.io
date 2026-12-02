@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: Remcos (other · vbe · f90ebc7c)"
 published: 2026-11-14
 draft: false
 description: "Malicious (high confidence): Remcos · rat/backdoor/stealer · difficulty medium · pure static analysis"
-tags: ["Remcos", "rat", "backdoor", "stealer"]
+tags: ["Remcos","rat","backdoor","stealer"]
+family: "Remcos"
+behaviors: ["rat","backdoor","stealer"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-14-Remcos-f90ebc7c"

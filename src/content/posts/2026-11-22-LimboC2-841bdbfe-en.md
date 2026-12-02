@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: LimboC2 (ELF · elf · 841bdbfe)"
 published: 2026-11-22
 draft: false
 description: "Malicious (medium confidence): LimboC2 · botnet/implant · medium difficulty · static decompilation (dynamic execution produced no runtime behavior)"
-tags: ["LimboC2", "botnet", "implant", "ELF"]
+tags: ["LimboC2","botnet","implant","ELF"]
+family: "LimboC2"
+behaviors: ["botnet","implant"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (dynamic execution produced no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-22-LimboC2-841bdbfe"

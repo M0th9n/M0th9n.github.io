@@ -3,7 +3,12 @@ title: "Malware Sample Analysis: WSF PowerShell Loader (other · wsf · 27957fd6
 published: 2026-11-23
 draft: false
 description: "Malicious (confidence: medium): WSF PowerShell Loader · downloader/loader · difficulty easy · pure static analysis"
-tags: ["WSF", "downloader", "loader", "Script"]
+tags: ["WSF","downloader","loader","Script"]
+behaviors: ["downloader","loader"]
+formats: ["WSF","Script"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Pure static analysis"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-23-WSF-PowerShell-Loader-27957fd6"

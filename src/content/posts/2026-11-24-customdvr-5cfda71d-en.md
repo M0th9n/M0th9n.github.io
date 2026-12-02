@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: customdvr (ELF · elf · 5cfda71d)"
 published: 2026-11-24
 draft: false
 description: "Malicious (confidence: medium): customdvr · loader/dropper/botnet · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["customdvr", "loader", "dropper", "botnet", "ELF"]
+tags: ["customdvr","loader","dropper","botnet","ELF"]
+family: "customdvr"
+behaviors: ["loader","dropper","botnet"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis (Linux sample) + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-24-customdvr-5cfda71d"

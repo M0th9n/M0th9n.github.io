@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: KiraServices (ELF · elf · 5fbab60d)"
 published: 2026-11-26
 draft: false
 description: "Malicious (confidence: medium): KiraServices · botnet/backdoor · difficulty hard · static decompilation (dynamic execution yielded no runtime behavior)"
-tags: ["KiraServices", "botnet", "backdoor", "ELF"]
+tags: ["KiraServices","botnet","backdoor","ELF"]
+family: "KiraServices"
+behaviors: ["botnet","backdoor"]
+formats: ["ELF"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Static decompilation (dynamic execution yielded no runtime behavior)"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-26-KiraServices-5fbab60d"

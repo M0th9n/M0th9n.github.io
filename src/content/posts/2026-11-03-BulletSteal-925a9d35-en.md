@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: BulletSteal (PE · exe · 925a9d35)"
 published: 2026-11-03
 draft: false
 description: "Malicious (medium confidence): BulletSteal · stealer/rat · difficulty hard · dynamic sandbox + static decompilation"
-tags: ["BulletSteal", "stealer", "rat", "PE"]
+tags: ["BulletSteal","stealer","rat","PE"]
+family: "BulletSteal"
+behaviors: ["stealer","rat"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-03-BulletSteal-925a9d35"

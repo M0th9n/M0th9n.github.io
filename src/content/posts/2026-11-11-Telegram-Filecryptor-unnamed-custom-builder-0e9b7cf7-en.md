@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: Telegram Filecryptor (unnamed/custom builder) (
 published: 2026-11-11
 draft: false
 description: "Malicious (confidence medium): Telegram Filecryptor (unnamed/custom builder) · ransomware/stealer · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["Telegram Filecryptor", "ransomware", "stealer", "PE"]
+tags: ["Telegram Filecryptor","ransomware","stealer","PE"]
+family: "Telegram Filecryptor"
+behaviors: ["ransomware","stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "中"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-11-Telegram-Filecryptor-unnamed-custom-builder-0e9b7cf7"

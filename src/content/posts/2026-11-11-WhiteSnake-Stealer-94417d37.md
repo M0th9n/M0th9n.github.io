@@ -3,7 +3,13 @@ title: "恶意样本分析：WhiteSnake Stealer（PE · exe · 94417d37）"
 published: 2026-11-11
 draft: false
 description: "恶意（置信度高）：WhiteSnake Stealer · stealer · 难度 medium · 静态反编译（动态执行未取得运行时行为）"
-tags: ["WhiteSnake", "stealer", "PE"]
+tags: ["WhiteSnake","stealer","PE"]
+family: "WhiteSnake"
+behaviors: ["stealer"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "静态反编译（动态执行未取得运行时行为）"
 category: "恶意样本日报"
 lang: "zh"
 ---

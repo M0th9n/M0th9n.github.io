@@ -3,7 +3,12 @@ title: "恶意样本分析：Unattributed macOS zsh downloader（other · zsh ·
 published: 2026-11-21
 draft: false
 description: "恶意（置信度低）：Unattributed macOS zsh downloader · dropper/downloader · 难度 medium · 纯静态分析"
-tags: ["dropper", "downloader", "Script"]
+tags: ["dropper","downloader","Script"]
+behaviors: ["dropper","downloader"]
+formats: ["Script"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "纯静态分析"
 category: "恶意样本日报"
 lang: "zh"
 ---

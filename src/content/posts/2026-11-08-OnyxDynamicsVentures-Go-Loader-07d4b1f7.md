@@ -3,7 +3,13 @@ title: "恶意样本分析：OnyxDynamicsVentures Go Loader（PE · exe · 07d4b
 published: 2026-11-08
 draft: false
 description: "恶意（置信度低）：OnyxDynamicsVentures Go Loader · loader/implant · 难度 hard · 动态沙箱 + 静态反编译"
-tags: ["OnyxDynamicsVentures", "loader", "implant", "PE"]
+tags: ["OnyxDynamicsVentures","loader","implant","PE"]
+family: "OnyxDynamicsVentures"
+behaviors: ["loader","implant"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "低"
+analysisMethod: "动态沙箱分析 + 静态反编译"
 category: "恶意样本日报"
 lang: "zh"
 ---

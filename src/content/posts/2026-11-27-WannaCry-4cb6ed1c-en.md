@@ -3,7 +3,13 @@ title: "Malware Sample Analysis: WannaCry (PE · dll · 4cb6ed1c)"
 published: 2026-11-27
 draft: false
 description: "Malicious (confidence: high): WannaCry · dropper/ransomware · difficulty medium · dynamic sandbox + static decompilation"
-tags: ["WannaCry", "dropper", "ransomware", "PE"]
+tags: ["WannaCry","dropper","ransomware","PE"]
+family: "WannaCry"
+behaviors: ["dropper","ransomware"]
+formats: ["PE"]
+verdict: "恶意"
+confidence: "高"
+analysisMethod: "Dynamic sandbox analysis + static decompilation"
 category: "恶意样本日报"
 lang: "en"
 translationOf: "2026-11-27-WannaCry-4cb6ed1c"
